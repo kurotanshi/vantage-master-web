@@ -1,0 +1,213 @@
+# category	english	traditional chinese	note
+# Master names fit at most 3 CJK chars (7-byte slots in the exe).
+# Names used across exe strings, help text and DATA10 map scripts. Translations are new (no official zh source).
+term	Natial	精靈
+term	Master	精靈主	資料包用語
+term	Magical stone	魔晶石	資料包用語；M.Stone 同
+term	Earth	地	屬性
+term	Water	水	屬性
+term	Fire	火	屬性
+term	Heavens	天	屬性；Heaven 同
+natial	Fa-Rancell	法蘭塞爾
+natial	Da-Colm	達科姆
+natial	Ae-Ferrion	艾菲利昂
+natial	Gia-Bro	吉亞布
+natial	D-Alma	迪亞瑪
+natial	Ba-Mado	巴馬多
+natial	Reque	雷克
+natial	Neptjunoue	涅普裘
+natial	Tarbss	塔布斯
+natial	Zamilpen	薩米朋
+natial	Marme	瑪梅
+natial	Tentarch	天塔奇
+natial	Hepitus	赫比特
+natial	Oonevievle	烏涅維勒
+natial	Blexe	布雷克
+natial	Dullmdaler	杜姆達勒
+natial	Zenosblead	傑諾布雷
+natial	Greon	格雷昂
+natial	Pelitt	佩利特
+natial	Currier-Bell	庫里貝爾
+natial	Amoltamiss	阿莫塔米
+natial	Guene-Foss	格涅佛斯
+natial	Fifenall	菲芬納
+natial	Regna-Croxe	雷格克羅
+attack	Top Spin	迴旋衝撞	Fa-Rancell
+attack	Triassault	三角突擊	Da-Colm
+attack	Iron Cannon	鐵砲	Ae-Ferrion
+attack	Range Grand	遠程巨擊	Gia-Bro
+attack	Bullet Beans	豆彈	D-Alma
+attack	Pierce Needle	穿刺針	Ba-Mado
+attack	Bubble Split	泡沫裂擊	Reque
+attack	Tricerastab	三叉刺	Neptjunoue
+attack	Ice Shot	冰彈	Tarbss
+attack	Berry Attack	腹部衝撞	Zamilpen；原文疑為 Belly Attack
+attack	Scold Hit	沸水擊	Marme；原文疑為 Scald Hit
+attack	Blue Pressure	蒼藍壓擊	Tentarch
+attack	Strike Hot	灼熱打擊	Hepitus
+attack	Insane Claw	狂爪	Oonevievle
+attack	Rapid Fire	速射火	Blexe
+attack	Terror Face	恐怖面容	Dullmdaler
+attack	Spiral Sword	螺旋劍	Zenosblead
+attack	Diving Big	巨體俯衝	Greon
+attack	Light Scratch	輕爪	Pelitt
+attack	Thunder Blade	雷刃	Currier-Bell
+attack	Knight Launcher	騎士射擊	Amoltamiss
+attack	Queen's Rush	女王突擊	Guene-Foss
+attack	Judgement	審判	Fifenall
+attack	Great Bash	巨力重擊	Regna-Croxe
+spell	Uptide	漲潮
+spell	Downtide	退潮
+spell	Vanish	消滅
+spell	Bless	祝福
+spell	Medic	醫治
+spell	Conjurate	金屬化	把敵人變成金屬
+natialspell	Thunder	雷擊
+natialspell	Infernal	煉獄
+natialspell	Recovery	回復
+natialspell	Cure	治癒
+natialspell	Heal	治療
+natialspell	Silvery	銀光
+natialspell	Freeze	冰凍
+natialspell	Grenade	榴彈
+natialspell	Explosion	爆炸
+natialspell	Merstorm	人魚風暴
+natialspell	Blitz	閃擊
+natialspell	Destruction	毀滅
+natialspell	Icevein	冰脈
+master	Estana	艾絲塔
+master	Algiros	阿基羅
+master	Jiriza	吉莉莎
+master	Almion	艾米昂
+master	Platina	普拉緹
+master	Perrel	佩蕾爾
+master	Granas	格拉納
+master	Abyolio	阿比歐
+master	Kalcos	卡柯斯
+master	Almas	阿爾瑪
+master	Karal	卡拉爾
+master	Zyahd	齊亞德
+master	Deruna	德露娜
+master	Bronzer	布朗澤
+master	Ekaiyu	艾凱尤
+master	Bilza	碧爾莎
+master	Zafyuls	薩菲爾
+master	Malfil	馬爾菲
+master	Dora	朵拉
+master	Ares	亞雷
+master	Mail	梅兒	Falcom 客串（魔法劍士梅兒）
+master	Julio & Chris	朱利歐&克莉絲	Falcom 客串（英雄傳說III）
+master	Clare	克蕾爾
+master	Adol	亞特	Falcom 客串（伊蘇）
+master	Leah & Feena	蕾亞&菲娜	Falcom 客串（伊蘇）
+master	Chewchew	啾啾
+class	Fighter	格鬥家
+class	Duke	公爵
+class	Swordsman	劍士
+class	Knight	騎士
+class	Palladine	聖騎士
+class	Shadow	暗影
+class	Ranger	遊俠
+class	Savage	蠻族
+class	Thief	盜賊
+class	Bird	鳥人
+class	Sister	修女
+class	Sorcerer	術士
+class	Witch	魔女
+class	Monk	武僧
+class	Spirit	靈體	避開「精靈」
+class	Beast	獸人
+class	Nightmare	夢魘
+class	Frauline	千金
+class	Magician	魔術師
+class	Fugitive	逃亡者
+class	Bounty Hunter	賞金獵人
+class	Monster	魔物
+class	Pilgrims	巡禮者
+class	Shaman of the Dawn	黎明巫女	Shaman at Dawn 同
+class	Adventurer	冒險家
+class	Goddesses	女神
+class	Rare Beast	珍獸	A Rare Beast 同
+special	Flying Kick	飛踢
+special	Rosen Flare	薔薇烈焰
+special	Shadow Blade	影刃
+special	Cavalry Soul	騎兵之魂
+special	Salvate Sword	救贖之劍
+special	Comet Shuriken	彗星手裏劍
+special	Wild Shot	狂野射擊
+special	Fake Lock	虛招擒拿
+special	Speed Star	疾速之星
+special	Mislead Note	迷惑音符
+special	Goddess' Clock	女神之鐘
+special	Wise Stop	賢者靜止
+special	Misty Road	迷霧之路
+special	Lightning Fist	閃電拳
+special	Light Sparkle	光之火花
+special	Burning Sword	燃燒之劍
+special	Vicious Blow	兇猛一擊
+special	Rushing Beat	疾風連擊
+special	Sorcer Wand	魔導杖
+special	Zenith Breaker	天頂粉碎
+special	Tail Attack	尾擊
+special	Metamorphose	變身
+special	Side Slash	橫斬
+special	Twin Preach	雙重祈禱
+special	De-Memorial	忘卻
+terrain	Plain	平原
+terrain	Desert	沙漠
+terrain	Prarie	草原	原文拼字
+terrain	Marsh	濕地
+terrain	Snow	雪地
+terrain	Rotten swamp	腐沼	swamp 同
+terrain	Water surface	水面	W.Surf 同
+terrain	Water 1	淺水
+terrain	Water 2	中水
+terrain	Water 3	深水
+terrain	Barrier	結界
+terrain	Wall	牆壁
+terrain	Sky	空
+light	Always blurry	總是朦朧
+light	Always bright	永晝
+light	Always dark	永夜
+light	Bright Change	晝夜交替
+card	Shine	光輝
+card	Twilight	黃昏
+card	Shade	陰影
+card	Sacred Book	聖典
+card	Emblem	紋章
+card	Fair	華美
+card	Dream	夢想
+card	Karma	宿業
+card	Trust	信賴
+card	Vacant	虛無
+card	Ego	自我
+item	A Marionette Top	傀儡陀螺
+item	The Clay Doll of Silence	沉默土偶
+item	Hairband of Victory	勝利髮帶
+item	Holy Wooden Statue	神木像
+item	A Daruma of Prayer	祈願達摩
+item	Silver Trigonal Pyramid	銀三角錐
+item	A Ship in a Bottle	瓶中船
+item	Bronze Turtle's Shell	青銅龜殼
+item	Grey Siren	灰色海妖像
+item	Ice Fin	冰鰭
+item	Watery Pearl	湧水珍珠
+item	The Great Ocean	大海原
+item	Great Hammer	巨錘
+item	Ferocious Magic Sword	兇猛魔劍
+item	Holy Beast's Horn	聖獸之角
+item	Anti-Devil Prayerbeads	降魔念珠
+item	Magician's Lamp	魔術師之燈
+item	Statue of a White Falcon	白隼像
+item	Awakening Wing	覺醒之翼
+item	Emblem of Anger	憤怒紋章
+item	Laurel Wreath	月桂冠
+item	God's Stick	神杖
+item	Holy Talisman	聖護符
+item	Magical Book of Death	死亡魔導書
+item	Secret Stone of Water	水之祕石
+item	Secret Stone of Drought	旱之祕石
+item	Sword of Destruction	破滅之劍
+item	Mandolin of Blessing	祝福曼陀林
+item	Little Statue	小雕像
+item	Staff of Alteration	變化之杖

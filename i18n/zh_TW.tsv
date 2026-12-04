@@ -1,0 +1,664 @@
+# kind	english	traditional chinese  (see scripts/patch-text.py)
+ansi	You say you want new adventures\nand strength... I will accept that\nwish of yours.	你說你渴望新的冒險\n與力量……我就接受\n你的這個願望吧。
+ansi	Always blurry	總是朦朧
+ansi	Do you wish to save the continue data?	要儲存中斷存檔嗎？
+ansi	    Scenario Mode (Easy)	    劇情模式（簡單）
+utf16	Sound On/Off	音效開關
+utf16	Please select game level	請選擇遊戲難度
+# Double-byte glyphs are rendered with TextOutA into a 1bpp DIB (0x4241ae). The game sets the text
+# color to PALETTEINDEX(1), which Wine resolves to bit 0 there, so every CJK glyph came out blank.
+# 0x42411b: push 0x01000001 -> push 0x00FFFFFF (white) before SetTextColor.
+hex	89414c68010000018b55c0	89414c68ffffff008b55c0
+# 0x423ef2 / 0x423f20: CreateFontA(16, 8, ...) and (24, 12, ...) force half-width glyphs, which
+# squeezes full-width CJK into 8 px. Width 0 lets the font pick its natural width.
+hex	6a006a006a086a10ff1558b04500	6a006a006a006a10ff1558b04500
+hex	6a006a006a0c6a18ff1558b04500	6a006a006a006a18ff1558b04500
+# names, from glossary.tsv
+ansi	Magical stone	魔晶石
+ansi	Earth	地
+ansi	Water	水
+ansi	Fire	火
+ansi	Heavens	天
+ansi	Fa-Rancell	法蘭塞爾
+ansi	Da-Colm	達科姆
+ansi	Ae-Ferrion	艾菲利昂
+ansi	Gia-Bro	吉亞布
+ansi	D-Alma	迪亞瑪
+ansi	Ba-Mado	巴馬多
+ansi	Reque	雷克
+ansi	Neptjunoue	涅普裘
+ansi	Tarbss	塔布斯
+ansi	Zamilpen	薩米朋
+ansi	Marme	瑪梅
+ansi	Tentarch	天塔奇
+ansi	Hepitus	赫比特
+ansi	Oonevievle	烏涅維勒
+ansi	Blexe	布雷克
+ansi	Dullmdaler	杜姆達勒
+ansi	Zenosblead	傑諾布雷
+ansi	Greon	格雷昂
+ansi	Pelitt	佩利特
+ansi	Currier-Bell	庫里貝爾
+ansi	Amoltamiss	阿莫塔米
+ansi	Guene-Foss	格涅佛斯
+ansi	Fifenall	菲芬納
+ansi	Regna-Croxe	雷格克羅
+ansi	Top Spin	迴旋衝撞
+ansi	Triassault	三角突擊
+ansi	Iron Cannon	鐵砲
+ansi	Range Grand	遠程巨擊
+ansi	Bullet Beans	豆彈
+ansi	Pierce Needle	穿刺針
+ansi	Bubble Split	泡沫裂擊
+ansi	Tricerastab	三叉刺
+ansi	Ice Shot	冰彈
+ansi	Berry Attack	腹部衝撞
+ansi	Scold Hit	沸水擊
+ansi	Blue Pressure	蒼藍壓擊
+ansi	Strike Hot	灼熱打擊
+ansi	Insane Claw	狂爪
+ansi	Rapid Fire	速射火
+ansi	Terror Face	恐怖面容
+ansi	Spiral Sword	螺旋劍
+ansi	Diving Big	巨體俯衝
+ansi	Light Scratch	輕爪
+ansi	Thunder Blade	雷刃
+ansi	Knight Launcher	騎士射擊
+ansi	Queen's Rush	女王突擊
+ansi	Judgement	審判
+ansi	Great Bash	巨力重擊
+ansi	Uptide	漲潮
+ansi	Downtide	退潮
+ansi	Vanish	消滅
+ansi	Bless	祝福
+ansi	Medic	醫治
+ansi	Conjurate	金屬化
+ansi	Thunder	雷擊
+ansi	Infernal	煉獄
+ansi	Recovery	回復
+ansi	Cure	治癒
+ansi	Heal	治療
+ansi	Silvery	銀光
+ansi	Freeze	冰凍
+ansi	Grenade	榴彈
+ansi	Explosion	爆炸
+ansi	Merstorm	人魚風暴
+ansi	Blitz	閃擊
+ansi	Destruction	毀滅
+ansi	Icevein	冰脈
+ansi	Estana	艾絲塔
+ansi	Algiros	阿基羅
+ansi	Jiriza	吉莉莎
+ansi	Almion	艾米昂
+ansi	Platina	普拉緹
+ansi	Perrel	佩蕾爾
+ansi	Granas	格拉納
+ansi	Abyolio	阿比歐
+ansi	Kalcos	卡柯斯
+ansi	Almas	阿爾瑪
+ansi	Karal	卡拉爾
+ansi	Zyahd	齊亞德
+ansi	Deruna	德露娜
+ansi	Bronzer	布朗澤
+ansi	Ekaiyu	艾凱尤
+ansi	Bilza	碧爾莎
+ansi	Zafyuls	薩菲爾
+ansi	Malfil	馬爾菲
+ansi	Dora	朵拉
+ansi	Ares	亞雷
+ansi	Mail	梅兒
+ansi	Julio & Chris	朱利歐&克莉絲
+ansi	Clare	克蕾爾
+ansi	Adol	亞特
+ansi	Leah & Feena	蕾亞&菲娜
+ansi	Chewchew	啾啾
+ansi	Fighter	格鬥家
+ansi	Duke	公爵
+ansi	Swordsman	劍士
+ansi	Knight	騎士
+ansi	Palladine	聖騎士
+ansi	Shadow	暗影
+ansi	Ranger	遊俠
+ansi	Savage	蠻族
+ansi	Thief	盜賊
+ansi	Bird	鳥人
+ansi	Sister	修女
+ansi	Sorcerer	術士
+ansi	Witch	魔女
+ansi	Monk	武僧
+ansi	Spirit	靈體
+ansi	Beast	獸人
+ansi	Nightmare	夢魘
+ansi	Frauline	千金
+ansi	Magician	魔術師
+ansi	Fugitive	逃亡者
+ansi	Bounty Hunter	賞金獵人
+ansi	Monster	魔物
+ansi	Pilgrims	巡禮者
+ansi	Shaman of the Dawn	黎明巫女
+ansi	Adventurer	冒險家
+ansi	Goddesses	女神
+ansi	Rare Beast	珍獸
+ansi	Flying Kick	飛踢
+ansi	Rosen Flare	薔薇烈焰
+ansi	Shadow Blade	影刃
+ansi	Cavalry Soul	騎兵之魂
+ansi	Salvate Sword	救贖之劍
+ansi	Comet Shuriken	彗星手裏劍
+ansi	Wild Shot	狂野射擊
+ansi	Fake Lock	虛招擒拿
+ansi	Speed Star	疾速之星
+ansi	Mislead Note	迷惑音符
+ansi	Goddess' Clock	女神之鐘
+ansi	Wise Stop	賢者靜止
+ansi	Misty Road	迷霧之路
+ansi	Lightning Fist	閃電拳
+ansi	Light Sparkle	光之火花
+ansi	Burning Sword	燃燒之劍
+ansi	Vicious Blow	兇猛一擊
+ansi	Rushing Beat	疾風連擊
+ansi	Sorcer Wand	魔導杖
+ansi	Zenith Breaker	天頂粉碎
+ansi	Tail Attack	尾擊
+ansi	Metamorphose	變身
+ansi	Side Slash	橫斬
+ansi	Twin Preach	雙重祈禱
+ansi	De-Memorial	忘卻
+ansi	Plain	平原
+ansi	Desert	沙漠
+ansi	Prarie	草原
+ansi	Marsh	濕地
+ansi	Snow	雪地
+ansi	Barrier	結界
+ansi	Wall	牆壁
+ansi	Sky	空
+ansi	Always bright	永晝
+ansi	Always dark	永夜
+ansi	Bright Change	晝夜交替
+ansi	A Marionette Top	傀儡陀螺
+ansi	The Clay Doll of Silence	沉默土偶
+ansi	Hairband of Victory	勝利髮帶
+ansi	Holy Wooden Statue	神木像
+ansi	A Daruma of Prayer	祈願達摩
+ansi	Silver Trigonal Pyramid	銀三角錐
+ansi	A Ship in a Bottle	瓶中船
+ansi	Bronze Turtle's Shell	青銅龜殼
+ansi	Grey Siren	灰色海妖像
+ansi	Ice Fin	冰鰭
+ansi	Watery Pearl	湧水珍珠
+ansi	The Great Ocean	大海原
+ansi	Great Hammer	巨錘
+ansi	Ferocious Magic Sword	兇猛魔劍
+ansi	Holy Beast's Horn	聖獸之角
+ansi	Anti-Devil Prayerbeads	降魔念珠
+ansi	Magician's Lamp	魔術師之燈
+ansi	Statue of a White Falcon	白隼像
+ansi	Awakening Wing	覺醒之翼
+ansi	Emblem of Anger	憤怒紋章
+ansi	Laurel Wreath	月桂冠
+ansi	God's Stick	神杖
+ansi	Holy Talisman	聖護符
+ansi	Magical Book of Death	死亡魔導書
+ansi	Secret Stone of Water	水之祕石
+ansi	Secret Stone of Drought	旱之祕石
+ansi	Sword of Destruction	破滅之劍
+ansi	Mandolin of Blessing	祝福曼陀林
+ansi	Little Statue	小雕像
+ansi	Staff of Alteration	變化之杖
+# exe strings and dialog/menu resources
+ansi	Unable to save continue data.\nDo you wish to surrender?	無法儲存續戰資料。\n要投降嗎？
+ansi	Unable to save continue data.\nDo you wish to abort the battle?	無法儲存續戰資料。\n要中止戰鬥嗎？
+ansi	Is it okay to surrender?	確定要投降嗎？
+ansi	Lost	敗北
+ansi	You have come to a confrontation.	已與對手展開對決。
+ansi	Confirm	確認
+ansi	Your opponent has saved the continue data and finished the game.	對手已儲存續戰資料並結束遊戲。
+ansi	Network Error	網路錯誤
+ansi	The link with your opponent has been disconnected.\nDo you wish to save the continue data?	與對手的連線已中斷。\n要儲存續戰資料嗎？
+ansi	Water level has returned.	水位已恢復原狀。
+ansi	Choose your action.\nWhen changing directions, move the pointer cursor to the\ndirection you wish and click the left button on your mouse.	請選擇行動。\n要改變方向時，請將游標移至想要的方向，\n再按下滑鼠左鍵。
+ansi	Indicating movable range.\nPlease select target area.	顯示可移動範圍。\n請選擇目標地點。
+ansi	Indicating movable range.\nYou can move to the selected area.	顯示可移動範圍。\n可移動至所選地點。
+ansi	Indicating attack range.\nPlease select target for attack, magic.	顯示攻擊範圍。\n請選擇攻擊或魔法的目標。
+ansi	Indicating range able for summoning.\nPlease select area to summon.	顯示可召喚範圍。\n請選擇召喚地點。
+ansi	Indicating effective range.\nLeft click executes magic.	顯示效果範圍。\n按左鍵施放魔法。
+ansi	Indicating range to\nattack without moving from this position.	顯示在此位置不移動時\n可攻擊的範圍。
+ansi	Indicating range to\nuse magic without moving from this position.	顯示在此位置不移動時\n可使用魔法的範圍。
+ansi	Indicating range to\ngive magic effect without moving from this position.\nWhen an object within the range is selected,\nthe objective of the magic which can affect\nthe selected object is indicated.	顯示在此位置不移動時，\n魔法效果可及的範圍。\n選擇範圍內的對象後，\n會顯示能影響該對象的魔法目標。
+ansi	Indicating range to\ngive magic effect without moving from this position.	顯示在此位置不移動時，\n魔法效果可及的範圍。
+ansi	Indicating attack range.\nWhen an object within the range is selected, the area able to\nattack the object is indicated within the moving range.	顯示攻擊範圍。\n選擇範圍內的對象後，會在移動範圍內\n顯示可攻擊該對象的位置。
+ansi	Indicating range for magic.\nWhen an object within the range is selected, the area able to\nuse magic on the object is indicated within the moving range.	顯示魔法範圍。\n選擇範圍內的對象後，會在移動範圍內\n顯示可對該對象使用魔法的位置。
+ansi	Indicating range for magic effectiveness.\nWhen an object within the range is selected,\nthe objective of the magic wich will affect\nthe selected object is indicated.	顯示魔法效果範圍。\n選擇範圍內的對象後，\n會顯示能影響該對象的魔法目標。
+ansi	Indicating effective range for the magic.\nWhen an object within the range is selected,\nthe area the effect can be given to that object is indicated.	顯示魔法的效果範圍。\n選擇範圍內的對象後，\n會顯示魔法效果可及該對象的位置。
+ansi	Indicating area which recieves effect from\nmove+attack, move+magic, and move+magic+effect.	顯示「移動＋攻擊」、「移動＋魔法」\n及「移動＋魔法＋效果」的影響範圍。
+ansi	Indicating magic objective which can\naffect the selected object	顯示能影響所選對象的\n魔法目標。
+ansi	Indicating area where attack to the selected object\nis possible within the move+attack range.\nUnits move when an area in the indicated range is selected.	顯示在「移動＋攻擊」範圍內，\n可攻擊所選對象的位置。\n選擇顯示範圍內的地點後，單位將移動過去。
+ansi	Indicating area where attack to the selected object\nis possible within the move+attack range.	顯示在「移動＋攻擊」範圍內，\n可攻擊所選對象的位置。
+ansi	Indicating magic objective which can affect\nthe selected object within the move+magic+effect range.\nWhen target is selected, the location where magic\ncan be used on the target is indicated.	顯示在「移動＋魔法＋效果」範圍內，\n能影響所選對象的魔法目標。\n選擇目標後，會顯示可對該目標施放魔法的位置。
+ansi	Indicating area where magic can be used\non the selected target within the move+magic range.\nUnits move when an area in the indicated range is selected.	顯示在「移動＋魔法」範圍內，\n可對所選目標使用魔法的位置。\n選擇顯示範圍內的地點後，單位將移動過去。
+ansi	Indicating area where magic can be used\non the selected target within the move+magic range.	顯示在「移動＋魔法」範圍內，\n可對所選目標使用魔法的位置。
+ansi	Indicating area within the moving range where\nmagical effect can be given to the selected target.\nUnits move when an area in the indicated range is selected.	顯示在移動範圍內，\n魔法效果可及所選目標的位置。\n選擇顯示範圍內的地點後，單位將移動過去。
+ansi	Indicating area within the moving range where\nmagical effect can be given to the selected target.	顯示在移動範圍內，\n魔法效果可及所選目標的位置。
+ansi	    Network Battle	    網路對戰      
+ansi	    Free Battle	    自由對戰   
+ansi	    Scenario Mode (Normal)	    劇情模式（普通）      
+ansi	    Expert Mode	    專家模式   
+ansi	Battle results window	戰鬥結果視窗
+ansi	Do you wish to abbandon the game data?	要捨棄遊戲資料嗎？
+ansi	Elapsed Day   times   :	經過日數      時間    :
+ansi	Used MP	消耗MP
+ansi	Master's action	精靈主行動
+ansi	Stand by	待機
+ansi	Attack	攻擊
+ansi	Magic	魔法
+ansi	Summon	召喚
+ansi	Tendency of Natials	精靈屬性傾向
+ansi	Natial name          times  SAT Ave	精靈名稱             次數 評價 平均
+ansi	Magic name      times	魔法名稱        次數 
+ansi	swamp	腐沼
+ansi	W.Surf	水面
+ansi	M.Stone	魔晶石
+ansi	Walk	步行
+ansi	Walk 2	步行2
+ansi	Swim	游泳
+ansi	Swim 2	游泳2
+ansi	Information window	資訊視窗
+ansi	Decre	減少
+ansi	Incre	增加
+ansi	Depth 1	深度1
+ansi	Depth 2	深度2
+ansi	Depth 3	深度3
+ansi	Battle view window	戰況視窗
+ansi	Battle window	戰鬥視窗
+ansi	Chatting window	聊天視窗
+ansi	Okay.	好。
+ansi	Haven't you given up yet?	你還不放棄嗎？
+ansi	Ouch~!	好痛！
+ansi	Well, then---!	那麼——來吧！
+ansi	Here I come, teacher.	老師，我要上了。
+ansi	Let's go seriously this time.	這次要認真打了。
+ansi	Wait	等待
+ansi	Moving range	移動範圍
+ansi	Attack range	攻擊範圍
+ansi	Magic range 	魔法範圍
+ansi	Magic+Effect	魔法＋效果
+ansi	Detail Info	詳細資訊
+ansi	Effect range	效果範圍
+ansi	Move+Attack	移動＋攻擊
+ansi	Move+Magic	移動＋魔法
+ansi	All area	全區域
+ansi	Elapsed Day   times  :	經過日數      時間   :
+ansi	Earth         .  %	地            .  %
+ansi	Water         .  %	水            .  %
+ansi	Fire         .  %	火           .  %
+ansi	Heavens         .  %	天              .  %
+ansi	Natial name       times   SAT  Ave	精靈名稱          次數  評價  平均
+ansi	Magic name       times	魔法名稱         次數 
+ansi	Help window	說明視窗
+ansi	 <Plain> \nA flat and even area. Has no effect on defense.\nMovement is free except property of water.	 <平原> \n平坦的地形，對防禦沒有影響。\n除水屬性外，皆可自由移動。
+ansi	 <Desert> \nArea full of sand. Moving range is shortened\nbecause more moving ability is required in sand.	 <沙漠> \n遍布沙子的地形。在沙地中移動需要\n更多移動力，因此移動範圍會縮短。
+ansi	 <Prarie> \nArea full of grass. Has defensive effect.\nMoving range is shortened because\nmore moving ability is required than plain.	 <草原> \n長滿青草的地形，具有防禦效果。\n所需移動力比平原多，\n因此移動範圍會縮短。
+ansi	 <Marsh> \nArea which is always damp. Has no effect on \ndefense. Property of fire, flight-type natials,\nand natials those cannot swim are not able to \nproceed. Moving range is shortened except for\nproperty of water.	 <濕地> \n終年潮濕的地形，對防禦沒有影響。\n火屬性、飛行型精靈及不會游泳的精靈\n無法進入。除水屬性外，\n移動範圍會縮短。
+ansi	 <Snow> \nArea with snow accumulation. Because feet get \ncaught deep in the snow and therefore requiring\nmore moving ability than plain, the moving range\nis shortened.	 <雪地> \n積雪的地形。雙腳會深陷雪中，\n需要比平原更多的移動力，\n因此移動範圍會縮短。
+ansi	 <Rotten swamp> \nArea with poisenous atmosphere. Therefore staying\nin this area takes your HP away every turn.\nBut has no effect on defence.	 <腐沼> \n瀰漫毒氣的地形。停留在此區域時，\n每回合都會減少HP。\n但對防禦沒有影響。
+ansi	 <Water surface> \nArea with footings on the surface of water.\nIf the water level is changed by magic, \nthe height of the footings change also. \n	 <水面> \n在水面上設有立足點的地形。\n若以魔法改變水位，\n立足點的高度也會隨之改變。\n
+ansi	Moving range and defensive effect are the same \nas in the plain.	移動範圍與防禦效果\n皆與平原相同。
+ansi	 <Water 1> \nArea with water coming up to the waist. Because the water\nreduces attack damage, defensive effect is acquired.\nProperty of fire, flight-type natials, and natials those\ncannot swim are not able to proceed. Moving range is\nshortened except for property of water.	 <淺水> \n水深及腰的地形。水能減輕攻擊傷害，因此具有防禦效果。\n火屬性、飛行型精靈及不會游泳的精靈無法進入。\n除水屬性外，移動範圍會縮短。
+ansi	 <Water 2> \nArea with water coming up to the shoulders. Because\nthe water reduces attack damage, defensive effect is\nacquired. Property of fire, flight-type natials,\nand natials those cannot swim are not able to proceed.\nMoving range is shortened except for property of water.	 <中水> \n水深及肩的地形。水能減輕攻擊傷害，因此具有防禦效果。\n火屬性、飛行型精靈及不會游泳的精靈無法進入。\n除水屬性外，移動範圍會縮短。
+ansi	 <Water 3> \nArea with water coming up to the head. Because \nthe water reduces attack damage, defensive effect\nis acquired. Property of fire, flight-type natials,\nand natials those cannot swim are not able to proceed.\nMoving range is shortened except for property of water. <Obstacle> 	 <深水> \n水深沒頂的地形。水能減輕攻擊傷害，因此具有防禦效果。\n火屬性、飛行型精靈及不會游泳的精靈無法進入。\n除水屬性外，移動範圍會縮短。
+ansi	 <Sky> 	 <空> 
+ansi	 <Magical Stone 1> \nA shiny stone which gives magical powers to the one who\ntouches it. High defensive effect is achieved by \nthe magical power of the stone. HP is recovered every\nturn while staying here.	 <魔晶石1> \n觸碰後能獲得魔力的閃亮石頭。\n藉由石頭的魔力，可獲得極高的防禦效果。\n停留在此處時，每回合都會回復HP。
+ansi	 <Magical Stone 2> \nA shiny stone which gives magical powers to the one \nwho touches it. High defensive effect is achieved by\nthe magical power of the stone. HP is recovered every\nturn while staying here.\n	 <魔晶石2> \n觸碰後能獲得魔力的閃亮石頭。\n藉由石頭的魔力，可獲得極高的防禦效果。\n停留在此處時，每回合都會回復HP。\n
+ansi	 <Magical Stone 3> \nA shiny stone which gives magical powers to the one \nwho touches it. High defensive effect is achieved by\nthe magical power of the stone. HP is recovered every\nturn while staying here.	 <魔晶石3> \n觸碰後能獲得魔力的閃亮石頭。\n藉由石頭的魔力，可獲得極高的防禦效果。\n停留在此處時，每回合都會回復HP。
+ansi	 <Magical Stone 4> \nA shiny stone which gives magical powers to the one \nwho touches it. High defensive effect is achieved by\nthe magical power of the stone. HP is recovered every\nturn while staying here.	 <魔晶石4> \n觸碰後能獲得魔力的閃亮石頭。\n藉由石頭的魔力，可獲得極高的防禦效果。\n停留在此處時，每回合都會回復HP。
+ansi	 <Wall> 	 <牆壁> 
+ansi	 <Fa-Rancell> \nA basic Earth Natial.\nHas no magic, but with its swiftness and long moving range,\nit will help you greatly in getting the magical stones.\nBecause its defense ability is normal, caution is advised\neven to Fire Natials.	 <法蘭塞爾> \n基本的地精靈。\n沒有魔法，但動作敏捷、移動範圍廣，\n在搶奪魔晶石時能發揮極大作用。\n防禦力普通，即使對上火精靈也要小心。
+ansi	 <Da-Colm> \nHas no magic, but its attack and defense abilities are the\nhighest among all Earth Natials.  Going against Heavens\nNatials could be possible. Long moving range and ability\nto proceed into water are its special features.	 <達科姆> \n沒有魔法，但攻擊力與防禦力是地精靈中最高的。\n甚至有可能與天精靈抗衡。\n移動範圍廣、能進入水中是其特色。
+ansi	 <Ae-Ferrion> \nEarth Natial with long distance attack capability. Because\nthe arrow flys in a parabolic line, it can go beyond\nobstacles that are not too big. It is able to attack more\nfurther when in an elevated position. Its weak points are\nthat it cannot go into water and has long OA time.	 <艾菲利昂> \n具有遠距離攻擊能力的地精靈。箭矢以拋物線飛行，\n能越過不太大的障礙物。身處高處時能攻擊得更遠。\n弱點是無法進入水中，且OA時間較長。
+ansi	 <Gia-Bro> \nThe only Earth Natial with attack magic.\nIts slow moving speed is a weak point, \nbut the magic can give wide damage to a faraway position.\nBecause it can go into water, it will be useful in\nattacking Water Natials.	 <吉亞布> \n唯一擁有攻擊魔法的地精靈。\n移動速度慢是其弱點，\n但魔法能對遠處造成大範圍傷害。\n由於能進入水中，對付水精靈時相當有用。
+ansi	 <D-Alma> \nEarth Natial with recovery magic. Although its defense\nability is high, magic resistance is low. The recovery\nrate is not high, but its long moving range makes it\nuseful in recovering damaged units on the battlefield.\nIt becomes stronger at daytime or in bright places	 <迪亞瑪> \n擁有回復魔法的地精靈。防禦力雖高，\n但魔法抗性低。回復量雖不高，但移動範圍廣，\n適合在戰場上回復受傷的單位。\n在白天或明亮處會變強。
+ansi	 <Ba-Mado> \nAn Earth Natial with flying ability.\nHas magic which can make the enemy unit unmovable.\nIt will be good to use this magic on a difficult opponent\nand then let other units attack it.\nBeing a night type, it becomes stronger in dark places.	 <巴馬多> \n具有飛行能力的地精靈。\n擁有讓敵方單位無法移動的魔法。\n可對難纏的對手施放此魔法，再讓其他單位攻擊。\n屬於夜行型，在黑暗處會變強。
+ansi	 <Reque> \nA basic Water Natial.\nHas no magic and no particular characteristics,\nbut is possible to summon with little MP. It will act as\na defense against fire. Its weak point is that it can't \nmove much except for in water.	 <雷克> \n基本的水精靈。\n沒有魔法也沒有特別的特性，但只需少量MP即可召喚。\n可作為對抗火屬性的防線。\n弱點是在水以外幾乎無法移動。
+ansi	 <Neptjunoue> \nA strong Water Natial with high attack and defense\nabilities. Because it is swift and has a long moving range,\nit will act greatly in both water and land.\nAlso has long distance attack magic.	 <涅普裘> \n攻擊力與防禦力都很高的強力水精靈。\n動作敏捷且移動範圍廣，\n在水中與陸地上都能大顯身手。\n還擁有遠距離攻擊魔法。
+ansi	 <Tarbss> \nA Natial which cannot come out from the water.\nBullets from its mouth has a very long range.\nIt will be useful in diversing Fire or Heavens Natials\nin a watery place.\nHas no magic.	 <塔布斯> \n無法離開水中的精靈。\n從口中射出的子彈射程非常遠。\n在多水的地方，可用來牽制火精靈或天精靈。\n沒有魔法。
+ansi	 <Zamilpen> \nA Water Natial with high attack and defense abilities.\nIt can also move some distance on land and has a magic\nto make the enemy unmovable.\nIt becomes stronger at daytime or in bright places.	 <薩米朋> \n攻擊力與防禦力都很高的水精靈。\n在陸地上也能移動一段距離，\n並擁有讓敵人無法移動的魔法。\n在白天或明亮處會變強。
+ansi	 <Marme> \nA Water Natial with recovery magic.\nMoving range on land is limited, but it will be useful\nfor protecting friendly units on the battlefield\nor as a healer for the Master.\nBeing a night type, it becomes stronger in dark places.	 <瑪梅> \n擁有回復魔法的水精靈。\n在陸地上的移動範圍有限，但適合在戰場上\n保護友方單位，或擔任精靈主的治療者。\n屬於夜行型，在黑暗處會變強。
+ansi	 <Tentarch> \nThe strongest among Water Natials.\nIt has especially high defense ability.\nIt also has a wide range attack magic which gives damage\naround 2 masses from itself. Ally units can also be\ndamaged, so be careful.	 <天塔奇> \n水精靈中的最強者，防禦力尤其高。\n還擁有大範圍攻擊魔法，\n能對自身周圍2格造成傷害。\n友方單位也會受到傷害，請多加小心。
+ansi	 <Hepitus> \nA basic Fire Natial. Movement is a bit slow,\nbut has high attack power.\nHas no magic.\nIt will act useful against Heavens Natials\nas well as Earth Natials.	 <赫比特> \n基本的火精靈。移動稍慢，\n但攻擊力高。\n沒有魔法。\n對付天精靈和地精靈\n都能發揮作用。
+ansi	 <Oonevievle> \nA strong Fire Natial.\nHas no magic.\nIt has especially wide moving range\nand high attack power. Also effective\nagainst Earth Natials.	 <烏涅維勒> \n強力的火精靈。\n沒有魔法。\n移動範圍特別廣，\n攻擊力也很高，\n對地精靈同樣有效。
+ansi	 <Blexe> \nFire Natial with cross-shaped stick.\nHas wide moving range and long distance attack.\nAttack range from an elevated position is a bit wide,\nbut since the cross-shaped stick flys in a straight line,\nit is highly affected by obstacles.	 <布雷克> \n持十字形棍棒的火精靈。\n移動範圍廣，能進行遠距離攻擊。\n在高處時攻擊範圍會稍微擴大，\n但十字棍以直線飛行，\n極易受障礙物影響。
+ansi	 <Dullmdaler> \nA Fire Natial.\nHas high magic resistance, but the attack and \ndefense power are a bit low. It has magic which can\ngive damage around itself.\nBeing a night type, it becomes stronger in dark places.	 <杜姆達勒> \n火精靈。\n魔法抗性高，但攻擊力與防禦力稍低。\n擁有能對自身周圍造成傷害的魔法。\n屬於夜行型，在黑暗處會變強。
+ansi	 <Zenosblead> \nThe highest class Fire Natial.\nIt is the most swift among Fire Natials.\nAlso has long distance attack magic.\nIt will be useful in diverse situations.	 <傑諾布雷> \n最高等級的火精靈，\n是火精靈中速度最快的。\n還擁有遠距離攻擊魔法，\n能在各種情況下派上用場。
+ansi	 <Greon> \nA Fire Natial with the ability to fly.\nIt will be useful in assault with its\nwide range of movement and swiftness.\nIts weak point is low defense and magical resistance.\nIt becomes stronger at daytime or in bright places.	 <格雷昂> \n具有飛行能力的火精靈。\n憑藉寬廣的移動範圍與敏捷，\n適合用於突襲。\n弱點是防禦力與魔法抗性低。\n在白天或明亮處會變強。
+ansi	 <Pelitt> \nA Heavens Natial. Does not go into battle because\nits attack and defense power are the lowest.\nAn important Natial with condition recovery magic.\nIt will be useful in siezing strategic positions\nby using its swiftness and the ability to fly.	 <佩利特> \n天精靈。攻擊力與防禦力最低，\n因此不適合參與戰鬥。\n擁有狀態回復魔法，是重要的精靈。\n可利用其敏捷與飛行能力搶佔要地。
+ansi	 <Currier-Bell> \nA Heavens Natial with high attack power.\nThe magic it has can give damage within a certain range\nignoring any obstacles in its way.\nAble to fly, if teamed up, it can sneak up\non the enemy.	 <庫里貝爾> \n攻擊力高的天精靈。\n其魔法能無視途中的障礙物，\n對一定範圍內造成傷害。\n能飛行，若組隊行動，可偷襲敵人。
+ansi	 <Amoltamiss> \nA Heavens Natial with bow and arrow. It is able to\nattack in a wide range on an elevated position.\nIf teamed up with flying units, it could go straight to\na favorable position.\nBeing a night type, it becomes stronger in dark places.	 <阿莫塔米> \n持弓箭的天精靈。位於高處時\n能進行大範圍攻擊。\n若與飛行單位組隊，能直接前往有利位置。\n屬於夜行型，在黑暗處會變強。
+ansi	 <Guene-Foss> \nA basic Heavens Natial. Because it has wide moving range\nand ability to fly, it is useful in siezing strategic\npositions. Its long distance attack magic can attack\nignoring any obstacles in its way.\nIt becomes stronger at daytime or in bright places.	 <格涅佛斯> \n基本的天精靈。移動範圍廣且能飛行，\n適合搶佔要地。其遠距離攻擊魔法\n能無視途中的障礙物進行攻擊。\n在白天或明亮處會變強。
+ansi	 <Fifenall> \nA Heavens Natial with recovery magic.\nIts recovery point is the highest among all.\nIt has many places to be useful such as recovering\nfriendly units or to protect the Master.	 <菲芬納> \n擁有回復魔法的天精靈。\n回復量是所有精靈中最高的。\n可用於回復友方單位或保護精靈主，\n用途相當廣泛。
+ansi	 <Regna-Croxe> \nA Heavens Natial of the highest class. It has wide moving\nrange and high attack and defense power. It also has\na wide range attack magic which can give damage even to\nthe friendly units, so caution is advised when using.	 <雷格克羅> \n最高等級的天精靈。移動範圍廣，\n攻擊力與防禦力都高。還擁有\n大範圍攻擊魔法，連友方單位也會受到傷害，\n使用時請多加小心。
+ansi	 <Fighter> \nAttack, defense, swiftness are quite high.\nBut has low magical power. Close combat is possible\nand its specialty is flying kick.	 <格鬥家> \n攻擊、防禦、敏捷都相當高，\n但魔力低。可進行近身戰，\n拿手絕招是飛踢。
+ansi	 <Duke> \nAttack, magical power and swiftness are quite high.\nBut defense is very low.\nAnother weak point is that its moving range is only 3.\nIt can attack adjacent enemy with the sword.	 <公爵> \n攻擊、魔力與敏捷都相當高，\n但防禦非常低。\n另一個弱點是移動範圍只有3。\n能以劍攻擊相鄰的敵人。
+ansi	 <Swordsman> \nBoth attack and magical power are quite high.\nBut low defense power is a drawback.\nIt could attack by unsheathing its sword very quickly.	 <劍士> \n攻擊與魔力都相當高，\n但防禦低是其缺點。\n能以極快的拔劍速度發動攻擊。
+ansi	 <Knight> \nMagic power is low, and lacks in swiftness.\nBut attack and defense power is very high.\nAnd also, has high magical resistance. In close combat,\nattacking adjacent enemy with the spear is possible.	 <騎士> \n魔力低，也缺乏敏捷，\n但攻擊與防禦非常高，\n魔法抗性也高。近身戰時，\n能以長槍攻擊相鄰的敵人。
+ansi	 <Palladine> \nAttack, defense, and magical power are very high.\nBut slow speed is its drawback.\nAble to attack adjacent enemy with a sword.	 <聖騎士> \n攻擊、防禦與魔力都非常高，\n但速度慢是其缺點。\n能以劍攻擊相鄰的敵人。
+ansi	 <Shadow> \nSwiftness, moving range, and long distance attack are\nits features. Defense and magic resistance are a bit low.\nThe shuriken has a range of 4 masses.	 <暗影> \n特色是敏捷、移動範圍廣及遠距離攻擊。\n防禦與魔法抗性稍低。\n手裏劍的射程為4格。
+ansi	 <Ranger> \nHas well balanced abilities.\nDoesn't have any strong or weak points. The arrow,\nwith a range of 6 masses, can attack very far.	 <遊俠> \n能力均衡，\n沒有特別的長處或短處。\n弓箭射程達6格，能攻擊很遠的敵人。
+ansi	 <Savage> \nThe swiftness and moving points are both 5.\nAttack and defense are also quite high.\nBut very low magic power is a weak point.\nThe stone it throws has a range of 4 masses.	 <蠻族> \n敏捷與移動力皆為5。\n攻擊與防禦也相當高，\n但魔力非常低是其弱點。\n投擲石頭的射程為4格。
+ansi	 <Thief> \nVery swift, and also has 6 moving points.\nIts weak point is low defense and magic powers.\nThe range of the throwing knife is 5 masses.	 <盜賊> \n非常敏捷，移動力也有6。\n弱點是防禦與魔力低。\n飛刀的射程為5格。
+ansi	 <Bird> \nHas high magical power. But with low defense\nand magical defense, not suitable for close combat.\nThe singing attack is not so strong.	 <鳥人> \n魔力高，但防禦與魔法防禦低，\n不適合近身戰。\n歌聲攻擊的威力不太強。
+ansi	 <Sister> \nMagical power and magical defense are both high.\nBut slow speed is its drawback.\nAttacking with the stick dosen't have much power.	 <修女> \n魔力與魔法防禦都高，\n但速度慢是其缺點。\n以杖攻擊的威力不大。
+ansi	 <Sorcerer> \nHas very high magical power. But moving range is\njust 3 masses. Because its defense power is very low,\nit is not sutable for close combat with the enemy.\nAttacking with the stick dosen't have much power.	 <術士> \n魔力非常高，但移動範圍只有3格。\n防禦非常低，\n不適合與敵人近身戰。\n以杖攻擊的威力不大。
+ansi	 <Witch> \nHas very high magical power. With its low defense and\nmagic defense, is not suitable for close combat.\nAttacking with the stick dosen't have much power.	 <魔女> \n魔力非常高。防禦與魔法防禦低，\n不適合近身戰。\n以杖攻擊的威力不大。
+ansi	 <Monk> \nHas well balanced ability.\nClose combat is also possible to a certain extent.\nAttack to an adjacent enemy with concentrated spirit\nis possible.	 <武僧> \n能力均衡，\n也能進行一定程度的近身戰。\n能以凝聚的氣攻擊相鄰的敵人。
+ansi	 <Spirit> \nHas moving range of 6.\nVery low defense is its weak point.\nIts magic defense also being low, not suitable for\nclose combat.	 <靈體> \n移動範圍為6。\n弱點是防禦非常低。\n魔法防禦也低，不適合近身戰。
+ansi	 <Beast> \nHas moving range of 5.\nLow magic defense is its weak point.\nAttack with the sword has quite a power, \nbut close combat is not recommended.	 <獸人> \n移動範圍為5。\n弱點是魔法防禦低。\n用劍攻擊相當有威力，\n但不建議近身戰。
+ansi	 <Nightmare> \nHas very high magic defense.\nLow defense is its weak point.\nIt is able to attack adjacent enemy.	 <夢魘> \n魔法防禦非常高。\n弱點是防禦低。\n能攻擊相鄰的敵人。
+ansi	 <Frauline> \nMagical defense and swiftness is quite high.\nBut attack and defense power are quite low.\nTherefore close combat is not recommended.	 <千金> \n魔法防禦與敏捷相當高，\n但攻擊與防禦相當低，\n因此不建議近身戰。
+ansi	 <Magician> \nIt seems that she wandered into the game \nwhile chasing after someone.\nHer magic power seems very high.\nDefense power seems very low because\nshe is not wearing much underneath her cape.	 <魔術師> \n她似乎是為了追某人，\n而誤闖進遊戲裡。\n魔力看來非常高。\n斗篷底下似乎沒穿多少衣服，\n防禦力看來非常低。
+ansi	 <Fugitive> \nA swordsman with a few words.\nHe is known to have found the source of power.\nAlso has some magic power.\nA very sticky female magician is chasing after him.	 <逃亡者> \n沉默寡言的劍士。\n據說他找到了力量的源頭。\n也具備一些魔力。\n有個非常纏人的女魔法師一直在追他。
+ansi	 <Bounty Hunter> \nUnlike other elves, she is a type with high attack power\nand low magical power.\nShe looks like a bounty hunter, \nbut dosen't seem to have earned much.	 <賞金獵人> \n與其他妖精不同，她屬於攻擊力高、\n魔力低的類型。\n外表看似賞金獵人，\n但似乎沒賺到什麼錢。
+ansi	 <Monster> \nA creature with wings, fangs and little fur on\nits back side. It shoots flame from its mouth,\nbut its round body makes it look friendly.\nIt moves fast but magic power is low.	 <魔物> \n長著翅膀、尖牙，背上有些許毛的生物。\n會從口中噴出火焰，\n但圓滾滾的身體讓牠看起來很親切。\n行動迅速，但魔力低。
+ansi	 <Pilgrims> \nA boy and a girl on a pilgrimage.\nIt seems that the girl looks stronger and the boy is\nalwas being enslaved. The girl is on the boy's shoulders,\nlimiting the moving range.	 <巡禮者> \n正在巡禮的一對少年少女。\n看起來女孩比較強勢，男孩總是被使喚。\n女孩坐在男孩的肩膀上，\n因此移動範圍受限。
+ansi	 <Shaman at Dawn> \nA gentle-looking elf girl.\nPracticing to be a shaman, magic power is very high.\nShe has mysterious power, and it might be dangerous to\nmake her angry.	 <黎明巫女> \n外表溫柔的妖精少女。\n正在修行成為巫女，魔力非常高。\n擁有神祕的力量，\n惹她生氣可能會很危險。
+ansi	 <Adventurer> \nBeing on many adventures from youth,\nhis swordsmanship is at top class.\nHe is said to have adventured an ancient city\nfloating in the sky.	 <冒險家> \n自幼便歷經無數冒險，\n劍術堪稱一流。\n據說他曾探訪過一座\n漂浮於空中的古代都市。
+ansi	 <Goddesses> \nGoddesses worshiped in the ancient city.\nBeing goddesses, magical powers are very high.\nThe one on the right is Leah, and Feena is to the left.\nIt is not wise to get into close combat with them.	 <女神> \n受古代都市崇拜的女神。\n身為女神，魔力極為強大。\n右邊是蕾亞，左邊是菲娜。\n與她們近身交戰並非明智之舉。
+ansi	 <A Rare Beast> \nNothing detailed such as habitats or ecology\nis known about it.\nIt is a fad among wealthy people\nto have these creatures as pets.\nDon't underestimate them.	 <珍獸> \n其棲息地與生態等細節\n至今仍無人知曉。\n在富人之間，\n飼養這種生物當寵物蔚為風潮。\n可別小看牠們。
+ansi	 <Uptide> \nA support magic which raises the water level for 2 hours.\nIf magic is cast again while it is still in effect,\nthe magic lasts 2 more hours from the time left.	 <漲潮> \n使水位上升 2 小時的輔助魔法。\n若在效果持續期間再次施放，\n將從剩餘時間再延長 2 小時。
+ansi	 <Downtide> \nA support magic which drops the water level for 2 hours.\nIf magic is cast again while it is still in effect,\nthe magic lasts 2 more hours from the time left.	 <退潮> \n使水位下降 2 小時的輔助魔法。\n若在效果持續期間再次施放，\n將從剩餘時間再延長 2 小時。
+ansi	 <Vanish> \nAn attack magic which gives great damage on the enemy.\nThe attack range is up to 3 masses.\nThe damage given is affected by the caster's magical power,\ntarget's magic defense direction and topographical effect.\nIt is not affected by the target's property.	 <消滅> \n對敵人造成重大傷害的攻擊魔法。\n攻擊範圍最遠 3 格。\n傷害受施法者的魔力、\n目標的魔法防禦方向及地形效果影響。\n不受目標屬性影響。
+ansi	 <Bless> \nMagic which recovers all of friendly Natials' HP by 1 point.\nAll friendly Natials within the map is recovered.	 <祝福> \n使我方所有精靈的 HP 回復 1 點的魔法。\n地圖上所有我方精靈皆可回復。
+ansi	 <Medic> \nMagic which cures Natials that are frozen or turned\ninto stone.\nThe range is 3 masses.	 <醫治> \n治癒遭冰凍或石化之精靈的魔法。\n範圍為 3 格。
+ansi	 <Conjurate> \nMagic which turns the enemy into metal.\nThe effective time differs from the caster's magic power.\nThe range is 3 masses.	 <金屬化> \n將敵人變為金屬的魔法。\n效果時間依施法者的魔力而異。\n範圍為 3 格。
+ansi	  Scenario Mode  	    劇情模式     
+ansi	   Expert Mode   	    專家模式     
+ansi	   Free Battle   	    自由對戰     
+ansi	 Network Battle  	    連線對戰     
+ansi	    Load Data    	    讀取存檔     
+ansi	      Quit       	      結束       
+ansi	Continue data found.\nThe continue data is erased when loaded.\nDo you wish to load the continue data?	找到中斷存檔。\n讀取後中斷存檔將被刪除。\n要讀取中斷存檔嗎？
+ansi	But first...\nTell me about yourself.	不過在那之前……\n先說說你自己吧。
+ansi	Now I know enough about you.	我已充分了解你了。
+ansi	Now I will give the\n4 basic types of Natials\nto you.	現在，我將賜予你\n4 種基本的精靈。
+ansi	Come... Let's go.\nOnward for a new adventure...	來吧……出發吧。\n邁向新的冒險……
+ansi	You have come here\nlooking for a new adventure.\nYour great wish...\nI will accept.	你為了追尋\n新的冒險而來到此地。\n你那遠大的心願……\n我接受了。
+ansi	24 types of Natials and\n6 magics,\nThey all belong to you now.	24 種精靈與\n6 種魔法，\n如今全都屬於你了。
+ansi	Let us go.\nTo the scene of the great battle...	我們走吧。\n前往那場大戰的舞台……
+ansi	You have come to the market looking for a new sword.\nYou go past the crowd into the weapon shop and there\nyou find a marvelous looking sword. But the sword's\nprice was far from what you could pay. When you were\njust glazing at the sword, the shopkeeper goes to the\nbathroom for a while. There were no other customer\nin the shop besides you, and no one is looking.\nAnd it is still very much crowded with people outside.	你為了買一把新劍而來到市集。\n穿過人群走進武器店，你發現了一把\n精美絕倫的劍，但價格遠超出你能負擔的範圍。\n正當你凝視著那把劍時，店主暫時去了廁所。\n店裡除了你沒有其他客人，也沒有人在看。\n而店外依舊人潮洶湧。
+ansi	While wlaking along the square, you find people gathered\naround. A clown was being applaused pulling out some\npigeons from his pocket and flying them away.\nIn frint of the clown, there was a hat turned over with\na few coins the audience threw in.\nAnd now the clown began to perform a magic using cards.\nHowever, you saw that magic before and already know that\nit's just a fraud trick...	你走在廣場上，發現一群人聚集在那裡。\n一名小丑從口袋裡掏出幾隻鴿子放飛，贏得滿堂喝采。\n小丑面前擺著一頂翻過來的帽子，\n裡頭有幾枚觀眾丟進去的硬幣。\n接著小丑開始表演紙牌魔術。\n然而你以前就看過這個魔術，\n早已知道那不過是騙人的把戲……
+ansi	You were a mere footsoldier, but your bravery from the last\nexpedition was recognized and got to recieve reward from\nthe king. At the palace, the king commendates you and tells\nyou to choose one of three rewards freely.\nWhich reward will you choose?\n 	你原本只是個小兵，但在上次遠征中的英勇表現受到肯定，\n因而獲得國王的賞賜。在王宮裡，國王嘉許了你，\n並要你從三種獎賞中任選其一。\n你會選擇哪一種獎賞呢？\n 
+ansi	You are the one praised as the world's finest sculpter.\nBut your first apprentice has started his own career and \nachieved enough skill to compete with you.\nThe landlord commands the two of you to compete for\na statue of the goddess to donate to the temple.\nThe two of you were invited to the landlord's home and\nshowed each one's piece. And when you saw your apprentice's\nwork, you felt beaten. But the landlord has chosen your work.\nWhat will you do...	你是被譽為世上首屈一指的雕刻家。\n然而你的首位弟子已經自立門戶，\n技藝之高足以與你一較高下。\n領主命令你們兩人一較長短，\n要為神殿獻上一尊女神像。\n你們兩人受邀至領主宅邸，各自展示了作品。\n當你看到弟子的作品時，便覺得自己輸了。\n但領主卻選中了你的作品。\n你會怎麼做……
+ansi	You have found a young fox caught in a hunter's trap.\nYou felt pity, but the wounds were deep and seemed it\nwouldn't live for long even if you let it free.\nAnd it goes against hunters' rules to touch other\nhunter's catch.\nSo you decide to leave but the young fox cries\nas if it were begging you.\nWill you let go of the young fox?	你發現一隻幼狐被困在獵人的陷阱裡。\n你心生憐憫，但牠傷勢很重，\n就算放了牠，恐怕也活不了多久。\n而且碰觸其他獵人的獵物，\n違反了獵人間的規矩。\n於是你決定離去，幼狐卻彷彿在哀求你般哀鳴不止。\n你要放走這隻幼狐嗎？
+ansi	A strong earthquake has occured and damaged the church wall.\nIf not repaired at once, it is likely to collapse.\nBut the priest blocks the magical tombstone strongly.\nThe most damaged wall is near the magical tombstone\nand if it isn't moved, repair is impossible. But it is said\nthat if the magical tombstone is moved, the magic seal breaks\nand disaster would occur.\nYou were the one ordered to repair the church...\nWhat will you do?	一場強烈地震發生，教會的牆壁因此受損。\n若不立刻修補，恐怕會倒塌。\n但神父極力阻止任何人碰觸魔法墓碑。\n受損最嚴重的牆壁就在魔法墓碑旁，\n若不移開墓碑便無法修補。但據說\n一旦移動魔法墓碑，魔法封印就會解除，\n災厄將隨之降臨。\n而奉命修補教會的人正是你……\n你會怎麼做？
+ansi	You were on a night patrol and ran into something strange.\nA beast you have never seen before had a poor livestock\nin its custody. It could be the magical beast\nrumored to appear these days.\nFortunately, it doesn't know you are looking.\nIf you follow it, you might get to find out where it lives.\nWhat will you do?	你在夜間巡邏時，撞見了一件怪事。\n一隻從未見過的野獸正叼著一頭可憐的家畜。\n牠或許就是近來傳聞中出沒的魔獸。\n所幸牠並未發覺你正在看著牠。\n若跟蹤牠，或許能找出牠的巢穴。\n你會怎麼做？
+ansi	You have decided to go together with a man you got to know\nduring your travel. Littel after going inside a deep forest,\nthe man sprained his ankle stepping in a muddy ground.\nHe is able to walk somehow, but it seems impossible \nto reach the next inn while daylight.\nIf you turn back, it is possible to return to the inn you \nstayed last night although you get to waste a day for it.\nThe man insists on going forward not to mind him, but...\n 	你決定與旅途中結識的男子結伴同行。\n走進一片幽深的森林後沒多久，\n那名男子踩進泥濘，扭傷了腳踝。\n他勉強還能走路，但看來無法在天黑前\n抵達下一間旅店。\n若是折返，雖然會白白浪費一天，\n但還能回到昨晚投宿的旅店。\n男子堅持要你別管他、繼續前進，但……\n 
+ansi	Steal the sword and run away.	偷走那把劍逃跑。
+ansi	Buy a cheaper sword.	買一把便宜的劍。
+ansi	Look for a way to make money.	想辦法賺錢。
+ansi	Go past by.	直接走過。
+ansi	Stop and look.	停下來觀看。
+ansi	Tell one of the audience how it's done.	告訴某位觀眾魔術的手法。
+ansi	Fancy jewelry	華麗的珠寶
+ansi	A storage full of wheat	滿倉的小麥
+ansi	The status of an officer	軍官的地位
+ansi	Recieve the honor.	欣然接受這份榮譽。
+ansi	Admit your defeat and retire.	承認失敗並引退。
+ansi	Suggest to make it once more.	提議重新比一次。
+ansi	Let the fox go.	放走幼狐。
+ansi	Leave it as it is.	置之不理。
+ansi	Go on with the repair.	照常進行修補。
+ansi	Repair to the possible extent.	在可行範圍內修補。
+ansi	Follow it alone.	獨自跟蹤牠。
+ansi	Call for backup.	呼叫支援。
+ansi	Forget what you have seen.	忘掉剛才所見。
+ansi	Go on by yourself.	獨自繼續前進。
+ansi	Go back with the man.	與男子一起折返。
+ansi	Carry the man on your back.	揹著男子前進。
+ansi	You have selected the Shine card.\nIt stands for light and justice.	你選擇了「光輝」之牌。\n它象徵光明與正義。
+ansi	You have selected the Twilight card.\nIt stands for twilight, anxiety and neutrality.	你選擇了「黃昏」之牌。\n它象徵黃昏、不安與中庸。
+ansi	You have selected the Shade card.\nIt stands for shade, dakness and evil.	你選擇了「陰影」之牌。\n它象徵陰影、黑暗與邪惡。
+ansi	You have selected the Sacred Book card.\nIt shows faith, devotion and tranquility.	你選擇了「聖典」之牌。\n它代表信仰、奉獻與寧靜。
+ansi	You have selected the Emblem card.\nIt stands for honor, power, loyalty and battle.	你選擇了「紋章」之牌。\n它象徵榮譽、力量、忠誠與戰鬥。
+ansi	You have selected the Fair card.\nIt stands for beauty, glory and attachment.	你選擇了「華美」之牌。\n它象徵美麗、榮耀與執著。
+ansi	You have selected the Dream card.\nIt stands for illusion and fantasy.	你選擇了「夢想」之牌。\n它象徵虛幻與幻想。
+ansi	You have selected the Karma card.\nIt stands for reality and fate.	你選擇了「宿業」之牌。\n它象徵現實與命運。
+ansi	You have selected the Trust card.\nIt stands for trust, human relations and concern.	你選擇了「信賴」之牌。\n它象徵信賴、人際關係與關懷。
+ansi	You have selected the Vacant card.\nIt stands for nothing and emptiness.	你選擇了「虛無」之牌。\n它象徵虛無與空洞。
+ansi	You have selected the Ego card.\nIt stands for oneself and self reality.	你選擇了「自我」之牌。\n它象徵自身與自我的真實。
+ansi	You are a power struggling between dream and nothing.\nYou are lead into this world as a Fighter.	你是在夢想與虛無之間掙扎的力量。\n你將以「格鬥家」之身被引領至這個世界。
+ansi	You are a power concentrated on realizing your dream.\nYou are lead into this world as a Duke.	你是專注於實現夢想的力量。\n你將以「公爵」之身被引領至這個世界。
+ansi	Your fate is to search for relentless power.\nYou are lead into this world as a Swordsman.	你的宿命是追尋無止境的力量。\n你將以「劍士」之身被引領至這個世界。
+ansi	You are a powerful trust and a dream.\nYou are lead into this world as a Knight.	你是強大的信賴與夢想。\n你將以「騎士」之身被引領至這個世界。
+ansi	You are one who brings hope to this world.\nYou are lead into this world as a Palladine.	你是為這個世界帶來希望之人。\n你將以「聖騎士」之身被引領至這個世界。
+ansi	Your fate is to live in the darkness.\nYou are lead into this world as a Shadow.	你的宿命是活在黑暗之中。\n你將以「暗影」之身被引領至這個世界。
+ansi	You have a fate to seek after beauty.\nYou are lead into this world as a Ranger.	你的宿命是追求美。\n你將以「遊俠」之身被引領至這個世界。
+ansi	You seek after belief and stand against fate.\nYou are lead into this world as a Savage.	你追尋信念，與命運抗衡。\n你將以「蠻族」之身被引領至這個世界。
+ansi	You are an obscurance shaking between profession and trust.\nYou are lead into this world as a Thief.	你是在天職與信賴之間動搖的朦朧存在。\n你將以「盜賊」之身被引領至這個世界。
+ansi	You are an empty space playing beauty and dream.\nYou are lead into this world as a Bird.	你是玩弄美與夢想的虛空。\n你將以「鳥人」之身被引領至這個世界。
+ansi	You are a light shed upon the darkness of this world.\nYou are lead into this world as a Sister.	你是照亮這世間黑暗的一道光。\n你將以「修女」之身被引領至這個世界。
+ansi	You have a profession to seek after truth.\nYou are lead into this world as a Sorcerer.	你肩負追尋真理的天職。\n你將以「術士」之身被引領至這個世界。
+ansi	You are a dream which brings upon the beauty of trust.\nYou are lead into this world as a Witch.	你是帶來信賴之美的夢想。\n你將以「魔女」之身被引領至這個世界。
+ansi	You are just a nobody who is in charge of fate called religion.\nYou are lead into this world as a Monk.	你不過是個背負著名為信仰之宿命的凡人。\n你將以「武僧」之身被引領至這個世界。
+ansi	You are a dream who believes is being.\nYou are lead into this world as a Spirit.	你是相信自身存在的夢想。\n你將以「靈體」之身被引領至這個世界。
+ansi	You are a power to find your own destiny.\nYou are lead into this world as a Beast.	你是找尋自身命運的力量。\n你將以「獸人」之身被引領至這個世界。
+ansi	You are the one who commands the darkness.\nYou are lead into this world as a Nightmare.	你是支配黑暗之人。\n你將以「夢魘」之身被引領至這個世界。
+ansi	You are one who dreams of beauty.\nYou are lead into this world as a Frauline.	你是夢想著美麗之人。\n你將以「千金」之身被引領至這個世界。
+ansi	You are one who chases forever.\nYou are lead into this world as a Magician.	你是追尋永恆之人。\n你將以「魔術師」之身被引領至這個世界。
+ansi	You are a fate who was dragged in.\nYou are lead into this world as a Fugitive.	你是被捲入其中的宿命。\n你將以「逃亡者」之身被引領至這個世界。
+ansi	You are one who chases after your dream.\nYou are lead into this world as a Bounty Hunter.	你是追逐自身夢想之人。\n你將以「賞金獵人」之身被引領至這個世界。
+ansi	You are a power with strong will.\nYou are lead into this world as a Monster.	你是意志堅強的力量。\n你將以「魔物」之身被引領至這個世界。
+ansi	You are the torch of hope.\nYou are lead into this world as a Pilgrim.	你是希望的火炬。\n你將以「巡禮者」之身被引領至這個世界。
+ansi	You are a will to shed light on the darkness.\nYou are lead into this world as a Shaman of the Dawn.	你是照亮黑暗的意志。\n你將以「黎明巫女」之身被引領至這個世界。
+ansi	You are a deep knowledge and curiosity.\nYou are lead into this world as an Adventurer.	你是深邃的知識與好奇心。\n你將以「冒險家」之身被引領至這個世界。
+ansi	You are a bright light of love.\nYou are lead into this world as Goddesses.	你是愛的耀眼光芒。\n你將以「女神」之身被引領至這個世界。
+ansi	You are a truly rare shine.\nYou are lead into this world as a Rare Beast.	你是真正稀有的光輝。\n你將以「珍獸」之身被引領至這個世界。
+ansi	You have attack power and\nswiftness. High defense power\nwill be of help, too. Although\nthe magic power is a bit low,\nyou have enough makings for a master.	你具備攻擊力與敏捷，\n高防禦力也會派上用場。\n雖然魔力稍低，\n但你仍具備成為精靈主的充分資質。
+ansi	You have magical powers and\nswiftness. Although defense\npower and moving range are low,\nyou have enough makings for a master.	你具備魔力與敏捷。\n雖然防禦力與移動範圍較低，\n但你仍具備成為精靈主的充分資質。
+ansi	You have attack power and magic.\nAlthough defense is a bit low,\nyou have enough makings for a master.	你具備攻擊力與魔力。\n雖然防禦力稍低，\n但你仍具備成為精靈主的充分資質。
+ansi	You have high attack power, defense,\nand magical defense. Although magic\nand speed are not enough,\nyou have enough makings for a master.	你的攻擊力、防禦力與\n魔法防禦都很高。\n雖然魔力與速度不足，\n但你仍具備成為精靈主的充分資質。
+ansi	You have outstanding attck, defense\nand magic powers. Although you \nhave slow speed as a drawback,\nyou have enough makings for a master.	你的攻擊力、防禦力與\n魔力都相當出色。\n雖然速度緩慢是缺點，\n但你仍具備成為精靈主的充分資質。
+ansi	You have speed, long moving range\nand long distance attack.\nThe defense is a bit low, but\nyou have enough makings for a master.	你具備速度、寬廣的移動範圍\n與遠距離攻擊能力。\n雖然防禦力稍低，\n但你仍具備成為精靈主的充分資質。
+ansi	You don't have special features,\nbut no weak points either. Your long\ndistance attack will be of much help.\nYou have enough makings for a master.	你雖沒有特別的長處，\n卻也沒有弱點。\n你的遠距離攻擊將大有助益。\n你具備成為精靈主的充分資質。
+ansi	You have high attack, defense powers, \nspeed and moving range. Although\nmagic powers are not that high,\nyou have enough makings for a master.	你的攻擊力、防禦力、速度\n與移動範圍都很高。\n雖然魔力不算太高，\n但你仍具備成為精靈主的充分資質。
+ansi	You have high speed and moving range.\nAlthough magic powers are not\nthat high,\nyou have enough makings for a master.	你的速度與移動範圍都很高。\n雖然魔力不算太高，\n但你仍具備成為精靈主的充分資質。
+ansi	You have high magic power. Although \ndefense and magic defense is low,\nyou have enough makings for a master.	你的魔力很高。\n雖然防禦與魔法防禦較低，\n但你仍具備成為精靈主的充分資質。
+ansi	Your magic power and magic defense\nare outstanding. Although speed\nis not that high,\nyou have enough makings for a master.	你的魔力與魔法防禦都相當出色。\n雖然速度不算太高，\n但你仍具備成為精靈主的充分資質。
+ansi	You have high magic power.Although\nlow speed and defense is a weak point,\nyou have enough makings for a master.	你的魔力很高。\n雖然速度慢、防禦低是弱點，\n但你仍具備成為精靈主的充分資質。
+ansi	You have high magic power. Although \ndefense and speed are not that high,\nyou have enough makings for a master.	你的魔力很高。\n雖然防禦與速度不算太高，\n但你仍具備成為精靈主的充分資質。
+ansi	You have a well-balanced ability.\nYou have enough makings for a master.	你的能力相當均衡。\n你具備成為精靈主的充分資質。
+ansi	You have high magic power and moving\nrange. The only weak point is low\ndefense power, but\nyou have enough makings for a master.	你的魔力與移動範圍都很高。\n唯一的弱點是防禦力偏低，\n但你仍具備成為精靈主的充分資質。
+ansi	You have high attack and magic power.\nLow magic defense acts as a weak point\nbut,\nyou have enough makings for a master.	你的攻擊力與魔力都很高。\n雖然魔法防禦偏低是弱點，\n但你仍具備成為精靈主的充分資質。
+ansi	Your magic defense is very high.\nAlthough defense power is not that high,\nyou have enough makings for a master.	你的魔法防禦非常高。\n雖然防禦力不算太高，\n但你仍具備成為精靈主的充分資質。
+ansi	You have magic defense and speed.\nThe defense is not very high, but\nyou have enough makings for a master.	你具備魔法防禦與速度。\n雖然防禦力不算很高，\n但你仍具備成為精靈主的充分資質。
+ansi	You have plenty of high magic power.\nLow speed and defense power are\ndrawbacks, but\nyou have enough makings for a master.	你擁有極高的魔力。\n雖然速度與防禦力偏低，\n但你仍具備成為精靈主的充分資質。
+ansi	You have high attack and defense power.\nMagic defense is low, but\nyou have enough makings for a master.	你的攻擊力與防禦力都很高。\n雖然魔法防禦偏低，\n但你仍具備成為精靈主的充分資質。
+ansi	You have high attack power and speed.\nMagic power is a bit low, but\nyou have enough makings for a master.	你的攻擊力與速度都很高。\n雖然魔力稍低，\n但你仍具備成為精靈主的充分資質。
+ansi	You have high attack power and speed.\nAlthough magic powers are very low,\nyou have enough makings for a master.	你的攻擊力與速度都很高。\n雖然魔力非常低，\n但你仍具備成為精靈主的充分資質。
+ansi	You have high magical power and speed.\nAlthough moving range is a bit short,\nyou have enough makings for a master.	你的魔力與速度都很高。\n雖然移動範圍稍短，\n但你仍具備成為精靈主的充分資質。
+ansi	You have high attack power and magic.\nAlthough defense and speed are low,\nyou have enough makings for a master.	你的攻擊力與魔力都很高。\n雖然防禦與速度偏低，\n但你仍具備成為精靈主的充分資質。
+ansi	You have fine attack and defense powers.\nAlthough magic powers are a bit low,\nyou have enough makings for a master.	你的攻擊力與防禦力都很出色。\n雖然魔力稍低，\n但你仍具備成為精靈主的充分資質。
+ansi	You have high magical power.\nAlthough defense and speed are not enough,\nyou have enough makings for a master.	你的魔力很高。\n雖然防禦與速度不足，\n但你仍具備成為精靈主的充分資質。
+ansi	You have fine speed and moving range.\nAlthough defense is a bit low,\nyou have enough makings for a master.	你的速度與移動範圍都很出色。\n雖然防禦力稍低，\n但你仍具備成為精靈主的充分資質。
+ansi	Master making	精靈主誕生
+ansi	Map Information Wndow	地圖資訊視窗
+ansi	Disconnect	中斷連線
+ansi	Setting Up	設定中
+ansi	Setup Complete	設定完成
+ansi	You   : 	我方  : 
+ansi	Other : 	對方  : 
+ansi	Master Information Window	精靈主資訊視窗
+ansi	 Computer	   電腦  
+ansi	  Other	  對方 
+ansi	   You	  我方
+ansi	   User	   玩家
+ansi	A top in the form of a marionette.\nThe figure spinning with excellent balance gives\nsense of security to the one looking at it.\nIt is used to summon the Earth Natial, Pa-Rancell.	以傀儡為造型的陀螺。\n它以絕妙的平衡旋轉的姿態，\n能帶給觀看者一種安心感。\n用於召喚地之精靈「法蘭塞爾」。
+ansi	A statue of a giant made in the early ages.\nTogether with the earth, it kept its original form.\nIt is because it was influenced from the strata\nfor being underground for a long time.\nUsed for summoning the Earth Natial, Da-Colm.	上古時代製作的巨人像。\n它與大地一同保留了原本的形貌。\n這是因為長年埋藏地底，\n受到地層影響之故。\n用於召喚地之精靈「達科姆」。
+ansi	A hairband with magic implanted by an ancient sorcerer.\nIt is told that victory is brought to the one wearing it.\nBut by the reaction of the magic, it also brings about\nmisfortune of the same scale.\nUsed for summoning the Earth Natial, Ae-Ferrion.	由古代術士注入魔力的髮帶。\n據說能為配戴者帶來勝利。\n但由於魔力的反作用，\n也會帶來同等程度的災厄。\n用於召喚地之精靈「艾菲利昂」。
+ansi	A wooden statue resembling the gods of paganism.\nThis god seems to have been the object of fear.\nIts shape looks like many heads put together\nand doesn't have any arms or legs.\nUsed for summoning the Earth Natial, Gia-Bro.	形似異教神祇的木雕像。\n這尊神似乎曾是人們畏懼的對象。\n其外形宛如許多頭顱拼湊而成，\n且沒有手腳。\n用於召喚地之精靈「吉亞布」。
+ansi	A small statue used in the East for rituals.\nIt is told that you draw one eye while praying,\nand the other eye when the wish has been realized.\nUsed for summoning the Earth Natial, D-Alma.	東方用於祈願儀式的小雕像。\n據說祈願時先畫上一隻眼睛，\n心願實現時再畫上另一隻。\n用於召喚地之精靈「迪亞瑪」。
+ansi	A trigonal pyramid made of well polished silver.\nSilver has been considered sacred since long ago.\nThose who are exposed to light which this reflects\nare told to become solid like silver.\nUsed for summoning the Earth Natial, Ba-Mado.	以精心打磨的白銀製成的三角錐。\n白銀自古以來便被視為神聖之物。\n據說被它反射的光芒照到的人，\n身體會變得如白銀般堅硬。\n用於召喚地之精靈「巴馬多」。
+ansi	It is not known how it was put inside,\nbut a detailed model ship is inside a little bottle.\nNo matter how you put it, the ship inside never sinks\nand always floats steadily.\nUsed for summoning the Water Natial, Reque.	沒人知道是怎麼放進去的，\n小小的瓶中裝著一艘精緻的模型船。\n無論怎麼擺放，瓶中的船都不會沉沒，\n始終穩穩地漂浮著。\n用於召喚水之精靈「雷克」。
+ansi	Old big turtles are told to have magical power.\nAnd those that have especially strong magic are told\nto have bronze shells. Those that have bronze shells\nare able to bring out their magical powers.\nUsed for summoning the Water Natial, Neptjunoue.	據說年老的大龜擁有魔力，\n而魔力特別強大者，\n甲殼會呈青銅色。擁有青銅甲殼者，\n便能發揮其魔力。\n用於召喚水之精靈「涅普裘」。
+ansi	A heavy siren with grey colored surface.\nIt is told between sailors that having a siren close\nto yourself kept you away from disasters at sea.\nThe color grey resembles the stormy sky.\nUsed for summoning the Water Natial, Tarbss.	表面呈灰色的沉重海妖像。\n水手之間流傳著，將海妖像帶在身邊\n便能遠離海上災難。\n其灰色宛如暴風雨的天空。\n用於召喚水之精靈「塔布斯」。
+ansi	A block of ice with the shape of a fish's fin.\nAccording to old legends, the evil god of ice got\ntricked by an evil ghost and made himself\nfrozen to the form.\nUsed for summoning the Water Natial, Zamilpen.	形似魚鰭的冰塊。\n根據古老傳說，冰之邪神\n受到邪靈欺騙，\n把自己凍成了這副模樣。\n用於召喚水之精靈「薩米朋」。
+ansi	Looks like any ordinary pearl, \nbut is able to well up seawater.\nThis pearl is a transformation of the mermaid's tear\nand it is crying at nights when people are not looking.\nUsed for summoning the Water Natial, Marme.	看起來與普通珍珠無異，\n卻能湧出海水。\n這顆珍珠是人魚的眼淚所化，\n據說在夜深無人時會暗自哭泣。\n用於召喚水之精靈「瑪梅」。
+ansi	There is a beach made up of star shaped sand.\nIt is told that underneath the ocean, a huge sea\ncreature lies within, and stones caught in the whirlpool\nit created got cut in a complex form to creat the sand.\nUsed for summoning the Water Natial, Tentarch.	有一片由星形沙粒構成的海灘。\n據說海底深處潛伏著巨大的海中生物，\n被捲入牠所造成漩渦中的石頭，\n被切割成複雜的形狀，化為這些沙粒。\n用於召喚水之精靈「天塔奇」。
+ansi	A big hammer made of red bronze in the mythical ages.\nIt contains the power of the blacksmith god\nand lets out heat which can even melt steel.\nUsed for summoning the Fire Natial, Hepitus.	神話時代以赤銅打造的巨錘。\n蘊含鍛冶之神的力量，\n能釋放出連鋼鐵都能熔化的高熱。\n用於召喚火之精靈「赫比特」。
+ansi	A sword weighing many times more than normal swords.\nDue to its weight, men can't use it.\nIt is told to shoot flame if used by the Devil god.\nUsed for summoning the Fire Natial, Oonevievle.	比一般的劍重上好幾倍的劍。\n因過於沉重，凡人無法使用。\n據說若由魔神使用便會噴出火焰。\n用於召喚火之精靈「烏涅維勒」。
+ansi	A flute made from the horn of holy beast.\nIt is treasured among travelers as a talisman.\nIt is told that when in danger, blowing this flute\ncalls the holy beast to save oneself from danger.\nUsed for summoning the Fire Natial, Blexe.	以聖獸之角製成的笛子。\n旅人將它視為護身符而珍藏。\n據說遇險時吹響此笛，\n聖獸便會現身相救。\n用於召喚火之精靈「布雷克」。
+ansi	Prayer beads made by weaving red pebbles.\nIt is told that a Buddhist monk with high virtue has\nmade it, and if held by one with high mental power\nit emits fire which eliminates the darkness and evil.\nUsed for summoning the Fire Natial, Dullmdaler.	以紅色小石編織而成的念珠。\n據說是由德高望重的僧侶所製，\n若由精神力強大者持有，\n便會放出驅除黑暗與邪惡的火焰。\n用於召喚火之精靈「杜姆達勒」。
+ansi	A lamp given by the devil Lilif.\nIf it is lighted, a magician appears from the lamp\nand fulfills all your wishes.\nUsed for summoning the Fire Natial, Zenosblead.	由惡魔莉莉芙所贈的油燈。\n點亮後，燈中便會出現魔術師，\n實現你所有的願望。\n用於召喚火之精靈「傑諾布雷」。
+ansi	The white falcon's visit was considered a good omen.\nCustom of decorating white falcons on doorposts prevailed.\nThis statue is told to be a decoration on a temple doorpost\nfrom the legendary continent which sank into the ocean.\nUsed for summoning the Fire Natial, Greon.	白隼來訪被視為吉兆，\n因此盛行在門柱上裝飾白隼的習俗。\n據說這尊雕像原是裝飾在沉入海底的\n傳說大陸上某座神殿門柱的飾品。\n用於召喚火之精靈「格雷昂」。
+ansi	A little wing that shines.\nIt is told to have powers to wake a person immediately\nno matter how deeply asleep.\nUsed for summoning the Heavens Natial, Pelitt.	閃閃發光的小小翅膀。\n據說無論睡得多沉，\n都有讓人立刻清醒的力量。\n用於召喚天之精靈「佩利特」。
+ansi	An emblem resembling god's anger.\nWhen evil has overrun the world, god's angel\nappeared with a hammer and eliminated the evil.\nThe face of the god's angel is carved on it.\nUsed for summoning the Heavens Natial, Currier-Bell.	象徵神之憤怒的紋章。\n當邪惡席捲世界之際，神的天使\n手持鐵錘現身，消滅了邪惡。\n紋章上刻著那位天使的面容。\n用於召喚天之精靈「庫里貝爾」。
+ansi	A wreath given to the winner of ancient games.\nIt is told that one who posseses it recieves Lunar's\nprotection and becomes able to act even in darkness.\nAnd the hit rate of arrows increase also.\nUsed for summoning the Heavens Natial, Amoltamiss.	授予古代競技勝利者的花冠。\n據說持有者能得到月神的庇護，\n即使在黑暗中也能行動自如，\n射箭的命中率也會提升。\n用於召喚天之精靈「阿莫塔米」。
+ansi	A stick used in holy ceremonies.\nIt was originally used to eliminate the devil,\nand if swung, the angel of the sky is said to appear.\nUsed for summoning the Heavens Natial, Guene-Foss.	用於神聖儀式的手杖。\n原本是用來驅除惡魔的，\n據說揮動時天空的天使便會現身。\n用於召喚天之精靈「格涅佛斯」。
+ansi	A golden talisman with holy markings.\nThe markings are said to be that of the medicine god\nand cures the wound of ones decorated with this.\nUsed for summoning the Heavens Natial, Fifenall.	刻有神聖紋樣的黃金護符。\n據說那紋樣屬於醫藥之神，\n能治癒佩戴此物者的傷口。\n用於召喚天之精靈「菲芬納」。
+ansi	A stone made by a preacher to pray for rain when \na great drought covered the land a long time ago.\nIf shown to the sky with a prayer, rain clouds \nappeared immediately to soak the dry land.\nUsed for calling Uptide,\nthe magic which raises the water level.	昔日大地遭逢大旱時，傳教士為祈雨而製作的石頭。\n只要向天空高舉祈禱，雨雲便會立刻出現，\n滋潤乾涸的大地。\n用於施展「漲潮」，\n可使水位上升的魔法。
+ansi	A stone made by a preacher to eliminate the clouds when\nrain continued and the land almost went underwater.\nIf shown to the sky with a prayer, rain clouds\ndisappeared immediately and water dried out.\nUsed for calling Downtide,\nthe magic which lowers the water level.	昔日連日降雨、大地幾乎沒入水中時，\n傳教士為驅散雨雲而製作的石頭。\n只要向天空高舉祈禱，雨雲便會立刻消散，\n積水也隨之乾涸。\n用於施展「退潮」，\n可使水位下降的魔法。
+ansi	A sword with the power of devil sealed within.\nIt is told that if one attacks the enemy with magic\nimplanted to the blade, it will destroy the enemy.\nUsed to calling Vanish,\nthe magic which gives great damage to the enemy.	封印著惡魔之力的劍。\n相傳只要將魔力注入劍身攻擊敵人，\n便能將敵人徹底消滅。\n用於施展「消滅」，\n可對敵人造成重大傷害的魔法。
+ansi	A little instrument with 4 chords.\nThe clear sound calms down anyone who hears it.\nUsed for calling Bless,\nthe magic which recovers the Natials' HP.	有四根弦的小型樂器。\n清澈的音色能讓聽者心情平靜。\n用於施展「祝福」，\n可回復精靈HP的魔法。
+ansi	A little statue of an angel made of milk-white stone.\nUsed for calling Medic, the magic which\nrestores the conditions of unmovable Natials.	以乳白色石頭雕成的小天使像。\n用於施展「醫治」，\n可解除精靈無法行動狀態的魔法。
+ansi	A Long Stick with Golden Decoration.\nThe magic of alteration is inside it, and is able to\nchange things any way one wants.\nUsed for calling Conjurate,\nthe magic which makes the enemy unmovable.	以黃金裝飾的長杖。\n杖中蘊藏變化的魔力，\n能隨心所欲地改變事物。\n用於施展「金屬化」，\n可讓敵人無法行動的魔法。
+ansi	Sending buffer is full	傳送緩衝區已滿
+ansi	Error	錯誤
+ansi	Section is erased.	工作階段已被刪除。
+ansi	Would you like here to be the host?	要將這裡設為主機嗎？
+ansi	Connection failed.(ALREADYINITIALIZED)	連線失敗。(ALREADYINITIALIZED)
+ansi	Connection failed.(INVALIDFLAGS)	連線失敗。(INVALIDFLAGS)
+ansi	Connection failed.(INVALIDPARAMS)	連線失敗。(INVALIDPARAMS)
+ansi	Connection failed.\n	連線失敗。\n
+ansi	Reading failed.	讀取失敗。
+ansi	Writing failed.	寫入失敗。
+ansi	Found trace of system closed \nduring battle.\nDo you wish to play this battle again?	偵測到系統曾在戰鬥中異常關閉。\n要重新進行這場戰鬥嗎？
+ansi	Loading failed.	載入失敗。
+ansi	There is no CD audio or it is being used by another application.\nIf you play the game now, it is not possible to play the BGM\ndirectly from the CD.	找不到CD音軌，或正被其他應用程式使用。\n若現在開始遊戲，將無法直接從CD播放背景音樂。
+ansi	None	無
+ansi	Heaven	天
+ansi	Normal	普通
+ansi	Day type	白晝型
+ansi	Night type	黑夜型
+ansi	Attack magic	攻擊魔法
+ansi	Recovery magic	回復魔法
+ansi	Support magic	輔助魔法
+ansi	Adjacent	相鄰
+ansi	Firing angle Large	大射角
+ansi	Firing angle Medium	中射角
+ansi	Firing angle Small	小射角
+ansi	Straight line	直線
+ansi	Occur	發動
+ansi	Target	目標
+ansi	Target + surroundings 1	目標+周圍1
+ansi	Target + surroundings 2	目標+周圍2
+ansi	Surroundings 1	周圍1
+ansi	Surroundings 2	周圍2
+ansi	Entire	全體
+ansi	CD Error	CD錯誤
+ansi	Please check the following.\r\n\r\nDid you put in the CD?\r\nIs the CD Clean?\r\nAre  you  using  FlexiCD?\r\nIs the CD an illegal copy?\r\nSetup/Control panel/Multimedia setup/CDmusic/Confirm drive name\r\n	請確認以下事項。\r\n\r\n是否已放入CD？\r\nCD是否乾淨？\r\n是否正在使用FlexiCD？\r\nCD是否為非法複製品？\r\n設定/控制台/多媒體/CD音樂/確認光碟機名稱\r\n
+ansi	Please check the following.\r\n\r\nDid you put in the CD?\r\nIs the CD Clean?\r\nAre  you  using  FlexiCD?\r\nIs the CD an illegal copy?\r\nSetup/Control panel/Multimedia setup/CDmusic/Confirm drive name\r\n(Refer to README.TXT)	請確認以下事項。\r\n\r\n是否已放入CD？\r\nCD是否乾淨？\r\n是否正在使用FlexiCD？\r\nCD是否為非法複製品？\r\n設定/控制台/多媒體/CD音樂/確認光碟機名稱\r\n（請參閱README.TXT）
+ansi	An error has occurred on the hard disk.\nThe continue data could be erased.	硬碟發生錯誤。\n中斷存檔可能已遭清除。
+ansi	Please put in the CD-ROM.	請放入CD-ROM。
+ansi	The opponent's processing is being slowed down.\nPlease press the restart button after a moment.	對手的處理速度變慢了。\n請稍候再按下「重新開始」按鈕。
+ansi	 Phase 1	 第1階段
+ansi	 Phase 2	 第2階段
+ansi	 Phase 3	 第3階段
+ansi	 Phase 4	 第4階段
+ansi	 Phase 5	 第5階段
+ansi	 Phase 6	 第6階段
+ansi	  Expert	   專家 
+ansi	Free Map	自由地圖
+ansi	  Versus	   對戰 
+ansi	World window	世界視窗
+ansi	Do you wish to save the game data?	要儲存遊戲資料嗎？
+ansi	   Network Battle	      網路對戰   
+ansi	     Free Battle	      自由對戰  
+ansi	 Scenario Mode (Easy)	   劇情模式（簡單）  
+ansi	Scenario Mode (Normal)	   劇情模式（普通）   
+ansi	     Expert Mode	      專家模式  
+utf16	Summon List	召喚清單
+utf16	Level 1	等級1
+utf16	Level 2	等級2
+utf16	Level 3	等級3
+utf16	Bright	明亮
+utf16	Lettle Bright	微亮
+utf16	Dark	黑暗
+utf16	Cancel	取消
+utf16	Name	名稱
+utf16	Attrib	屬性
+utf16	Character	特性
+utf16	Attack	攻擊
+utf16	Defense	防禦
+utf16	Magic Power	魔力
+utf16	Magic	魔法
+utf16	Speed	速度
+utf16	Move	移動
+utf16	Move Type	移動類型
+utf16	Range	射程
+utf16	Effect	效果
+utf16	Used MP	消耗MP
+utf16	Debug Option	除錯選項
+utf16	Report	報告
+utf16	Not enough MP	MP不足
+utf16	Confirm	確認
+utf16	Is is okay to erase the Natial?	確定要消除這個精靈嗎？
+utf16	Countinue Data	中斷存檔
+utf16	Game Data	遊戲資料
+utf16	Sound	音效
+utf16	 Sound On/Off 	 音效開關 
+utf16	Customize	自訂
+utf16	Standard ver.2.0	標準 ver.2.0
+utf16	No Guard	不防禦
+utf16	Animate all	播放所有動畫
+utf16	Stop background animation	停止背景動畫
+utf16	Stop background and map animation	停止背景與地圖動畫
+utf16	Stop all animation	停止所有動畫
+utf16	CPU's thinking pattern	電腦思考模式
+utf16	 Animation On/Off 	 動畫開關 
+utf16	Input Master Name	輸入精靈主名稱
+utf16	Please input Master's name	請輸入精靈主的名字
+utf16	Master Edit	編輯精靈主
+utf16	Edit Name	編輯名稱
+utf16	Standard Name	預設名稱
+utf16	Level	等級
+utf16	Max MP	最大MP
+utf16	Magic Defense	魔法防禦
+utf16	Unit Information	單位資訊
+utf16	Close	關閉
+utf16	Magic List	魔法清單
+utf16	Max HP	最大HP
+utf16	Summon Infomation	召喚資訊
+utf16	Select Level	選擇難度
+utf16	Easy	簡單
+utf16	Normal	普通
+utf16	Save	儲存
+utf16	Surrender	投降
+utf16	Select Session	選擇工作階段
+utf16	Input Session Name	輸入工作階段名稱
+utf16	Please input session name	請輸入工作階段名稱
+utf16	Chatting Dialog	聊天視窗
+utf16	Register	登錄
+utf16	Input User Name	輸入使用者名稱
+utf16	Please input user name	請輸入使用者名稱
+utf16	Register Message	登錄訊息
+utf16	Waitng...	等待中……
+utf16	Waiting for connection of opponent	正在等待對手連線
+utf16	Communication Type Select	選擇連線方式
+utf16	Connect to TCP/IP	以TCP/IP連線
+utf16	Connect to IPX/SPX	以IPX/SPX連線
+utf16	Connect to Modem	以數據機連線
+utf16	Connect to Serial	以序列埠連線
+utf16	Input IP Address	輸入IP位址
+utf16	Input IP address or domain name	輸入IP位址或網域名稱
+utf16	Please Wait a Moment....	請稍候……
+utf16	IP Information	IP資訊
+utf16	System	系統
+utf16	Save GameData	儲存遊戲資料
+utf16	Turn to Title	回到標題
+utf16	Turn of World Map	回到世界地圖
+utf16	Give up	投降
+utf16	Address Information	位址資訊
+utf16	Window	視窗
+utf16	View	檢視
+utf16	Status	狀態
+utf16	HelpGuide	說明指南
+utf16	Chat	聊天
+utf16	Window arrange	排列視窗
