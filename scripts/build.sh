@@ -70,4 +70,4 @@ for mid in "$CACHE"/game/vmv2/MIDI/*.MID; do
 done
 rm -f "$CACHE/bgm/tmp.wav"
 
-echo "完成: $DIST  (本機測試: python3 -m http.server -d dist 8000，中文版加 ?lang=zh；dist/ 可直接放上任何靜態網站空間)"
+echo "完成: $DIST  (本機測試: python3 -m http.server -d dist 8000，中文版加 ?lang=zh；dist/ 含遊戲檔案，僅供自用)"
