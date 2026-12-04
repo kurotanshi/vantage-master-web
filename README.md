@@ -2,7 +2,7 @@
 
 讓 Falcom 的 Windows 95/98 遊戲《Vantage Master V2》（魔喚精靈）在瀏覽器裡執行，並附繁體中文化修補。遊戲在 [Boxedwine](https://github.com/danoon2/Boxedwine)（WebAssembly 版 Wine）中執行，不修改模擬器本身。
 
-本 repo 不含遊戲檔案。建置時需要官方的 `VMOnline.exe`，可以從 Falcom 的[下載頁面](https://www.falcom.co.jp/vantage/download.html)取得。頁面上也有 zip 版，下載後解壓縮就能拿到 exe。
+本 repo 不含遊戲檔案。建置時需要官方的 `VMOnline.exe`，可以從 Falcom 的[下載頁面](https://www.falcom.co.jp/vantage/download.html)取得。
 
 ## 建置
 
