@@ -11,7 +11,8 @@ A build pipeline that runs Falcom's Win95/98 game Vantage Master V2 (`vmv2.exe`,
 ```sh
 scripts/build.sh /path/to/VMOnline.exe        # full build into dist/ (BGM mp3s are cached in .cache/bgm)
 python3 -m http.server -d dist 8000           # English: http://localhost:8000/   Chinese: ?lang=zh
-python3 scripts/test_patch_text.py            # the only test suite (assert-based, prints "ok")
+python3 scripts/test_patch_text.py            # exe-string patcher
+python3 scripts/test_scripts.py               # script LZ round-trip and archive patcher
 python3 scripts/patch-text.py .cache/game/vmv2/vmv2.exe /tmp/out.exe i18n/zh_TW.tsv   # validate the translation table alone
 ```
 
@@ -34,6 +35,10 @@ Boxedwine constraints that shaped this: the MultiThreaded build crashes on audio
 
 ## Not done yet
 
-Map names and map/help descriptions live in `DATA10.DAT`, an archive indexed by `DATA10.DIR` (`LB DIR` header, u32 entry count at offset 8, 36-byte entries from offset 16, names like `MAP000._SC`). The `_SC` scripts are LZ-compressed with mostly literal ASCII. The compression format still has to be reverse engineered before text can be translated and repacked. Big5 lead bytes (≥0x81) may collide with its control codes. Text baked into images (READY/SHORT buttons, intro) is untranslated.
+Text baked into images (READY/SHORT buttons, intro `FALCOM.AVI`) is still English. The button art is in `DATA00` `._BM` entries, which use Falcom's bitstream codec rather than the byte-oriented script codec, and do not decode to a stable bitmap with readable glyphs. Online battle is the original game's DirectPlay feature; it is untested here and Boxedwine's web build does not expose it.
+
+## Script archives
+
+`DATA10` (map names and the two help blocks) and `DATA09` (scenario lines) are `LB DIR` / `LB DAT` archives: u32 entry count at offset 8, 36-byte entries from offset 16 (`name[16]`, compressed size, slot size, slot size again, timestamp, offset). Each file occupies `slot size` bytes in the DAT. `._SC` files are one byte-oriented Falcom LZ chunk (`scripts/falcom_lz.py`): a u16 size, a payload of opcodes, and a trailing 0x00. Literal runs may hold any byte, so Big5 lead bytes are safe inside a run. `scripts/patch-scripts.py` rewrites strings in place and recompresses into the same slot. Map help lines are at most 66 bytes (8 px per byte) and may not grow past the original line count or the NUL-padded block. Scenario lines may not grow past the English byte length, and `%M` (the player's name) is kept.
 
 Verify changes by running the game in a browser (the single-threaded loop is slow: allow ~30–45 s to boot and long mouse presses for clicks). There is no automated end-to-end test in the repo.

@@ -1,0 +1,950 @@
+# kind	english	traditional chinese
+# Map and master names, and DATA10 description blocks. See scripts/patch-scripts.py.
+name	Silent Hill	寂靜之丘
+name	Wavy Lake	波光之湖
+name	Desolate Cave	荒涼洞窟
+name	Curer of the Earth	大地療者
+name	Whirlwind's Rule	旋風支配
+name	Ancient Temple	古代神殿
+name	Lonely Cliff	孤寂斷崖
+name	Land of Fusion	融合之地
+name	Palace of Meditation	冥想宮殿
+name	Homesick Snowsand	思鄉雪砂
+name	Narrow Shrine	狹窄神祠
+name	Dry Evil Land	乾旱惡地
+name	Search for Dampness	尋找濕氣
+name	Ticktoc Clock Temple	滴答鐘樓
+name	One Who Shoots Stars	射星之人
+name	Sword of Flame	炎之劍
+name	Still Waves	靜波
+name	Sea God's Holy Land	海神聖地
+name	Idol in the Jungle	密林偶像
+name	Fortress's Ambitions	要塞野心
+name	Forest's Giant Trees	森林巨木
+name	Shaking Sky and Land	天地震動
+name	The Sleeping Spark	沉睡火花
+name	The Devil's Requiem	魔鬼安魂
+name	Wind of Silver	銀之風
+name	Chained Prison	鎖鏈監獄
+name	Everlasting Bridge	永恆之橋
+name	Flying Castle & Fort	飛城與堡壘
+name	Embracing the Light	擁抱光明
+name	Endless Challenge	無盡挑戰
+name	The Dream Seeker	尋夢者
+name	Garden in the Sky	天空庭園
+name	Silent Darkness	寂靜黑暗
+name	Room of Rituals	儀式之間
+name	Unfulfilled Ambition	未竟野心
+name	Warcry of Snow Beast	雪獸戰吼
+name	A Wish Underground	地下心願
+name	Champion's Triumph	霸者凱旋
+name	Magic Stone Henge	魔晶石陣
+name	Time of Darkness	黑暗之時
+name	Fast Blowing Wind	疾風呼嘯
+name	Towards the Peak	通往頂峰
+name	Star Reading Party	觀星之宴
+name	At the Comet Swamp	彗星沼地
+name	Seal of Victory	勝利之印
+name	The Quickening Lake	甦醒之湖
+name	Labyrinth of Dark	黑暗迷宮
+name	Incoming Threat	逼近威脅
+name	Forgotten Pedestal	遺忘基座
+name	The Breaker of Calm	破靜者
+name	Forbidden Spell	禁忌咒文
+name	Green Fire	綠火
+name	Rami-Ruth	拉米露絲
+name	Valdarts	瓦爾達茲
+name	Dunamis	杜納米斯
+name	Shalka & Pikke	夏爾卡皮凱
+name	Hayate	疾風隼
+name	Olmos-Pesci	奧爾莫斯
+name	Lilupe	莉露佩
+name	Bahn	巴恩
+name	Mune-Kain	穆內凱因
+name	Yajiros	矢次郎
+name	Delas-Ethos	德拉斯
+name	Akush	阿庫什
+name	Yang-Pao	楊寶
+name	Grenda	格蓮達
+name	Lethol-Damul	雷索爾
+name	Wuvalba	烏瓦爾巴
+name	Gephard	格法德
+name	Khanya	坎雅
+name	Neil-Ganam	尼爾加南
+name	Mona-Vyul	莫娜薇爾
+name	Nonna	諾娜
+name	Elecia & Rocomo	艾蕾與羅科
+name	Talon-Zamul	塔隆薩穆
+name	Manon	瑪儂
+name	Kitachi	北谷
+name	Kranion	克拉尼翁
+name	Merlet	梅爾蕾
+name	Sarasa	莎拉莎
+name	Izumo	出雲
+name	Gid-Kern	吉德克恩
+name	Methis	梅西斯
+name	Nicke	尼克
+name	Rase	羅剎
+name	Jyunte	隼特
+name	Golan	戈蘭
+name	Levy	烈焰
+name	Atoenna	亞托艾娜
+help	 <Silent Hill> \nNatials have relativity according to their attributes.\nUnderstand the relations between Heavens, Water,\nEarth and Fire. Caution is advised to Guene-Foss'\ncharging. The Heavens Natial can ignore ZOC,\nmaking it easy for them to go behind your line.\n	 <寂靜之丘>\n精靈依屬性相剋。\n要理解天、水、地、火的關係。\n格涅佛斯衝鋒時要小心。\n天精靈能無視ZOC，容易繞到背後。\n
+help	 <Silent Hill> \nThe Blue Master is definately advantageous.\nThe Red Master won't have a chance unless\nhe tries a surprise attack.\n	 <寂靜之丘>\n藍方精靈主明顯有利。\n紅方若不發動奇襲，\n幾乎沒有勝算。\n
+help	 <Wavy Lake> \nLots of deep forested area which hinders\nmoving range of walking units.\nDefense is higher on forests and magic stones.\nUnits on the magic stone has its HP \nrecovered by 1 every turn.\n	 <波光之湖>\n大片密林會妨礙\n步行單位的移動範圍。\n森林與魔晶石上防禦較高。\n站在魔晶石上時，\n每回合回復1點HP。\n
+help	 <Wavy Lake> \nThe Blue Master is definately advantageous.\nThe Red Master won't have a chance unless\nhe tries a surprise attack.\n	 <波光之湖>\n藍方精靈主明顯有利。\n紅方若不發動奇襲，\n幾乎沒有勝算。\n
+help	 <Desolate Cave> \nThe ground configuration is not so tricky.\nBut the enemy Master's class is Savage.\nSavage has high attack, defense and speed\nand also has long distance attack.\nUse the submenu to your advantage.\n	 <荒涼洞窟>\n地形本身並不刁鑽。\n但敵方精靈主是蠻族。\n蠻族的攻擊、防禦與速度都高，\n而且能遠距離攻擊。\n善用副選單取得優勢。\n
+help	 <Desolate Cave> \nThe Blue Master is definately advantageous.\nThe Red Master won't have a chance unless\nhe tries a surprise attack.\n	 <荒涼洞窟>\n藍方精靈主明顯有利。\n紅方若不發動奇襲，\n幾乎沒有勝算。\n
+help	 <Curer of the Earth> \nWhen a walking unit moves to a higher place, 1 more\nmoving range is needed. Units that have high angle firing\nweapons like Ae-Ferrion can attack further from a \nhigher place. You must always consider Ae-Ferrion's\nattack range when playing.\n	 <大地療者>\n步行單位往高處移動時，\n需要多1格移動力。\n艾菲利昂這類拋射武器\n在高處能打得更遠。\n務必隨時留意它的射程。\n
+help	 <Curer of the Earth> \nThe Blue Master has the advantage.\nBecause there are not much magic stones, it is a map\nwhich difference in magic power appears easily.\n	 <大地療者>\n藍方精靈主較為有利。\n魔晶石不多，\n魔力差距很容易顯現。\n
+help	 <Whirlwind's Rule> \nThe fight in the narrow passageways are quite tricky.\nPut the flight units in the combat zone,\nand move fast units with wide ZOC to the back\nof the enemy to confuse them.\nThere is a limit in relying just on power.\n	 <旋風支配>\n狹窄通道中的戰鬥很棘手。\n把飛行單位投入戰區，\n再讓ZOC寬的快單位繞到敵後攪亂。\n只靠力量是有限度的。\n
+help	 <Whirlwind's Rule> \nThe Blue Master has the advantage.\nIf the Blue Master blocks the two passages\ncompletely, the Red Master cannot attack.\nThe Red Master should play cautious in the passage.\n	 <旋風支配>\n藍方精靈主較為有利。\n若藍方完全堵住兩條通道，\n紅方就無法進攻。\n紅方在通道中應謹慎行動。\n
+help	 <Ancient Temple> \nBecause there is no place to hide, be careful of enemy\nGuene-Foss and Ae-Ferrions' counter attack and\nproceed cautiously.\nThe enemy Master is a Sorcerer. So if you let him have\nmagic stones, it will act against you unexpectedly.\n	 <古代神殿>\n沒有掩蔽，要小心敵方\n格涅佛斯與艾菲利昂的反擊，\n謹慎推進。\n敵方精靈主是術士。\n若讓他佔有魔晶石，會有意外威脅。\n
+help	 <Ancient Temple> \nThe Blue Master has the advantage.\nSince the Red Master doesn't have any magic stones,\nattack deep towards the enemy from the start.\n	 <古代神殿>\n藍方精靈主較為有利。\n紅方沒有魔晶石，\n一開始就應深入進攻。\n
+help	 <Lonely Cliff> \nBecause the Enemy Master is on an elevated position,\nyou should always check enemy Ae-Ferrion and\nGuene-Foss' attack range.\nRotten swamps which gives you 3 damages\nper turn are also a nuisance. Be alerted for them.\n	 <孤寂斷崖>\n敵方精靈主位於高處，\n要隨時確認艾菲利昂與\n格涅佛斯的攻擊範圍。\n腐沼每回合造成3點傷害，\n也很麻煩，務必留意。\n
+help	 <Lonely Cliff> \nIt is not advantageous to both\nthe Blue and Red Masters.\n	 <孤寂斷崖>\n對藍方與紅方\n都沒有特別優勢。\n
+help	 <Land of Fusion> \nThe map is divided by water, making it\ndifficult to move from one side to another.\nChoose the Natials to summon first carefully.\nThe enemy Master's class is Thief.\nBecause he is fast, it could be hard to catch him.\n	 <融合之地>\n地圖被水隔開，\n從一側到另一側很困難。\n要慎重選擇先召喚的精靈。\n敵方精靈主是盜賊。\n他很快，不容易追上。\n
+help	 <Land of Fusion> \nBlue Master has the advantage.\nThe map is divided by water, making it difficult to \nmove from one side to another. Choose the Natials \nto summon first carefully. The Blue Master can sieze\nmost of the magical stones.\n	 <融合之地>\n藍方精靈主較為有利。\n地圖被水隔開，難以橫越。\n要慎重選擇先召喚的精靈。\n藍方能搶下大多數魔晶石。\n
+help	 <Palace of Meditation> \nMade up of many passages. Be cautious of battle\nin the passages. Estimating the situation and reacting\nquickly is the key towards victory.\n	 <冥想宮殿>\n通道很多，交戰要小心。\n判斷情勢並迅速反應，\n是取勝的關鍵。\n
+help	 <Palace of Meditation> \nMade up of many passages. Be cautious of battle\nin the passages. Estimating the situation and \nreacting quickly is the key towards victory.\nHard battle is expected if each Master posseses\nevery Natial and magic.\n	 <冥想宮殿>\n通道很多，交戰要小心。\n判斷情勢並迅速反應，\n是取勝的關鍵。\n若雙方都擁有全部精靈與魔法，\n將是一場苦戰。\n
+help	 <Homesick Snowsand> \nThe center is low. You can be vulnerable to long range\nattack if hastily moved out to seize magic stones.\nUse extra caution when moving the Master.\nThe battle at the center magic stones will be decisive.\n	 <思鄉雪砂>\n中央地勢低。急著衝去搶魔晶石，\n容易遭到遠距離攻擊。\n移動精靈主時要格外小心。\n中央魔晶石之戰將決定勝負。\n
+help	 <Homesick Snowsand> \nBlue Master has the advantage.\nBecause Red Master's magic is low,\naccurate choices of units is required.\n	 <思鄉雪砂>\n藍方精靈主較為有利。\n紅方魔力低，\n必須精準選擇單位。\n
+help	 <Narrow Shrine> \nIts horizontal width has the shape of narrow passage.\nIf long range attackers like Ae-Ferrion are placed\nat the high grounds in the center, it will be a threat\nover a far range.\n	 <狹窄神祠>\n橫向很窄，像一條通道。\n若把艾菲利昂這類遠攻\n放在中央高地，\n會威脅很遠的範圍。\n
+help	 <Narrow Shrine> \nBlue Master has a bit of advantage.\nThere's nothing to hide, so be careful of long range attacks.\n	 <狹窄神祠>\n藍方稍佔優勢。\n沒有掩蔽，要小心遠距離攻擊。\n
+help	 <Dry Evil Land> \nMagical stones are quite apart from each other.\nMake sure not to let enemy seize your magic stones.\nDon't underestimate Qurier-Bell's magic range.\nReact quckly to enemy's summoning.\n	 <乾旱惡地>\n魔晶石彼此距離很遠。\n別讓敵人搶走你的魔晶石。\n不要低估庫里貝爾的魔法範圍。\n敵方召喚時要迅速反應。\n
+help	 <Dry Evil Land> \nBlue Master has advantage.\nRed Master has to find a way to\nseize magic stones quickly.\n	 <乾旱惡地>\n藍方精靈主較為有利。\n紅方必須想辦法\n盡快搶下魔晶石。\n
+help	 <Search for Dampness> \nEnemy has few magic stones, but don't look over them.\nTo protect the stronghold, caution to every passage\nis required.\nRemember the tactics to use obstacles.\n	 <尋找濕氣>\n敵方魔晶石雖少，不可大意。\n要守住據點，\n每條通道都得留意。\n記得利用障礙物的戰術。\n
+help	 <Search for Dampness> \nBlue Master has the Advantage.\nRed Master must attack the enemy\nusing several passages.\n	 <尋找濕氣>\n藍方精靈主較為有利。\n紅方必須利用數條通道\n進攻敵人。\n
+help	 <Ticktock Clock Temple> \nThere are day and night types among Natials.\nDay types are strong when bright and weak when dark.\nNight types are the opposite.\nIn outdoors brightness changes with time, but\nbrightness inside rooms are always the same.\n	 <滴答鐘樓>\n精靈有晝行與夜行之分。\n晝行在明亮時強、黑暗時弱。\n夜行則相反。\n戶外明暗會隨時間改變，\n室內的明暗則始終不變。\n
+help	 <Ticktock Clock Temple> \nThe condition is equal with the enemy\nIt is narrow with many pillars so arrow's\nattack range gets limited. Make use of ZOC.\n	 <滴答鐘樓>\n與敵方條件相當。\n窄、柱子多，箭的射程受限。\n要善用ZOC。\n
+help	 <One Who Shoots Stars> \nYou must be cautious in every way.\nThe enemy's actions change according to the Master's\nmovement or the unit summonned.\nMagic which changes water level is very useful.\n	 <射星之人>\n各方面都要小心。\n敵方行動會隨精靈主的移動\n或召喚的單位而改變。\n改變水位的魔法非常有用。\n
+help	 <One Who Shoots Stars> \nThe conditions are equal.\nCaution is advised for unexpected attacks\nwhere battle line is not likely to be formed.\nAlways be aware of attack ranges.\nPlay with caution.\n	 <射星之人>\n雙方條件相當。\n戰線不易成形之處，\n要提防突襲。\n隨時注意攻擊範圍。\n謹慎行動。\n
+help	 <Sword of Flame> \nThere are many magical stones in the water,\nso action at the start becomes important.\nEnemy's class is Savage, so be careful of\nlong range attacks.\n	 <炎之劍>\n水中有許多魔晶石，\n開局的行動很重要。\n敵方是蠻族，\n要小心遠距離攻擊。\n
+help	 <Sword of Flame> \nThe condition is almost equal.\nBattle lines in both land and water could be possible.\nIt is important to use protective natials against\nlong range attacks especially for lines formed in water.\n	 <炎之劍>\n條件幾乎相當。\n陸上與水上都可能形成戰線。\n尤其水上的戰線，\n要用防禦型精靈對付遠攻。\n
+help	 <Still Waves> \nThere are only few magical stones on the enemy's side.\nSo the enemy will come in very quickly.\nA line will be made near the magical stones in the center.\nKeep this position.\n	 <靜波>\n敵方一側的魔晶石很少。\n因此敵人會很快壓上來。\n戰線會在中央魔晶石附近形成。\n守住這個位置。\n
+help	 <Still Waves> \nBlue Master has a bit more advantage.\nRed Master need speedy assaults.\nThere are few passages and no obstacles, so\nuse defense effects of forests and magic stones.\n	 <靜波>\n藍方稍佔優勢。\n紅方需要迅速突擊。\n通道少、沒有障礙，\n要利用森林與魔晶石的防禦。\n
+help	 <Sea God's Holy Land> \nIt is easy to be affected by changes in water level.\nAmphivious units will be of much help.\nFlight and walking units need posting with change\nin water level concerned.\nMake sure to keep initiative of water level.\n	 <海神聖地>\n很容易受水位變化影響。\n水陸兩棲單位會很有幫助。\n飛行與步行單位的配置\n要考慮水位變化。\n務必掌握水位的主動權。\n
+help	 <Sea God's Holy Land> \nIt is not that good for both sides.\nIt is easy to be affected by changes in water level.\nFlight and walking units need posting with change\nin water level concerned.\nMake sure to keep initiative of water level.\n	 <海神聖地>\n對雙方都不算有利。\n很容易受水位變化影響。\n飛行與步行單位的配置\n要考慮水位變化。\n務必掌握水位的主動權。\n
+help	 <Idol in the Jungle> \nA map with thick forest.\nOnly plain is like a narrow road in a jungle.\nIt takes time to move except for flight units.\nMake use of units with long distance attacks and\nunits with long moving range.\n	 <密林偶像>\n密林很厚的地圖。\n平原像叢林中的窄路。\n除了飛行單位，移動很花時間。\n要利用遠距離攻擊\n與移動範圍長的單位。\n
+help	 <Idol in the Jungle> \nThe conditions are quite fair to each other.\nAdvancing and retreating are both difficult\nbecause of thick forest.\nCautious positioning of units is needed.\n	 <密林偶像>\n雙方條件相當公平。\n密林使進退都很困難。\n單位的站位必須謹慎。\n
+help	 <Fortress's Ambitions> \nThe enemy has its position on a fortress-like boulder.\nIt becomes dangerous to proceed if arrow units are\npositioned by the number.\nBoth distraction and surprise attack should be required.\n	 <要塞野心>\n敵人佔在如要塞的巨岩上。\n若弓箭單位大量就位，\n推進會很危險。\n需要牽制與奇襲並用。\n
+help	 <Fortress's Ambitions> \nRed Master is advantageous at first.\nBut there are magic stones \nwithin Blue Master's reach\nAnd Blue Master should have more magic power.\nBut don't put your guard down.\n	 <要塞野心>\n紅方開局較有利。\n但藍方伸手可及之處\n也有魔晶石，\n而且藍方魔力應該更高。\n仍不可大意。\n
+help	 <Forest's Giant Trees> \nBattle line is divided here.\nSince it is possible to move in all directions from the\ncenter, be careful not to be attacked by the enemy.\nAnd since the enemy's class, Sprit, has wide moving range\nIt is wise to avoid close combat.\n	 <森林巨木>\n戰線在此被分割。\n從中央可朝各方向移動，\n小心遭到敵人攻擊。\n敵方是靈體，移動範圍廣，\n避免近身戰較為明智。\n
+help	 <Forest's Giant Trees> \nBattle line is divided here.\nSince it is possible to move in all directions from the\nmiddle, be careful not to be attacked by the enemy.\nOnly flying units can go on the treestumps.\n	 <森林巨木>\n戰線在此被分割。\n從中央可朝各方向移動，\n小心遭到敵人攻擊。\n只有飛行單位能踏上樹樁。\n
+help	 <Shaking Sky and Land> \nThere are many magical stones at the starting position,\nbut you need to reach the center junction quickly.\nIt becomes possible for you to move in \nall directions if occupied.\n	 <天地震動>\n出發點有許多魔晶石，\n但仍要盡快抵達中央交會處。\n佔領後就能\n朝各方向移動。\n
+help	 <Shaking Sky and Land> \nThe Blue Master has the advantage.\nThe Red Master will be pushed back if attacked\nquickly from the left, right and center passages.\nBut always remember to be alert.\n	 <天地震動>\n藍方精靈主較為有利。\n若從左、右與中央通道\n迅速進攻，紅方會被壓退。\n但隨時都要保持警戒。\n
+help	 <The Sleeping Spark> \nSince the enemy Master is a Sorcerer, it becomes\ndifficult to win if he occupies too many magical stones.\nThe enemy can summon strong Natials.\nUse luring or decieving tactics.\n	 <沉睡火花>\n敵方精靈主是術士，\n若他佔下太多魔晶石就難贏。\n敵人能召喚強力精靈。\n要使用引誘或詐術。\n
+help	 <The Sleeping Spark> \nBoth side have the same condition.\nWhen in a condition wide battle line is possible, expansion\nof ZOC and addition of OA becomes important.\nUse luring or decieving tactics.\n	 <沉睡火花>\n雙方條件相同。\n戰線可以拉得很寬時，\n擴大ZOC與累積OA就很重要。\n要使用引誘或詐術。\n
+help	 <The Devil's Requiem> \nOccupying magical stones is important.\nSend units to the magical stones up north quickly.\nBe careful of Ba-Mado.\nUse decieving tactics.\n	 <魔鬼安魂>\n佔領魔晶石很重要。\n盡快把單位派往北方的魔晶石。\n要小心巴馬多。\n使用詐術。\n
+help	 <The Devil's Requiem> \nThe Blue Master has the adventage.\nThe Red Master has to think about\nattacking from two sides.\n	 <魔鬼安魂>\n藍方精靈主較為有利。\n紅方必須考慮\n從兩側進攻。\n
+help	 <Wind of Silver> \nYou must occupy the magical stone field from the start.\nBut if the Master comes down, there is danger of being\nnaked to long distance attacks.\nAlways have attack range in your mind.\n	 <銀之風>\n從一開始就要佔領魔晶石區。\n但精靈主若下來，\n會暴露在遠距離攻擊下。\n心中要隨時有攻擊範圍。\n
+help	 <Wind of Silver> \nThe Red Master has a bit of advantage since there are\nmagic stones near the starting position.\nBut if you only think of that, moving towards\nthe magical stone field could be slowed down.\n	 <銀之風>\n紅方出發點附近有魔晶石，\n稍佔優勢。\n但若只想著那裡，\n前往魔晶石區的腳步會變慢。\n
+help	 <Chained Prison> \nBoth sides have basic magic power since magic stones are\nat difficult positions to be taken by the enemy.\nDecide by the conditions which side \nto make battle lines on.\n	 <鎖鏈監獄>\n魔晶石位於敵方難以奪取之處，\n雙方都有基本魔力。\n依情勢決定\n在哪一側形成戰線。\n
+help	 <Chained Prison> \nThe Red Master has the advantage.\nBoth sides have basic magic power since magic stones are\nat difficult positions to be taken by the enemy.\nDon't try too hard to occupy magical stones.\nCaution is advised to the Master's magic\n	 <鎖鏈監獄>\n紅方精靈主較為有利。\n魔晶石難以被對方奪取，\n雙方都有基本魔力。\n不必勉強搶魔晶石。\n要小心精靈主的魔法。\n
+help	 <Everlasting Bridge> \nBe careful in every direction.\nTactics to limit the opponent's actions \nby looking at their play.\nIt will be better for you to always keep OA in mind.\nBe aware of attack ranges.\n	 <永恆之橋>\n每個方向都要小心。\n觀察對手的下法，\n限制其行動。\n最好隨時把OA放在心上。\n注意攻擊範圍。\n
+help	 <Everlasting Bridge> \nIt is not advantageous for any sides.\nCaution is advised for unexpected attacks\nwhere battle line is not likely to be formed.\nBe aware of attack ranges.\n	 <永恆之橋>\n對任何一方都不特別有利。\n戰線不易成形之處，\n要提防突襲。\n注意攻擊範圍。\n
+help	 <Flying Castle & Fort> \nAlways be aware of the enemy's attack range\nsince the enemy is at a higher position.\nYou need to understand how to react\nagainst strong Natials.\n	 <飛城與堡壘>\n敵人位於高處，\n隨時注意其攻擊範圍。\n要懂得如何\n對付強力精靈。\n
+help	 <Flying Castle & Fort> \nThe Red Master has the advantage.\nThe Blue Master should concentrate on occupying\nmagical stones as strongholds.\n	 <飛城與堡壘>\n紅方精靈主較為有利。\n藍方應專心把魔晶石\n佔領成據點。\n
+help	 <Embracing the Light> \nAct carefully in grounds which comes in deeply.\nConcentrating your units makes it a target\nfor the wide range magic.\nSince the enemy Master is a Shadow, you should\npay attention to its attack range.\n	 <擁抱光明>\n深入的地形要小心行動。\n單位擠在一起，\n會成為廣範圍魔法的目標。\n敵方精靈主是暗影，\n要注意其攻擊範圍。\n
+help	 <Embracing the Light> \nIt is favorable to the Red Master in the moving range\nat the startig point, Blue Master near the magic stones.\nRed Master should place units in every passage,\nand for the Blue Master, quick assault is the key.\n	 <擁抱光明>\n出發點的移動對紅方有利，\n魔晶石附近則對藍方有利。\n紅方應在每條通道配置單位，\n藍方則以迅速突擊為關鍵。\n
+help	 <Endless Challenge> \nIt is the confrontation with Gid Kern.\nSince you are in a very unfavorable position at the\nbeginning, don't make meaningless actions\nand play with caution...\n	 <無盡挑戰>\n這是與吉德克恩的對決。\n開局位置非常不利，\n不要做無意義的行動，\n謹慎地下棋……\n
+help	 <Endless Challenge> \nThe Red Master has the advantage.\nThe Blue Master should make the correct decision\nfor the moving direction and choice of units at\nthe starting position.\n	 <無盡挑戰>\n紅方精靈主較為有利。\n藍方在出發點就要正確決定\n移動方向與單位選擇。\n
+help	 <The Dream Seeker> \nThe enemy is a Rainbow Methis.\nSince the enemy has the favorable position, there is\nno chance of winning if gone face to face.\nUse plans to utilize\nyour Master's ability.\n	 <尋夢者>\n敵人是虹之梅西斯。\n敵方位置有利，\n正面硬碰沒有勝算。\n要運用計策，\n發揮精靈主的能力。\n
+help	 <The Dream Seeker> \nThe Red Master has a bit of advantage.\nThe Blue Master will be pushed backwords\nIf you don't proceed quickly.\n	 <尋夢者>\n紅方稍佔優勢。\n藍方若不迅速推進，\n會被壓退。\n
+help	 <Garden in the Sky> \nThe enemy is Nicke, who is good at singing.\nAlso has high magic power and speed.\nYou can overcome its magic by sending units behind\nthe enemy lines being cautious of the central pond.\nThe battle at the central pond should be decisive.\n	 <天空庭園>\n敵人是擅長歌唱的尼克。\n魔力與速度都高。\n小心中央池塘，把單位送到敵後，\n就能壓過他的魔法。\n中央池塘的戰鬥將決定勝負。\n
+help	 <Garden in the Sky> \nThe Red Master has a bit of advantage.\nThe battle at the central pond should be decisive.\nThe key to winning is to send units\nbehind the enemy lines.\n	 <天空庭園>\n紅方稍佔優勢。\n中央池塘的戰鬥將決定勝負。\n把單位送到敵後，\n是取勝的關鍵。\n
+help	 <Silent Darkness> \nYou'll be cornered very quickly if you don't\nreact swiftly at the beginning.\nSend flying units to each side to\nuse luring and decieving tactics.\nThe enemy is Black Rasetsu. His shuriken is powerful.\n	 <寂靜黑暗>\n開局若不迅速反應，\n很快就會被逼入絕境。\n把飛行單位派到兩側，\n使用引誘與詐術。\n敵人是黑羅剎，手裏劍很強。\n
+help	 <Silent Darkness> \nIt is a bit favorable to the Red Master since\n4 magic stones are occupied from the beginning.\nThe Blue Master should make use of high and flat grounds\nand use distraction from both sides.\nIt'll be able to make the battle favorable to you.\n	 <寂靜黑暗>\n紅方一開始就佔有4顆魔晶石，\n稍佔優勢。\n藍方應利用高地與平地，\n並從兩側牽制。\n如此就能把戰局轉為有利。\n
+help	 <Room of Rituals> \nThe Room of Rituals is of symmetrical form, and \nthe enemy has moremagical stones at the beginning.\nSince Lightning Jyunte has high defense and magic defense,\nyou must attack two or three times in succesion to beat him.\n	 <儀式之間>\n儀式之間左右對稱，\n敵方開局的魔晶石更多。\n閃電隼特的防禦與魔防都高，\n必須連續攻擊兩三次才能打倒。\n
+help	 <Room of Rituals> \nThe Red Master has the advantage.\nFast attack and assault is required for the Blue Master\nto keep difference in number of magical stones.\n	 <儀式之間>\n紅方精靈主較為有利。\n藍方需要快速突擊，\n才能維持魔晶石的數量差。\n
+help	 <Unfulfilled Ambition> \nThe ground changes according to change in water level.\nGiving great damage using change in water level is possible.\nDo not place walking type Natials near water.\nBlack Turtle Golan has horrifying attack power\nand tremendous speed.\n	 <未竟野心>\n地形會隨水位改變。\n利用水位變化可以造成很大傷害。\n不要把步行精靈放在水邊。\n玄龜戈蘭的攻擊力可怕，\n速度也極快。\n
+help	 <Unfulfilled Ambition> \nRed Master has the Advantage.\nThe ground changes according to change in water level.\nThe Blue Master should make use of this\nto turn over the situation.\n	 <未竟野心>\n紅方精靈主較為有利。\n地形會隨水位改變。\n藍方應利用這一點\n扭轉情勢。\n
+help	 <Warcry of Snow Beast> \nMake teams to block the enemy's penetration\nand proceed while occupying magical stones.\nIt is hard to recover the situation if once penetrated.\nBlue Fire Levy is a high-level Fighter.\nSince he is speedy, be aware of his magic, too.\n	 <雪獸戰吼>\n組隊堵住敵人的突破，\n一邊佔領魔晶石一邊推進。\n一旦被突破就很難挽回。\n藍火烈是高階格鬥家。\n他很快，魔法也要提防。\n
+help	 <Warcry of Snow Beast> \nRed Master has a bit of advantage.\nThe Blue Master should occupy magical stones on the\nright hand side while earning some time.\n	 <雪獸戰吼>\n紅方稍佔優勢。\n藍方應一邊爭取時間，\n一邊佔領右側的魔晶石。\n
+help	 <A Wish Underground> \nAttack the water and land passage at the same time.\nProceed by combining units together since\nthey're vulnerable by oneself.\nThe enemy is Atoenna of Light, a Palladine of high level.\n	 <地下心願>\n同時攻擊水路與陸路。\n單位單獨行動很脆弱，\n要組合起來推進。\n敵人是高階聖騎士，光之亞托艾娜。\n
+help	 <A Wish Underground> \nCondition is equal to both sides.\nIf Blue Master occupies magic stones up center,\nthe Red Master can occupy the waterway.\nThe key to victory is to make use of the walls\nand attack with water.\n	 <地下心願>\n雙方條件相當。\n若藍方佔領中央上方的魔晶石，\n紅方可以佔領水路。\n利用牆壁並從水上進攻，\n是勝利的關鍵。\n
+help	 <Champion's Triumph> \nThe confrontation with Gid Kern.\nThe strategy changes drastically according to which\nmagic stone is occupied.\nIt sometimes helps to retreat.\nPlease win the smile of the goddess.\n	 <霸者凱旋>\n與吉德克恩的對決。\n佔領哪一顆魔晶石，\n戰略會大幅改變。\n有時撤退也有幫助。\n請贏得女神的微笑。\n
+help	 <Champion's Triumph> \nThe Red Master has the advantage.\nBecause magic stones are scattered,\nluring and deceiving techniques are needed.\nMaking use of obstacles and water is important also.\n	 <霸者凱旋>\n紅方精靈主較為有利。\n魔晶石分散，\n需要引誘與詐術。\n利用障礙物與水也很重要。\n
+help	 <Magic Stone Henge> \n	 <魔晶石陣>\n
+help	 <Magic Stone Henge> \nRed Master has bit more advantage.\nAlways be careful of enemy's attack range since\nthere are nothing to conceal you from attacks.\n	 <魔晶石陣>\n紅方稍佔優勢。\n沒有任何掩蔽，\n要隨時小心敵人的攻擊範圍。\n
+help	 <Time of Darkness> \n	 <黑暗之時>\n
+help	 <Time of Darkness> \nThe conditions are almost the same.\nSince the ground at the starting point is marsh,\nunits able to summon at the beginning is limited.\nBe sure to check OA and ZOC while fighting in narrow\nplaces and try not to lose important units.\n	 <黑暗之時>\n條件幾乎相同。\n出發點是濕地，\n一開始能召喚的單位有限。\n窄處交戰要確認OA與ZOC，\n不要失去重要單位。\n
+help	 <Fast Blowing Wind> \n	 <疾風呼嘯>\n
+help	 <Fast Blowing Wind> \nThe conditions are equal.\nSince magic stones are scatterred, it is likely\nfor your attention to be scatterred, too.\nDrop the enemy one by one keeping your\nposition on a stronghold.\n	 <疾風呼嘯>\n雙方條件相當。\n魔晶石分散，\n注意力也容易分散。\n守住據點，\n把敵人各個擊破。\n
+help	 <Towards the Peak> \n	 <通往頂峰>\n
+help	 <Towards the Peak> \nThe Red Master has the advantage.\nThere is no chance for the Blue Master as long as\nhe stays around the starting position.\n	 <通往頂峰>\n紅方精靈主較為有利。\n藍方若留在出發點附近，\n就沒有機會。\n
+help	 <Star Reading Party> \n	 <觀星之宴>\n
+help	 <Star Reading Party> \nRed Master has the complete advantage.\nThe Blue Master must prepare for an assault\nwhile withstanding the enemy attack.\n	 <觀星之宴>\n紅方佔有完全優勢。\n藍方必須一邊承受攻擊，\n一邊準備突擊。\n
+help	 <At the Comet Swamp> \n	 <彗星沼地>\n
+help	 <At the Comet Swamp> \nBecuse most of the magic stones are underwater, \nconcentrate on defending it after it has been occupied.\nThe ground changes if water level descends.\nBe sure to keep initiative of the water level.\n	 <彗星沼地>\n大多數魔晶石在水下，\n佔領後要專心防守。\n水位下降時地形會改變。\n務必掌握水位的主動權。\n
+help	 <Seal of Victory> \n	 <勝利之印>\n
+help	 <Seal of Victory> \nRed Master must overcome the handicap of position.\nThe Blue Master should control the situation\nby reinforcing low magic power.\n	 <勝利之印>\n紅方必須克服位置劣勢。\n藍方應控制局面，\n並補強偏低的魔力。\n
+help	 <The Quickening Lake> \n	 <甦醒之湖>\n
+help	 <The Quickening Lake> \nRed Master has the advantage.\nSince it is difficult for Blue Master to occupy magic stones,\nyou must deal with sparing as much MP you can.\n	 <甦醒之湖>\n紅方精靈主較為有利。\n藍方很難佔領魔晶石，\n必須盡量節省MP。\n
+help	 <Labyrinth of Dark> \n	 <黑暗迷宮>\n
+help	 <Labyrinth of Dark> \nRed Master has the advantage.\nIt takes time to move since the passages are like a maze.\nTherefore, deceiving operation is possible.\n	 <黑暗迷宮>\n紅方精靈主較為有利。\n通道如迷宮，移動很花時間。\n因此可以進行欺敵。\n
+help	 <Incoming Threat> \n	 <逼近威脅>\n
+help	 <Incoming Threat> \nRed Master has complete advantage.\nBlue Master must overcome low magic power\nand handicap of bad position.\n	 <逼近威脅>\n紅方佔有完全優勢。\n藍方必須克服低魔力\n與不良的位置。\n
+help	 <Forgotten Pedestal> \n	 <遺忘基座>\n
+help	 <Forgotten Pedestal> \nSince there are not much obstacles like walls or pillars,\nyou should always move with your position considered.\nYou must deal with sparing as much MP you can.\n	 <遺忘基座>\n牆壁與柱子等障礙不多，\n移動時要隨時考慮自己的位置。\n必須盡量節省MP。\n
+help	 <The Breaker of Calm> \n	 <破靜者>\n
+help	 <The Breaker of Calm> \nMoving is limited due to water.\nThe steps in the center are very far away,\nmaking it difficult even for fliyng units to move.\nBe aware of the rotten swamp on the edge up front.\n	 <破靜者>\n水限制了移動。\n中央的階梯非常遠，\n連飛行單位也很難過去。\n注意前方邊緣的腐沼。\n
+help	 <Forbidden Spell> \n	 <禁忌咒文>\n
+help	 <Forbidden Spell> \nSince there are plenty of magic stones,\nyou can summon lots of powerful units.\nBe cautious of close starting position with each other.\n	 <禁忌咒文>\n魔晶石很多，\n可以召喚大量強力單位。\n雙方出發點很近，要小心。\n
+help	 <Green Fire> \n	 <綠火>\n
+help	 <Green Fire> \nIf water level is raised, most of the magic stones sink.\nKeep initiative of the water level while being cautious\nof units' positioning.\n	 <綠火>\n水位上升時，多數魔晶石會沉沒。\n掌握水位的主動權，\n同時注意單位的站位。\n
+help	 <Rami-Ruth> \nA guardian warrior of law.\nDefense and magic defense are both high,\nbut slow movement is its weak point.\n	 <拉米露絲>\n守護法理的戰士。\n防禦與魔防都高，\n但行動緩慢是弱點。\n
+help	 <Valdarts-Geist> \nLord of this land and head of the Geist clan.\nBe cautious since his magic power is high.\nHis moving range is only 3, so blocking his way\nto retreat makes it easier for you to attack him.\n	 <瓦爾達茲蓋斯特>\n這片土地的領主，蓋斯特一族之長。\n魔力很高，要小心。\n移動範圍只有3，堵住退路\n就比較容易攻擊他。\n
+help	 <Dunamis> \nHe is fast and has long moving range.\nBecause of long distance attack, getting too close is\ndangerous. Since his magic power is low, depriving \nhim of magic stones will be effective.\n	 <杜納米斯>\n他很快，移動範圍也長。\n有遠距離攻擊，靠太近很危險。\n魔力低，奪走魔晶石\n會很有效。\n
+help	 <Shalka-Pash & Pikke> \nShe is a lady of noble hand high birth.\nShe has nothing special or powerful.\nDefense is also low.\n	 <夏爾帕絲與皮凱>\n出身高貴的小姐。\n沒有特別強大的能力。\n防禦也很低。\n
+help	 <Shimmer Hayate> \nHe is said to be a spy from a mystic lands.\nBe careful since he is quick and has long moving range.\nIt is important to always consider the attack range\nbecuse he uses the shuriken(throwing knife).\n	 <微光疾風>\n據說是來自神秘之地的密探。\n他很快、移動範圍長，要小心。\n他使用手裏劍，\n務必隨時考慮攻擊範圍。\n
+help	 <Olmos-Pesci> \nAn expert magic user that shuns the company of other people.\nCaution is advised since his magic powers are great.\nHe can summon Ae-Ferrion so you must take heed\nwhen approaching him.\n	 <奧爾莫斯>\n厭惡與人來往的魔法高手。\n魔力強大，要小心。\n他能召喚艾菲利昂，\n接近時必須留意。\n
+help	 <Lilupe-Nora> \nShe has command of secret powers through song.\nShe is in possesion of powerful Natials such as\nAe-Ferrion and Dullmdaler.\n	 <莉露佩諾拉>\n她能以歌聲駕馭祕術。\n持有艾菲利昂、杜姆達勒\n等強力精靈。\n
+help	 <Bahn of Swiftness> \nHe is quick and has long moving range.\nBlock his exit with Natials that have long distance\nattack and strike him.\n	 <迅捷巴恩>\n他很快，移動範圍長。\n用遠距離攻擊的精靈堵住出口，\n再予以痛擊。\n
+help	 <Mune-Kain> \nA warrior with well balanced powers.\nAlso capable of attacking with the bow. Caution is advised\nsince summoning Natials with recovery magic is possible.\n	 <穆內凱因>\n能力均衡的戰士。\n也能用弓攻擊。\n他可能召喚具回復魔法的精靈，要小心。\n
+help	 <Tachibana Yajiro> \nEnjoys swordsmanship of the East.\nSince his defense is lower than magic defense,\nNatials with high attack power is effective.\n	 <橘矢次郎>\n喜好東方劍術。\n防禦低於魔防，\n攻擊力高的精靈很有效。\n
+help	 <Delas-Ethos> \nA young lord.\nSince his magic is strong, caution is advised.\nShort moving range is his weak point.\n	 <德拉斯>\n年輕的領主。\n魔力強，要小心。\n移動範圍短是弱點。\n
+help	 <Akush-Poles> \nA martial arts practitioner in training.\nBoth attack and defensive strengths are high.\nNo special weak point to speak of.\n	 <阿庫什波爾斯>\n修行中的武術家。\n攻擊與防禦都高。\n沒有特別的弱點。\n
+help	 <Yang-Pao> \nA priest studying the martial arts.\nBoth attack and defense are high.\nHis speed is a bit slow.\n	 <楊寶>\n鑽研武術的祭司。\n攻擊與防禦都高。\n速度稍慢。\n
+help	 <Grenda-Green> \nA female monk with high magic power.\nShe has high magical defense, but is slow.\n	 <格蓮達格林>\n魔力高的女僧。\n魔防高，但行動慢。\n
+help	 <Lethol-Damul> \nOne who has comand of secret powers through song.\nMagical power is high, but defense and\nmagical defense are low.\n	 <雷索爾>\n能以歌聲駕馭祕術之人。\n魔力高，但防禦與\n魔防都很低。\n
+help	 <Wuvalba-Yuvaba> \nIs swift and has long moving range.\nSince it has long distance attack, approaching too close\nwill give you a painful attack.\nMagic power is low.\n	 <烏瓦爾巴尤瓦巴>\n迅捷，移動範圍長。\n有遠距離攻擊，靠太近\n會吃到痛擊。\n魔力低。\n
+help	 <Gephard-Shad> \nA beast man with long moving range.\nTake caution since his magic powers are high.\nLow magical defense is his weak point.\n	 <格法德夏德>\n移動範圍長的獸人。\n魔力高，要小心。\n魔防低是弱點。\n
+help	 <Khanya-Ramda> \nA well studied practitioner of the martial arts.\nAttack defense powers are high.\nThere are no special weak points.\n	 <坎雅蘭姆達>\n鑽研有成的武術家。\n攻擊與防禦都高。\n沒有特別的弱點。\n
+help	 <Neil-Ganam> \nA retired old knight.\nHe has the ability to summon various Natials such as\nNeptjunoue and Fifenall.\n	 <尼爾加南>\n退休的老騎士。\n能召喚涅普裘、菲芬納\n等多種精靈。\n
+help	 <Mona-Vyul> \nA knight who protects the holy.\nHas high magic and defense power.\nBeing slow is the weak point.\n	 <莫娜薇爾>\n守護神聖之物的騎士。\n魔力與防禦都高。\n行動慢是弱點。\n
+help	 <Nonna> \nA mysterious being which looks like a spirit.\nIts defense power is very low, but has high\nmagic power and long moving range.\n	 <諾娜>\n外貌如靈體的神秘存在。\n防禦非常低，但魔力高，\n移動範圍也長。\n
+help	 <Elecia-Shada & Rocomo> \nIt is said that they are of imperial blood of Shada.\nThey don't have any special powers but also no\nspecial weaknesses.\nHas magic of Vanish and so on.\n	 <艾蕾夏達與羅科>\n據說是夏達的皇室血脈。\n沒有特別的強項，\n也沒有特別的弱點。\n會使用消滅等魔法。\n
+help	 <Talon-Zamul> \nA veteran magic user.\nThough he lacks moving range and speed, \ncaution is advised for his high magic powers.\n	 <塔隆薩穆>\n資深的魔法使用者。\n雖然缺乏移動範圍與速度，\n魔力很高，要小心。\n
+help	 <Manon> \nAn experienced witch.\nHer magic power is high, and when getting close\nto her, be cautious of the Vanish magic.\n	 <瑪儂>\n經驗豐富的魔女。\n魔力高。靠近她時，\n要小心消滅魔法。\n
+help	 <Nango Kitaya> \nA swordsman from the mystic lands of the east.\nHe is a hard one to go against since he can\nsummon most Natials.\n	 <南鄉北谷>\n來自東方神秘之地的劍士。\n他能召喚大多數精靈，\n是難纏的對手。\n
+help	 <Kranion> \nA magician who belongs to the dark.\nMagic defense is very high, but magic attack\nis not very effective.\nLow defense is its weak point.\n	 <克拉尼翁>\n隸屬黑暗的魔術師。\n魔防非常高，但魔法攻擊\n不太有效。\n防禦低是弱點。\n
+help	 <Purple Merlet> \nI have all 24 Natial and can use \n6 types of magic\nDo you think you can defeat me?\n	 <紫之梅爾蕾>\n我擁有全部24種精靈，\n也能使用6種魔法。\n你以為打得倒我嗎？\n
+help	 <Sarasa-Royce> \nWell balanced in abilities.\nAlso capable of attacking with the bow\n	 <莎拉莎羅伊斯>\n能力均衡。\n也能用弓攻擊。\n
+help	 <Hazy Moon Izumo> \nA spy from the mystic lands of the east.\nHe is quick and has long moving range.\nBe careful of him.\n	 <朧月出雲>\n來自東方神秘之地的密探。\n他很快，移動範圍長。\n要小心他。\n
+help	 <Gid-Kern> \nA man known as the supreme Natial Master.\nHis strength lies in his high magic power, speed and range.\n	 <吉德克恩>\n人稱至高精靈主之人。\n強項是高魔力、速度與範圍。\n
+help	 <Rainbow Methis> \nAttendant to Gid-Kern, one of the Seven Nobles.\nSince she is a witch, her magic power is high\nbut low defense power is her weak point.\n	 <虹之梅西斯>\n七貴之一吉德克恩的侍從。\n她是魔女，魔力高，\n但防禦低是弱點。\n
+help	 <Gou Nicke the Singer> \nAttendant to Gid-Kern, one of the Seven Nobles.\nRaises its magical powers by singing.\nDefense and magical defense are low.\n	 <歌者勾尼克>\n七貴之一吉德克恩的侍從。\n以歌唱提升魔力。\n防禦與魔防都很低。\n
+help	 <Black Rasetsu> \nAttendant to Gid-Kern, one of the Seven Nobles.\nOne of the shadow attack team, he is very skilled.\nHis shuriken has the power to kill with one blow.\n	 <黑羅剎>\n七貴之一吉德克恩的侍從。\n暗影攻擊隊的一員，技藝高超。\n手裏劍能一擊致命。\n
+help	 <Lightning Jyunte> \nAttendant to Gid-Kern, one of the Seven Nobles.\nEvery ability is average, but they are all high\nso be extremely careful.\n	 <閃電隼特>\n七貴之一吉德克恩的侍從。\n各項能力都在平均之上，\n而且全都很高，要極度小心。\n
+help	 <Black Turtle Golan> \nAttendant to Gid-Kern, one of the Seven Nobles.\nMagic power is low, but has high defense power like steel.\nPrepare for a long fight with him.\n	 <玄龜戈蘭>\n七貴之一吉德克恩的侍從。\n魔力低，但防禦如鋼鐵。\n要有打持久戰的準備。\n
+help	 <Blue Fire Levy> \nAttendant to Gid-Kern, one of the Seven Nobles.\nBy studying martial arts, \nhas fast speed and strength.\n	 <藍火烈>\n七貴之一吉德克恩的侍從。\n鑽研武術，\n速度與力量都快又強。\n
+help	 <Atoenna of Light> \nAttendant to Gid-Kern, one of the Seven Nobles.\nAs the right hand to Gid-Kern, has gone\nvery close to god's domain.\n	 <光之亞托艾娜>\n七貴之一吉德克恩的侍從。\n身為吉德克恩的左右手，\n已十分接近神的領域。\n
+help	 <Gid-Kern> \nA man kown as the supreme Natial Master.\nHis strength lies in his magic power, speed and long moving range.\nHis magical defense is low.\nPlay cautiously.\n	 <吉德克恩>\n人稱至高精靈主之人。\n強項是魔力、速度與長移動範圍。\n魔防低。\n要謹慎行動。\n
+# Scenario lines from DATA09 ._SC. Big5 must not exceed the English.
+say	 <%M> 	 <%M> 
+say	 <Gid-Kern> 	 <吉德克恩> 
+say	 <Merlet> 	 <梅爾蕾> 
+say	So I have been defeated...	所以我被打敗了...
+say	The strongest one cannot be immortal.	最強者並非不朽。
+say	Hahaha---So, I remember now.	哈哈哈，我想起來了。
+say	You were that novice fighter	你就是那個新手戰士
+say	who once came to me.	曾經來找過我的人。
+say	That's right.	沒錯。
+say	I was fascinated by my own strength.	我曾迷戀自己的力量。
+say	Just as you are now.	就像現在的你。
+say	Since I was defeated,	自從我敗了以後，
+say	I have been living just to overcome you.	我活著只為了超越你。
+say	But I had nothing against you.	但我並不怨恨你。
+say	I just couldn't forgive myself.	我只是無法原諒自己。
+say	I had believed that	我一直以為
+say	there was no one as strong as I am	沒有人比我更強
+say	in this whole world.	在這整個世界裡。
+say	%M.	%M.
+say	Now it is possible for you to take over	現在你可以接手
+say	the empire Gid-Kern has established.	吉德克恩建立的帝國。
+say	Stop that.	別這樣。
+say	I haven't even thought of that sort of thing.	我根本沒想過那種事。
+say	I will travel on to find other strong ones	我要繼續去找其他強者
+say	I have never met. That's my style.	我沒遇過的人。這就是我。
+say	After defeating Gid-Kern, the supreme	擊敗至高的吉德克恩後，
+say	Natial Master, %M is on a lonesome journey	精靈主%M踏上孤獨旅程
+say	in search of new power.	尋找新的力量。
+say	That was marvelous.	太精彩了。
+say	Now you may be called as	現在可以稱你為
+say	the supreme Natial Master.	至高的精靈主。
+say	I have finally made it.	我終於做到了。
+say	And that's not all.	而且還不只這樣。
+say	I have also defeated Gid-Kern, 	我也擊敗了吉德克恩，
+say	the greatest obstacle in achieving my ambitions.	他是我野心最大的障礙。
+say	Now, there is no enemy in my way.	如今已沒有敵人擋路。
+say	You have truly become strong.	你真的變強了。
+say	But even you could handle only 4 kinds of	但連你起初也只能駕馭
+say	Natials at the beginning.	4種精靈。
+say	What are you talking about?	你在說什麼？
+say	Wait...have you given the techniques of the master to another?	等等...你把精靈主的技藝傳給別人了？
+say	Why do you make enemies to get in my way..?	為什麼要樹敵來擋我的路？
+say	Ambitions...You have said...	野心...你說過...
+say	I don't know what that ambition is...	我不知道那野心是什麼...
+say	or what it is for.	或是為了什麼。
+say	But if your ambition is not suitable for the	但若你的野心不適合
+say	harmony of this world, I will have to bring up	這世界的和諧，我就得培養
+say	ones who can overcome you.	能超越你的人。
+say	I hope that doesn't happen.	但願不會走到那一步。
+say	%M has acquired,	%M得到了
+say	powers to achieve his ambitions.	實現野心的力量。
+say	Although nobody knows yet	雖然還沒有人知道
+say	what kind of outcome the power	這股力量會帶來
+say	will bring on to this world...	什麼樣的結果...
+say	 <Man> 	 <男子>
+say	What's the matter.	怎麼了。
+say	Why are you following me?	你為什麼跟著我？
+say	You may not remember.	你也許不記得了。
+say	but you have ruined my plans before.	但你以前毀過我的計畫。
+say	What exactly have I done to you....	我到底對你做了什麼....
+say	You conceited fool.	你這個自負的笨蛋。
+say	It doesn't matter if you don't remember.	你不記得也沒關係。
+say	But I can't stand but bury you	但我忍不住要
+say	with my own two hands.	親手埋葬你。
+say	It's settled, then...	那就這麼定了...
+say	I accept your challenge...	我接受你的挑戰...
+say	What enormous power!!	多麼龐大的力量!!
+say	It wasn't by chance that he has	他能擊敗吉德克恩
+say	defeated Gid-Kern!!	絕非偶然!!
+say	The darkness won't disappear even if I die.	黑暗不會因我死去而消失。
+say	I will soak this world with darkness nomatter what.	我無論如何都要用黑暗浸透這世界。
+say	But to do that, your existance is very disturbing.	但要做到這點，你的存在很礙事。
+say	My comrade will destroy you...	我的同伴會毀滅你...
+say	The rumor that darkness......	關於黑暗的傳言......
+say	the darkness and Gid-Kern were	黑暗與吉德克恩
+say	connected with each other was true...	彼此相連，原來是真的...
+say	%M has acquired great power.	%M得到了強大的力量。
+say	And he is once again swept into the	他又再度被捲入
+say	battle with the darkness... into that fate.	與黑暗的戰鬥...那個命運。
+say	Why?	為何
+say	I have heard you were favored by the late king	我聽說你受先王賞識
+say	and became chief of Royal Guards...	並成為禁衛隊長...
+say	But by the deceitful scheme of ministers who were not	但心懷不滿的大臣用詭計
+say	pleased with it, the young prince has become the king and	讓年幼的王子成為國王，
+say	you were deprived of your position as chief of Royal Guards.	你也被奪去禁衛隊長之位。
+say	That country has been conquered by 	那國家在那事件後
+say	my forces soon after that incident...	很快就被我的軍隊征服...
+say	You should have resentment to that country,	你應該怨恨那個國家、
+say	to the ministers, to the young king..	那些大臣、那個幼王..
+say	You don't have any reason to attack me?	你沒有任何理由攻擊我？
+say	Even if I was driven out of the court, 	即使我被逐出宮廷，
+say	my loyalty to the king and the country 	我對國王與國家的忠誠
+say	has not disappeared.	並未消失。
+say	This is not for the young king nor his ministers.	這不是為了幼王或他的大臣。
+say	It is to return my master, the late king's trust towards me.	是為了回報先王對我的信任。
+say	And for my country, I wield my sword before you.	也為了我的國家，我在你面前拔劍。
+say	Hahaha...	哈哈哈...
+say	Yes...	是...
+say	That should be fine, too. Ugh...	那樣也好。呃...
+say	What will you do from now on?	你今後打算怎麼做？
+say	There is no place in need for me now.	現在已經沒有需要我的地方。
+say	The old soldier must disappear,	老兵必須消失，
+say	leaving the rest to the young.	把剩下的交給年輕人。
+say	Merlet, I owe a lot to you.	梅爾蕾，我欠你很多。
+say	Though we'll never get to see each other again...	雖然我們再也見不到面...
+say	The old soldier's fight is over now.	老兵的戰鬥如今結束了。
+say	The words he has kept in his empty heart was not anger	他空心中守著的不是憤怒
+say	or sorrow, but loyalty. Being able to keep his loyalty now,	也不是悲傷，而是忠誠。能守住忠誠，
+say	he feels content yet blank at the same time...	他感到滿足，同時也感到空白...
+say	What a ferocious man.	多麼兇猛的男人。
+say	Gid-Kern attacked with a fierce spirit...	吉德克恩以猛烈的氣勢進攻...
+say	I have felt darkness from before.	我早就感覺到黑暗。
+say	But it has become sure after I had fought him.	與他交手之後更加確定。
+say	The rumor that he has sold his soul to a one	他將靈魂賣給黑暗中
+say	in the darkness seemed to be true.	某人的傳言，似乎是真的。
+say	This way... the great war which	這樣一來...那場
+say	ended just years ago will be	幾年前才結束的大戰
+say	repeated again.	又會重演。
+say	I don't want anyone to feel that	我不想讓任何人再感受
+say	sorrow and regret and pain again.	那種悲傷、悔恨與痛苦。
+say	Peace will last for the time being.	和平暫時還會持續。
+say	But if darkness is involved in this,	但若黑暗牽涉其中，
+say	I don't know when a man like him will appear again.	我不知道何時又會出現像他的人。
+say	If darkness overcomes the world again,	若黑暗再次壓過世界，
+say	I will hold it back as long as 	只要我還活著
+say	I have my life.	我就會擋住它。
+say	Even if I don't exist anymore then...	即使那時我已不在...
+say	Somewhere, there will be someone-	某個地方一定會有人
+say	who will stand up against the darkness.	站出來對抗黑暗。
+say	If that time comes, then I hope you will	到了那時，希望你
+say	lead the one to be like me.	引導那個人，像引導我一樣。
+say	It will be possible for you to do it.	你辦得到的。
+say	...I'd better return now...	...我該回去了...
+say	Take care...%M	保重...%M
+say	I hope we could meet again somewhere.	希望我們能在某處再見。
+say	I don't think human is that foolish.	我不認為人類那麼愚蠢。
+say	At least that is what I believe.	至少我是這麼相信的。
+say	The same mistake won't be made again.	同樣的錯誤不會再犯。
+say	%M, with his adventures finished, gazes down at the	冒險結束的%M俯視著
+say	vast world below him and makes a strong vow to himself.	腳下廣大的世界，對自己立下堅定誓言。
+say	 <White Phoenix> 	 <白鳳> 
+say	 <Red Tiger> 	 <赤虎> 
+say	 <Blue Dragon> 	 <青龍> 
+say	Was it your mistake	是你的失誤
+say	that I could make it here...	才讓我走到這裡...
+say	Wait, %M. 	等等，%M. 
+say	We do not wish to fight.	我們並不想戰鬥。
+say	And we are not here to blame you	我們也不是來責備你
+say	for wielding your sword.	拔劍的事。
+say	Are you trying to make a deal?	你想做交易嗎？
+say	There is nothing to make a deal with.	沒有什麼好交易的。
+say	The time has changed.	時代已經變了。
+say	As Gid-Kern, the man who dreamt of	夢想征服世界的
+say	conquering the world has been defeated,	吉德克恩已被擊敗，
+say	the balance of power has returned once more.	力量的平衡再次恢復。
+say	The time has come for us to step out	我們該走出黑暗、
+say	of the darkness and stand below the sun.	站到陽光之下的時候到了。
+say	Not only the three of us here. The ones	不只我們三個。那些
+say	who endured pain together with us until	與我們一起忍受痛苦直到
+say	this day have already put their will into one.	今天的人，意志已經合一。
+say	Therefore, we need your power too.	因此，我們也需要你的力量。
+say	What do you say...%M, won't you come with us?	怎麼樣...%M，要不要跟我們走？
+say	To make light ours...	讓光明屬於我們...
+say	To make light ours...?	讓光明屬於我們...？
+say	Could that be possible...?	那有可能嗎...？
+say	It's natural to long for light while living	活在黑暗中會渴望光明，
+say	in darkness. And now, the shadows have begun	這是自然的。如今影子已開始
+say	to move in search of light.	為了尋找光明而行動。
+say	 <A Noble> 	 <貴族> 
+say	It's so silent...	好安靜...
+say	It gets so peaceful when you're in a forest.	在森林裡會變得很平靜。
+say	It won't be bad being like this in here.	就這樣待在這裡也不壞。
+say	Ou~ch!	好痛!
+say	My, what the..	哎呀，什麼..
+say	S, sorry	對、抱歉
+say	Stop there...	站住...
+say	Wo, they're here already!!	哇，他們已經來了!!
+say	I'm in a hurry now, bye...	我趕時間，再見...
+say	Darn it...	可惡...
+say	He is really good at running away...	他真的很會逃跑...
+say	What was that all about?	這到底是怎麼回事？
+say	That man was the infamous thief, Kalkos of	那人是惡名昭彰的西風盜賊卡柯斯
+say	the West Wind. He stole away our family hierloom.	他偷走了我們家的傳家寶。
+say	Guess I can't stay here any longer.	我想不能再待在這裡了。
+say	It's such a nice forest,	這森林真不錯，
+say	yet full of people with no reserve...	卻滿是不知分寸的人...
+say	Maybe I should go back home...	也許我該回家了...
+say	The turbulous conditions in all the nations were	各國動盪的局勢
+say	calmed down, and peace was back among the people.	平息了，人們重獲和平。
+say	%M's home forrest, too	%M的家鄉森林
+say	was back to peaceful days again.	也回到了平靜的日子。
+say	 <Little Girl> 	 <小女孩> 
+say	Brother...?	哥哥...？
+say	Brother!	哥哥!
+say	You've come back.	你回來了。
+say	You must have been worried.	你一定很擔心吧。
+say	I won't go away again.	我不會再離開了。
+say	It's all over.	都結束了。
+say	I'm sorry...	對不起...
+say	I'm sorry... Everybody...	對不起...大家...
+say	I've taken your revenge. I have defeated the one	我替你們報了仇。我擊敗了
+say	who burned our village up... But even so, you won't	燒掉我們村莊的人...但即便如此，你們
+say	come back again...	也不會再回來...
+say	If I was here with you that time...	如果那時我在你們身邊...
+say	If I had knew it just a little faster...	如果我再早一點知道...
+say	It wouldn't have been this way...	就不會變成這樣...
+say	It's not your fault, brother...	不是你的錯，哥哥...
+say	It was all because of that	都是因為那場
+say	dreaded war...	可怕的戰爭...
+say	I can't forget it	我忘不了
+say	even if I try...	就算想忘也...
+say	But we can't just be sorry about it.	但我們不能只是後悔。
+say	Nothing is going to get any better	什麼都不會變好
+say	just being sad.	只是悲傷的話。
+say	Yes. You're right.	是啊。你說得對。
+say	We must be strong, even to make	我們必須堅強，哪怕只是為了
+say	our village like the way it was again.	讓村莊恢復原樣。
+say	I now make a vow before your grave.	我現在在你的墓前發誓。
+say	I will never make this village and forest	我絕不再讓這村莊與森林
+say	tremble in pain again.	因痛苦而顫抖。
+say	It will take some time to rebuild the village.	重建村莊需要一些時間。
+say	But %M swore he would protect it	但%M發誓只要活著
+say	as long as he lives.	就會保護它。
+say	I was alone when I became old.	我年老時是獨自一人。
+say	And what I became to rely on to live	我後來賴以生存的
+say	was nothing else than my body.	只有自己的身體。
+say	I did anything to live on.	我為了活下去什麼都做。
+say	I even deceived others to make their things mine.	我甚至欺騙別人，把他們的東西佔為己有。
+say	And if one keeps living like that, death becomes close.	那樣活下去，死亡就會靠近。
+say	All alone, nobody to look after you,	孤身一人，沒人照顧，
+say	and disappear like a worn out rag...	然後像破布一樣消失...
+say	So I decided to challenge how far I could succeed.	所以我決定挑戰自己能成功到哪裡。
+say	It was my dream to be a man who were	我的夢想是成為
+say	recognized by others.	被別人認可的人。
+say	And now, I think that is realized.	而現在，我想那已實現了。
+say	I have won over the most powerful man	我贏過了世界上
+say	in the world.	最強的人。
+say	Merlet...	梅爾蕾...
+say	I can't thank you enough for	我真不知該如何感謝你
+say	looking after someone like me...	照顧像我這樣的人...
+say	Um...uh...%M?	呃..%M?
+say	It is possible for you now to take over	現在你可以接手
+say	the empire Gid-Kern has built.	吉德克恩建立的帝國了。
+say	I never thought of that one...	我從沒想過那個...
+say	Me, a ruler of an empire...?	我，當一個帝國的統治者...？
+say	Hahaha. That sounds grand...	哈哈哈。聽起來很了不起...
+say	Grand, but it doesn't suit me.	了不起，但不適合我。
+say	I'm content if I just can live on anywhere.	只要能在任何地方活下去，我就滿足。
+say	%M. After fulfilling his dream,	%M實現夢想之後，
+say	His confident eyes were shining	他自信的眼睛
+say	bright like never before.	前所未有地發亮。
+say	 <Women> 	 <女子> 
+say	 <Ba-Mado> 	 <巴馬多> 
+say	Now,	現在
+say	Let's take a look in here.	我們看看這裡面。
+say	Wo----w!	哇----!
+say	It's %M in person!	是%M本人!
+say	We are very big fans of yours!	我們是你的大粉絲!
+say	Thank you...	謝謝...
+say	Please shake my hand!!	請跟我握手!!
+say	Can I have your autograph!!	可以給我簽名嗎!!
+say	Make a song for me, please!!	請為我寫一首歌!!
+say	Wait, it's all so sudden...	等等，這太突然了...
+say	We are %M's,	我們是%M的
+say	very, VERY big fans!	非常、非常大的粉絲!
+say	Kya------gh!!	呀------啊!!
+say	What is this!?	這是什麼!?
+say	Ooh!! It's so scary!!	噢!!好可怕!!
+say	I was just about to come up with a fine melody.	我正要編出一首好旋律。
+say	But the atmosphere broke just now...	但氣氛剛剛被破壞了...
+say	............	............
+say	Searching for the song of hope,	尋找希望之歌，
+say	%M, going on a road with no roads...	%M走在沒有路的路上...
+say	What fate will be waiting for him...	什麼命運在等著他...
+say	I still haven't heard about	我還沒聽說過
+say	the reason you fight.	你戰鬥的理由。
+say	I can feel what others cannot.	我能感覺別人所不能。
+say	Peoples' minds, god's voice, and	人們的心、神的聲音，
+say	even the wriggling of darkness...	甚至黑暗的蠕動...
+say	I didn't know anything to do but pray.	我除了祈禱什麼都不會。
+say	But only prayer could not drive	但只有祈禱
+say	the darkness away.	驅不走黑暗。
+say	Haven't you thought of leaving it	你沒想過把它交給
+say	to someone else??	別人嗎??
+say	I became to realize.	我開始明白了。
+say	That doing nothing is the 	什麼都不做
+say	same as running away...	就跟逃跑一樣...
+say	Merlet... Thank you very much	梅爾蕾...非常感謝你
+say	for what you've done until now.	至今所做的一切。
+say	Take care.	保重。
+say	Our Fathers...	我們的父輩...
+say	The power of the darkness has disappeared.	黑暗的力量消失了。
+say	But much blood has been shed	但為了這個結果
+say	to obtain the result.	流了很多血。
+say	My hands became dirty with blood, too.	我的手也沾上了血。
+say	I will pay for what I have done from now on.	從今以後我會償還自己所做的。
+say	Giving up the kind heart that couldn't even pick a flower,	放棄了連花都摘不下手的善良，
+say	%M, she fought in the battlefield soaking the hands with blood...	%M她在戰場上雙手沾血地戰鬥...
+say	When will it be that the wound carved	刻在她心中的傷
+say	deeply in her heart heals just as before...	何時才能像從前一樣癒合...
+say	When summoning a Natial, a tool that is	召喚精靈時，使用的是
+say	made up of only a single element is used.	只由單一元素構成的道具。
+say	There are 4 of these elements.	這樣的元素有4種。
+say	That's why Natials have	所以精靈有
+say	4 attributes.	4種屬性。
+say	What will happen if by using 2 summoning	若用2個召喚道具
+say	tools, summon 2 different Natials	把2種不同的精靈
+say	to the same place at the same time?	同時召到同一個地方呢？
+say	If our theory is correct,	若我們的理論正確，
+say	by the balance of the repelling and	藉由兩種元素排斥與
+say	attraction power of 2 different elements,	吸引之力的平衡，
+say	a new Natial, a new element which	會誕生新的精靈、
+say	did not exist will be made.	過去不存在的新元素。
+say	Daruma of Prayer and Ship in the Bottle.	祈願達摩與瓶中船。
+say	First, let's mix D-Alma and Reque 	首先，把迪亞瑪與雷克混合
+say	for the experiment of the century...	做這個世紀的實驗...
+say	Oh, it's done!	哦，完成了!
+say	Finally, a new Natial has...	終於，新的精靈...
+say	...........	...........
+say	What... You, you're...!	什麼...你、你是...!
+say	Humm...	嗯...
+say	Where could I have been wrong...?	我到底錯在哪裡...?
+say	Why did it become a Dullmdaler here?	為什麼這裡變成了杜姆達勒？
+say	To seek after truth is a long and hard way.	追求真理是一條漫長艱辛的路。
+say	Hardship will be in your way all the time.	艱辛會一直擋在你面前。
+say	But %M's head will be full with thinking	但%M的腦子會裝滿
+say	up new theories.	新的理論。
+say	Say, Merlet...	喂，梅爾蕾...
+say	You said you were famous as a Natial Master	你說你數十年前
+say	from several scores of years ago...	就以精靈主聞名...
+say	If it has been that long, you ought to be	若過了那麼久，你現在該有
+say	about 70 or 80 years by now.	七十或八十歲了。
+say	But you don't look anything like that.	但你看起來完全不像。
+say	Me? 70 or 80 years old...?	我？七十或八十歲...？
+say	Ugh... That's too cruel...	呃...太殘忍了...
+say	I am the 2nd Merlet.	我是第二代梅爾蕾。
+say	When the 1st retired,	第一代引退時，
+say	I was given the name Merlet.	我被賦予梅爾蕾這個名字。
+say	I learned about Natials	我學了關於精靈
+say	just like you	跟你一樣
+say	from the 1st Merlet.	向第一代梅爾蕾。
+say	Aha... So that's how it goes.	啊哈...原來是這樣。
+say	You're the 2nd Merlet.	你是第二代梅爾蕾。
+say	You said my skill was quite alright, didn't you?	你說過我的技術還不錯吧？
+say	How about me being the 3rd?	讓我當第三代如何？
+say	Well... Let's think about it.	這個...再考慮一下。
+say	When the day for me to retire comes.	等我該引退的那一天。
+say	Well, then.	那麼。
+say	Hey! I forgot to ask your age again.	嘿!我又忘了問你的年齡。
+say	You finally didn't tell me how old you were.	你終究沒告訴我你幾歲。
+say	Whew... You're pretty clever.	呵...你挺聰明的。
+say	When succeeding the name, the skills are handed down also.	繼承名字時，技藝也會一併傳下。
+say	Will the day come to speak one's own name %M	會有說出自己名字%M的一天
+say	from the time one has been handed down	從技藝被傳下來的時候
+say	the skills of Merlet...	梅爾蕾的技藝...
+say	You are %M, right!?	你就是%M，對吧!?
+say	Please...please make me	拜託...拜託收我
+say	your apprentice!	當你的徒弟!
+say	I am one still under practice.	我還在修行。
+say	It is not possible for me to have an apprentice.	我不可能收徒弟。
+say	I beg you!	我求你!
+say	I want to be strong.	我想變強。
+say	Just like you.	就像你一樣。
+say	I am not in need of an apprentice.	我不需要徒弟。
+say	But I was in need of a companion	但我需要一個
+say	to practice together.	一起修行的同伴。
+say	In fact, there are some inconveniences	獨自修行確實
+say	while training alone.	有些不方便。
+say	How about training together with me?	要不要跟我一起修行？
+say	That's great!	太好了!
+say	If you're letting me in with you,	如果你讓我跟著，
+say	I...I can do anything!	我...我什麼都願意做!
+say	But companion should not be the right word.	但同伴這個詞不太對。
+say	I couldn't even reach the tip of your toes.	我連你的腳尖都及不上。
+say	Please let me call you teacher!!	請讓我叫你老師!!
+say	A teacher, that's more absurd.	老師，那更荒唐。
+say	I know that I am not capable of being	我知道自己還沒有能力
+say	someone else's teacher yet.	當別人的老師。
+say	Well, then, should we begin from basic training?	那麼，要從基礎訓練開始嗎？
+say	Yes! Teacher!!	好!老師!!
+say	Outcries echoing through the trees...	呼喊穿過樹林迴盪...
+say	Wind blowing gently past the forehead...	風輕輕吹過額前...
+say	After the adventure, %M once again devotes himself to training.	冒險之後，%M再次投身修行。
+say	Those eyes...	那雙眼睛...
+say	Are...you,	你是...
+say	My master, Zed!?	我的師父，澤德!?
+say	Zed...That's a name I haven't heard for a long time.	澤德...很久沒聽到的名字。
+say	You are...	你是...
+say	Gid-Kern is %M's Master?	吉德克恩是%M的師父？
+say	What's going on here...	這裡到底怎麼了...
+say	It's while I was still young.	那是我還年輕的時候。
+say	I was working on summoning a new Natial.	我正在研究召喚新的精靈。
+say	And what I summoned was %M.	而我召喚出來的是%M。
+say	But my research was not perfect.	但我的研究並不完美。
+say	Natials other than the 24 types	24種以外的精靈
+say	were not that easy to summon.	並不那麼容易召喚。
+say	%M, Listen carefully.	%M，仔細聽。
+say	You are not a mere Natial. You are a life form	你不是單純的精靈。你是
+say	with personality just like humans.	像人類一樣有人格的生命。
+say	You are just thinking by yourself 	你只是自己以為
+say	that you are a Natial.	自己是精靈。
+say	I came all the way here to find	我遠道而來尋找
+say	Master Zed and ask of you	師父澤德，並請你
+say	to terminate me...	終結我...
+say	Just as Gid-Kern said, you are a 	正如吉德克恩所說，你是
+say	life form with a personality.	有人格的生命。
+say	You are living and acting by nobody else's	你依自己的意志
+say	will but yours. It's nothing special,	而活、而行動。沒什麼特別，
+say	but that's all I can say.	但我只能這麼說。
+say	%M has been considering himself an empty being.	%M一直認為自己是空洞的存在。
+say	But now, with the will of termination lost and feeling life	但如今，終結的意志消失了，他感受生命
+say	as a new personality, he will live life eagerly from now on.	作為新的人格，從今以後將熱切地活下去。
+say	Were your intentions 	你的意圖是
+say	to defeat Gid-Kern?	擊敗吉德克恩嗎？
+say	Me and Gid-Kern are of the same race. Like him,	我與吉德克恩是同族。像他一樣，
+say	I also have the looks of neither man or beast.	我也有非人非獸的外表。
+say	I am realizing deeply of the truth that being related	我深深明白，與人類扯上關係
+say	with humans always bring unlikely business... Gid-Kern 	總會帶來意想不到的事...吉德克恩
+say	before had hid himself from being related with humans.	以前躲著不與人類來往。
+say	I thought it would be that way forever.	我以為會永遠那樣。
+say	But something made him change.	但有什麼改變了他。
+say	He got the idea to rule over the humans.	他起了統治人類的念頭。
+say	Knowing his ambition, I came seeking for you.	知道他的野心後，我來找你。
+say	To achieve powers to stop him!!!	為了得到阻止他的力量!!!
+say	That's why I stepped into this chaotic human world.	所以我踏進這混亂的人間。
+say	I wanted to be so strong.	我曾那麼想變強。
+say	To defeat who was once my aim to be	用自己的手擊敗
+say	with my own hands...	曾經想成為的人...
+say	If any of this did not happen,	如果這一切沒有發生，
+say	I wouldn't even had the slightest	我連與你相遇的
+say	possibility of even meeting you.	一絲可能都沒有。
+say	Though for a short while, I thank you for everything.	雖然短暫，感謝你的一切。
+say	You made me realize that humans	你讓我明白人類
+say	can be quite nice to the contrary.	其實可以相當溫柔。
+say	 %M...	 %M...
+say	Where to...?	要去哪裡...?
+say	Again, to a place without relation with humans...	再去一個與人類無關的地方...
+say	Too bad we won't get to meet again...	可惜我們不能再見面了...
+say	The lonely spirit has disappeared somewhere.	孤獨的靈體消失在某處。
+say	After that, nobody has seen him since.	那之後，再也沒有人見過他。
+say	The power overflowing from my body...	從我體內溢出的力量...
+say	I am slowly gaining power.	我正在慢慢取回力量。
+say	Aaaaah!	啊啊啊!
+say	My lost powers...	我失去的力量...
+say	My power is reviving.	我的力量正在復甦。
+say	The power they have taken away from me	他們從我身上奪走的力量
+say	was truly in this world.	確實在這個世界裡。
+say	They...	他們...
+say	have given a part of it	把其中一部分
+say	to this man, Gid-Kern.	給了吉德克恩。
+say	It's not completely restored,	還沒有完全恢復，
+say	but its enough to fight them.	但已足夠與他們一戰。
+say	Those who had deprived me of my powers...	那些奪去我力量的人...
+say	You'd better be prepared.	你們最好有所準備。
+say	With this power, and another power	憑這力量，以及我在這世界
+say	I have acquired in this world... Natials,	得到的另一股力量...精靈，
+say	I will regain the world which was once mine.	我要奪回曾經屬於我的世界。
+say	%M, with a part of his lost power regained,	取回部分失去力量的%M
+say	went back to its world, the darkness.	回到了自己的世界，黑暗。
+say	To rule as the king of darkness once more.	再次以黑暗之王的身份統治。
+say	Now, where should I go	現在，我該去哪裡
+say	for another fight now?	再打一場？
+say	The man you defeated just now is Gid-Kern, 	你剛剛擊敗的人是吉德克恩，
+say	the one called the supreme Natial Master.	人稱至高精靈主的那位。
+say	Now you have no more objective to defeat.	你已經沒有要擊敗的目標了。
+say	THAT was the supreme Natial Master?	那就是至高精靈主？
+say	I can't believe that a novice like me	我不敢相信像我這樣的新手
+say	could defeat such a person.	能擊敗那樣的人。
+say	That shows how much	這說明你
+say	stronger you have grown.	變強了多少。
+say	From now on, many Natial Masters will	今後會有許多精靈主
+say	come to challenge you who became	來挑戰成為了
+say	Hey, are you a challenger, too?	嘿，你也是挑戰者嗎？
+say	I'm already retired.	我已經退休了。
+say	So please don't think of me	所以請不要把我
+say	as a challenger!!	當成挑戰者!!
+say	%M, who has been living anyway he wanted	%M一直隨心所欲地活著
+say	Being a Natial Master was too,	當精靈主也是
+say	from a momentary impulse.	一時衝動。
+say	%M, When will peaceful rest	%M，平靜的休息
+say	for Merlet come...	才輪到梅爾蕾...
+say	It's gotten somewhat trickier.	變得有點棘手了。
+say	I can't even yse my magic freely.	我連魔法都無法自由使用。
+say	It was better off without the traps.	沒有陷阱還比較好。
+say	I really hate traps.	我真的討厭陷阱。
+say	And rolling boulders, too.	還有滾動的巨石。
+say	It's the end if these two are set together.	這兩樣一起出現就完了。
+say	%M, you seem to be	%M，你似乎
+say	having a very hard time.	過得很辛苦。
+say	Yeah. All this is his fault.	對。這全是他的錯。
+say	Next time I see him, I won't let him go in one piece.	下次見到他，我不會讓他全身而退。
+say	I'll drop him into the very bottom of terror with my magic.	我要用魔法把他丟進恐怖的最底層。
+say	Well, you seem to have something very big against him.	嗯，你好像非常記恨他。
+say	What kind of person is that vv anyway?	那傢伙到底是什麼樣的人？
+say	Black hair, always in a big silver armor and blue pants,	黑髮，總穿大件銀甲和藍褲，
+say	wears boots and carries a sword on his back, so he	穿靴子、背著劍，所以
+say	doesn't look that bad. Tall and strong ..	看起來還不差。又高又壯..
+say	..Ooh, yuck.	..噢，噁心。
+say	Why in the world should I speak well of him?	我到底為什麼要說他好話？
+say	Say, he looks like exactly like the person you said.	喂，他看起來跟你說的人一模一樣。
+say	There he is!!	他在那裡!!
+say	You won't get away from me this time!!	這次你別想逃!!
+say	Aah!!	啊!!
+say	---- 	---- 
+say	Are you all right?	你還好嗎？
+say	Caught in a fix, %M.	陷入困境了，%M。
+say	%M has missed Ares again!	%M又跟亞雷錯身了!
+say	Does she really want to beat the hell out of him!?	她真的想把他打得落花流水!?
+say	 <Jyad> 	 <齊亞> 
+say	 <Dora> 	 <朵拉> 
+say	Hey, you've come by at a great time.	嘿，你來得正好。
+say	You seem to have quite a magic power.	你的魔力似乎相當強。
+say	Would you like to have an interesting experiment?	要不要做個有趣的實驗？
+say	If my theory is correct,	若我的理論正確，
+say	this time, a new Natial will be born.	這次會誕生新的精靈。
+say	For that, I need more magic power besides mine.	為此，我需要我以外的魔力。
+say	I will summon a Zenosblead, and if you	我會召喚傑諾布雷，若你
+say	summon a Ba Mado on the same place... Hehe..	在同一處召喚巴馬多...嘿嘿..
+say	How about it. Wanna try it out?	怎麼樣。要試試嗎？
+say	Well then, let's do it. Now!	那麼，開始吧。現在!
+say	So, here you are...	所以，你在這裡...
+say	Why do you fight? Try to talk it over.	為什麼要打？試著談談。
+say	Uh, hey, what's this...	呃，嘿，這是什麼...
+say	Hey, wait...	嘿，等等...
+say	Why is it coming my way!!	為什麼朝我過來!!
+say	You're so sticky!!	你太黏人了!!
+say	Go away!!	走開!!
+say	Hmm.	嗯。
+say	I failed again because of	我又失敗了，都是因為
+say	my spoiled daughter. Sigh.	我那被寵壞的女兒。唉。
+say	The quiet forest has suddenly become noisy.	安靜的森林突然變吵了。
+say	Where ever %M goes,	%M無論去到哪裡，
+say	an annoying witch who can be of no help follows.	都有個幫不上忙的煩人魔女跟著。
+say	Until when will this follwing continue...	這種跟隨要持續到何時...
+say	Now, you have seen me	現在，你看到我
+say	defeat this guy, right?	打倒這傢伙了吧？
+say	Uh, yeah. Sort of...	呃，算是吧...
+say	It was really hard this time.	這次真的很辛苦。
+say	Fighting with magic and summoning I'm not used with.	用不習慣的魔法和召喚戰鬥。
+say	It's more easy fighting with my sword.	用劍打還比較輕鬆。
+say	Mr. Material has run away again,	材料先生又逃跑了，
+say	and the Marionette Crooks have disappearred.	傀儡惡棍也消失了。
+say	Well, my hardship until now	嗯，我至今的辛苦
+say	will finally be rewarded with this.	終於能以此得到回報。
+say	Yes, 3 million G.	對，三百萬G。
+say	First, I think I will go on a hot spring tour.	首先，我想去泡溫泉之旅。
+say	3 million G?	三百萬G？
+say	What are you talking about...	你在說什麼...
+say	Here, this wanted poster.	這裡，這張懸賞單。
+say	 '3 million G to anyone who defeats Gid-Kern' 	「擊敗吉德克恩者，賞金三百萬G」
+say	It says so here.	這裡是這麼寫的。
+say	I want you to be a witness for it.	我想請你當證人。
+say	You didn't know?	你不知道嗎？
+say	The country that made this wanted poster was ruined.	發出這張懸賞的國家已經滅亡了。
+say	Got invaded by a neighboring country, I heard...	聽說被鄰國入侵了...
+say	So you can't recieve the prize money of 3 million G.	所以你領不到三百萬G的賞金。
+say	Wha~~~~~~~~~~~~~t!!	什~~~~~~~~~~~~~麼!!
+say	Mail, don't be so depressed...	梅兒，別那麼沮喪...
+say	Well, then. I'll be on my way---	那麼。我先走了---
+say	The sun is setting. The star begins to shine in twilight.	夕陽西下。星星在暮色中開始閃耀。
+say	Though one might be rich or poor,	無論貧富，
+say	nature gives its beauty equally to everyone.	自然都把美平等地給每個人。
+say	But %M couldn't even afford to	但%M甚至無暇
+say	enjoy that wonderful view...	欣賞那美麗的景色...
+say	 <ChewChew> 	 <啾啾> 
+say	 <Mail> 	 <梅兒> 
+say	Tatto would be better at fights like this...	這種戰鬥塔托會更拿手...
+say	Chewchew?	啾啾？
+say	Tatto is a magician.	塔托是魔術師。
+say	It's hard because it runs away quickly.	它逃得很快，所以很難。
+say	Well, thanks to it, we the prize came round to us.	嗯，多虧了它，獎金輪到我們。
+say	Chew~?	啾~？
+say	It's the fugitive by the name of Mail.	是名叫梅兒的逃亡者。
+say	You just have to say 'Go and defeat the fugitive'.	你只要說「去打倒逃亡者」就好。
+say	You really treat people rough.	你對人真的很粗暴。
+say	Always pushing annoying jobs to others.	總是把麻煩的工作推給別人。
+say	You're better off being with a nice person.	你還是跟好人在一起比較好。
+say	Ch, Chew!!	啾、啾!!
+say	What, that's not so?	什麼，不是這樣嗎？
+say	Everyone's the same, huh.	大家都很像，是吧。
+say	%M~!!	%M~!!
+say	Who's next~!!	下一個是誰~!!
+say	Um---what are you doing.	嗯---你在做什麼。
+say	What are you standing around for!	你們站在那裡幹嘛!
+say	Hurry up or you can't get away!	快點，不然逃不掉!
+say	Yeah. I think you guys are right...	對。我想你們說得對...
+say	The encounter with Mail	與梅兒的相遇
+say	%M was the beginning of trouble.	%M是麻煩的開始。
+say	As for Chewchew,	至於啾啾，
+say	it was just looking at %M's sorrowful back,	只是看著%M悲傷的背影
+say	getting smaller as he went.	越走越小。
+say	 <Julio> 	 <朱利歐>
+say	 <Chris> 	 <克莉絲>
+say	The two of you worked hard.	你們兩個辛苦了。
+say	Yeah.	對。
+say	I don't know about Chris, but I worked my back off.	我不知道克莉絲怎樣，我可是累垮了。
+say	What are you talking about.	你在說什麼。
+say	I did all the summoning.	召喚都是我做的。
+say	The two of you look so good together.	你們兩個看起來很相配。
+say	Have a nice pilgrimage.	祝巡禮愉快。
+say	Byebye, Merlet.	再見，梅爾蕾
+say	Bye.	再見
+say	Being on the way,	在旅途中，
+say	the two were very late on schedule.	兩人的行程大幅落後。
+say	Their plgrimage was not over yet.	他們的巡禮還沒結束。
+say	Uh, wait.	等等。
+say	Travel or no travel, I can't stand this any more.	不管是不是旅行，我受不了了。
+say	Won't you come down now?	你現在不下來嗎？
+say	It's becoming pretty heavy.	變得相當重了。
+say	Show some guts. You're a boy, aren't you?	拿出點骨氣。你是男孩子吧？
+say	I came up here on your	我爬到你肩上
+say	shoulders to train you, Julio.	是為了鍛鍊你，朱利歐。
+say	I feel somewhat heavier than usual.	我覺得比平常重了一些。
+say	Chris! Think about how much you weigh!	克莉絲!想想你有多重!
+say	You can't say that to me!?	你不能對我說那種話!?
+say	Alright, Julio! Get a load of my weight!	好吧，朱利歐!承受我的重量!
+say	Wah!	哇!
+say	Chris~! S-stop! I'm sorry! Help!	克莉絲~!停、停!對不起!救命!
+say	What's a little girl like you	像你這樣的小女孩
+say	doing in a place like this?	在這種地方做什麼？
+say	Well, it doesn't matter.	嗯，那也不重要。
+say	People have their own ways.	人各有各的路。
+say	I'm looking for this man, you see...	我在找這個男人，你看...
+say	No, it won't help asking you anyway.	不，問你也沒用。
+say	I think this person is familiar to someone I know.	我覺得這人是某位熟人。
+say	Hey, why are you ignoring me!?	嘿，為什麼不理我!?
+say	Impolite children deserve a spanking, you know.	沒禮貌的孩子該打屁股，知道嗎。
+say	Yes, she is exactly like Melmerada.	對，她跟梅爾梅拉達一模一樣。
+say	Eh? I'm having a bad feeling.	咦？我有不祥的預感。
+say	Augh? Just as I thought!	啊？果然如此!
+say	Nope.	不。
+say	She is exactly like Mr. Galahad.	她跟加拉哈德先生一模一樣。
+say	...I mean, Her actions are.	...我是說，她的行為。
+say	%M. Clare's travel of practice continues.	%M。克蕾爾的修行旅行還在繼續。
+say	I won't be related to any more strange people this time.	這次我不會再跟奇怪的人扯上關係。
+say	I'd better think about it carefully.	我最好仔細想想。
+say	>>  <Say that you know> 	>>  <說你認識> 
+say	>>  <Ask minutely> 	>>  <仔細追問> 
+say	 <Leah> 	 <蕾亞> 
+say	 <Feena> 	 <菲娜> 
+say	 <Leah & Feena> 	 <蕾亞與菲娜> 
+say	Speed is average.	速度普通。
+say	Moving range is average, too.	移動範圍也很普通。
+say	Defense is high.	防禦很高。
+say	No, Magic defense is higher.	不，魔防更高。
+say	No, it's defense. Isn't it so, %M?	不，是防禦。對吧，%M？
+say	%M. Isn't it magic defense?	%M。不是魔防嗎？
+say	Wanna check it out?	要確認一下嗎？
+say	It's not worth the try.	不值得一試。
+say	Yes. It should be like you said.	對。應該如你所說。
+say	Yeah. I must have been thinking wrong.	嗯。一定是我想錯了。
+say	%M, Wait~!	%M，等等~!
+say	Whew, I was surprised.	呵，嚇了我一跳。
+say	Fortunately, magic power was not that high.	幸好魔力沒那麼高。
+say	Really. But the attack power was something.	真的。但攻擊力不得了。
+say	It's fortunate the gold coins were found soon.	幸好金幣很快就找到了。
+say	%M is on the way	%M正在
+say	in search of new adventure...	尋找新的冒險...
+say	 <Deruna> 	 <德露娜> 
+say	 <Zenosblead> 	 <傑諾布雷> 
+say	Oh, Merlet.	哦，梅爾蕾
+say	Hello.	你好。
+say	How do you do.	你好嗎。
+say	The two of you are always together.	你們兩個總是在一起。
+say	You two look so friendly.	你們看起來很要好。
+say	You are looking good too, Merlet.	你看起來也不錯，梅爾蕾。
+say	You are teaching an apprentice again.	你又在教徒弟了。
+say	Yes.	是。
+say	I am teaching a new apprentice.	我在教一個新徒弟。
+say	She has talents, but lacks memory...	她有天分，但記性不好...
+say	Oh, my mistake.	啊，我失言了
+say	I shouldn't bad mouth my apprentice.	我不該說徒弟的壞話。
+say	What kind of person is your new apprentice?	你的新徒弟是什麼樣的人？
+say	Teacher~!	老師~!
+say	Help me~~~~!!	救救我~~~~!!
+say	Aah... The headache, again...	啊...頭又痛了...
+say	What mischief is she into now...	她現在又在搗什麼蛋...
+say	I just borrowed your magic book and	我只是借了你的魔法書
+say	tried to do something like you...	想做點像你做的事...
+say	Kyah! She's here!	呀!她來了!
+say	Hahahaha!	哈哈哈!
+say	You, have you summoned that?	你，你召喚了那個？
+say	Ooh, my head!	噢，我的頭!
+say	What's that? It looks so cute~!	那是什麼？看起來好可愛~!
+say	How did you do that?	你是怎麼做到的？
+say	Huh, tell me, please!	咦，告訴我嘛!
+say	Stop it. It's not polite.	住手。那樣不禮貌。
+say	But teacher, you won't teach me	可是老師，你完全不教我
+say	any cute skills at all.	任何可愛的技巧。
+say	I wanna do it too!	我也想做!
+say	Darkness have been put away by the two goddesses.	黑暗被兩位女神清除了。
+say	But it is just boring to the noisy witch apprentice...	但對吵鬧的魔女學徒來說只是無聊...
+say	Looking at that joyful figure	看著那快樂的身影
+say	makes one feel the importance of peace...	讓人感到和平的重要...
+say	 <Granas> 	 <格拉納> 
+say	 <Esthana> 	 <艾絲塔> 
+say	 <Granas & Esthana> 	 <格拉納與艾絲塔> 
+say	 <Clare> 	 <克蕾爾>
+say	Chew...	啾...
+say	So cute~!	好可愛~!
+say	Show me too, show me!	也讓我看，讓我看!
+say	Chew?	啾？
+say	Maybe I'll keep it as my pet.	也許我把它當寵物養。
+say	No. It's mine.	不。那是我的。
+say	Well, then let's see who gets him.	那麼就看誰得到他。
+say	Okay?	好嗎
+say	That's just what I wanted!	正合我意!
+say	Scissors, rock and---	剪刀、石頭、還有---
+say	Wow, so cute!	哇，好可愛!
+say	Chew!	啾!
+say	Paper!!	布!!
+say	Hey, It's not fair to summon a Tentaq this close!	嘿，這麼近召喚天塔奇不公平!
+say	You summoned a Regna, too!	你也召喚了雷格克羅!
+say	While Granas and Esthana were quarreling,	格拉納和艾絲塔爭吵時，
+say	%M has found a new master.	%M找到了新的精靈主。
+say	Please make me happy?	請讓我幸福？

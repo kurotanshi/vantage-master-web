@@ -47,8 +47,10 @@ python3 -m http.server -d dist 8000
 ## 中文化
 
 - `i18n/glossary.tsv`：名詞表，包括精靈、精靈主、職業、魔法、道具、地形等名稱。
-- `i18n/zh_TW.tsv`：翻譯表，每行格式為 `類型<TAB>英文<TAB>中文`。中文欄留空的行會略過。
-- `scripts/patch-text.py`：建置時依翻譯表修改執行檔，產生 `dist/vmv2zh.zip`。
+- `i18n/zh_TW.tsv`：執行檔翻譯表，每行格式為 `類型<TAB>英文<TAB>中文`。中文欄留空的行會略過。
+- `i18n/scripts_zh_TW.tsv`：腳本翻譯表。`name` 是地圖或對戰對手的名稱，`help` 是地圖說明，`say` 是劇情對白。
+- `scripts/patch-text.py`：建置時依翻譯表修改執行檔。
+- `scripts/patch-scripts.py`：解開 `DATA10`、`DATA09` 裡的腳本，換上中文後再壓回去。
 - `scripts/make-font.py`：把 Noto Sans TC 改名為 PMingLiU，讓 Wine 的 zh_TW 預設設定直接套用。
 
 `patch-text.py` 支援三種類型：
@@ -77,6 +79,7 @@ python3 scripts/test_patch_text.py
 - [x] 瀏覽器執行、背景音樂、存檔保存
 - [x] 依視窗大小自動調整解析度
 - [x] 執行檔字串、對話框、選單的中文化
-- [ ] 地圖名稱與地圖說明（`DATA10.DAT`，壓縮過，需要先解開壓縮格式）
+- [x] 地圖名稱與地圖說明（`DATA10.DAT` 的 `_SC` 腳本）
+- [x] 劇情對白（`DATA09.DAT` 的 `_SC` 腳本）
 - [ ] 圖片上的文字（READY、SHORT 等按鈕，以及開場畫面）
 - [ ] 連線對戰（未測試）

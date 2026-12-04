@@ -53,6 +53,11 @@ mv "$CACHE/game/VMO_WIN" "$CACHE/game/vmv2"
 # if download size matters.
 cp -R "$CACHE/game/vmv2" "$CACHE/game/vmv2zh"
 python3 "$ROOT/scripts/patch-text.py" "$CACHE/game/vmv2/vmv2.exe" "$CACHE/game/vmv2zh/vmv2.exe" "$ROOT/i18n/zh_TW.tsv"
+# Map names, map help and scenario lines live in compressed ._SC scripts.
+python3 "$ROOT/scripts/patch-scripts.py" \
+  "$CACHE/game/vmv2zh/DATA10.DIR" "$CACHE/game/vmv2zh/DATA10.DAT" \
+  "$CACHE/game/vmv2zh/DATA09.DIR" "$CACHE/game/vmv2zh/DATA09.DAT" \
+  "$ROOT/i18n/scripts_zh_TW.tsv"
 (cd "$CACHE/game" && zip -qr -X "$DIST/vmv2zh.zip" vmv2zh)
 mkdir -p "$DIST/fonts"
 python3 "$ROOT/scripts/make-font.py" "$CACHE/NotoSansTC-Regular.otf" "$DIST/fonts/MINGLIU.TTC"
