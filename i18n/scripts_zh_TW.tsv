@@ -159,7 +159,7 @@ help	 <Room of Rituals> \nThe Room of Rituals is of symmetrical form, and \nthe 
 help	 <Room of Rituals> \nThe Red Master has the advantage.\nFast attack and assault is required for the Blue Master\nto keep difference in number of magical stones.\n	 <儀式之間>\n紅方精靈主較為有利。\n藍方需要快速突擊，\n才能維持魔晶石的數量差。\n
 help	 <Unfulfilled Ambition> \nThe ground changes according to change in water level.\nGiving great damage using change in water level is possible.\nDo not place walking type Natials near water.\nBlack Turtle Golan has horrifying attack power\nand tremendous speed.\n	 <未竟野心>\n地形會隨水位改變。\n利用水位變化可以造成很大傷害。\n不要把步行精靈放在水邊。\n玄龜戈蘭的攻擊力可怕，\n速度也極快。\n
 help	 <Unfulfilled Ambition> \nRed Master has the Advantage.\nThe ground changes according to change in water level.\nThe Blue Master should make use of this\nto turn over the situation.\n	 <未竟野心>\n紅方精靈主較為有利。\n地形會隨水位改變。\n藍方應利用這一點\n扭轉情勢。\n
-help	 <Warcry of Snow Beast> \nMake teams to block the enemy's penetration\nand proceed while occupying magical stones.\nIt is hard to recover the situation if once penetrated.\nBlue Fire Levy is a high-level Fighter.\nSince he is speedy, be aware of his magic, too.\n	 <雪獸戰吼>\n組隊堵住敵人的突破，\n一邊佔領魔晶石一邊推進。\n一旦被突破就很難挽回。\n藍火烈是高階格鬥家。\n他很快，魔法也要提防。\n
+help	 <Warcry of Snow Beast> \nMake teams to block the enemy's penetration\nand proceed while occupying magical stones.\nIt is hard to recover the situation if once penetrated.\nBlue Fire Levy is a high-level Fighter.\nSince he is speedy, be aware of his magic, too.\n	 <雪獸戰吼>\n組隊堵住敵人的突破，\n一邊佔領魔晶石一邊推進。\n一旦被突破就很難挽回。\n藍火烈焰是高階格鬥家。\n他很快，魔法也要提防。\n
 help	 <Warcry of Snow Beast> \nRed Master has a bit of advantage.\nThe Blue Master should occupy magical stones on the\nright hand side while earning some time.\n	 <雪獸戰吼>\n紅方稍佔優勢。\n藍方應一邊爭取時間，\n一邊佔領右側的魔晶石。\n
 help	 <A Wish Underground> \nAttack the water and land passage at the same time.\nProceed by combining units together since\nthey're vulnerable by oneself.\nThe enemy is Atoenna of Light, a Palladine of high level.\n	 <地下心願>\n同時攻擊水路與陸路。\n單位單獨行動很脆弱，\n要組合起來推進。\n敵人是高階聖騎士，光之亞托艾娜。\n
 help	 <A Wish Underground> \nCondition is equal to both sides.\nIf Blue Master occupies magic stones up center,\nthe Red Master can occupy the waterway.\nThe key to victory is to make use of the walls\nand attack with water.\n	 <地下心願>\n雙方條件相當。\n若藍方佔領中央上方的魔晶石，\n紅方可以佔領水路。\n利用牆壁並從水上進攻，\n是勝利的關鍵。\n
@@ -228,7 +228,7 @@ help	 <Gou Nicke the Singer> \nAttendant to Gid-Kern, one of the Seven Nobles.\n
 help	 <Black Rasetsu> \nAttendant to Gid-Kern, one of the Seven Nobles.\nOne of the shadow attack team, he is very skilled.\nHis shuriken has the power to kill with one blow.\n	 <黑羅剎>\n七貴之一吉德克恩的侍從。\n暗影攻擊隊的一員，技藝高超。\n手裏劍能一擊致命。\n
 help	 <Lightning Jyunte> \nAttendant to Gid-Kern, one of the Seven Nobles.\nEvery ability is average, but they are all high\nso be extremely careful.\n	 <閃電隼特>\n七貴之一吉德克恩的侍從。\n各項能力都在平均之上，\n而且全都很高，要極度小心。\n
 help	 <Black Turtle Golan> \nAttendant to Gid-Kern, one of the Seven Nobles.\nMagic power is low, but has high defense power like steel.\nPrepare for a long fight with him.\n	 <玄龜戈蘭>\n七貴之一吉德克恩的侍從。\n魔力低，但防禦如鋼鐵。\n要有打持久戰的準備。\n
-help	 <Blue Fire Levy> \nAttendant to Gid-Kern, one of the Seven Nobles.\nBy studying martial arts, \nhas fast speed and strength.\n	 <藍火烈>\n七貴之一吉德克恩的侍從。\n鑽研武術，\n速度與力量都快又強。\n
+help	 <Blue Fire Levy> \nAttendant to Gid-Kern, one of the Seven Nobles.\nBy studying martial arts, \nhas fast speed and strength.\n	 <藍火烈焰>\n七貴之一吉德克恩的侍從。\n鑽研武術，\n速度與力量都快又強。\n
 help	 <Atoenna of Light> \nAttendant to Gid-Kern, one of the Seven Nobles.\nAs the right hand to Gid-Kern, has gone\nvery close to god's domain.\n	 <光之亞托艾娜>\n七貴之一吉德克恩的侍從。\n身為吉德克恩的左右手，\n已十分接近神的領域。\n
 help	 <Gid-Kern> \nA man kown as the supreme Natial Master.\nHis strength lies in his magic power, speed and long moving range.\nHis magical defense is low.\nPlay cautiously.\n	 <吉德克恩>\n人稱至高精靈主之人。\n強項是魔力、速度與長移動範圍。\n魔防低。\n要謹慎行動。\n
 # Scenario lines from DATA09 ._SC. Big5 must not exceed the English.
@@ -934,10 +934,10 @@ say	Chew...	啾...
 say	So cute~!	好可愛~!
 say	Show me too, show me!	也讓我看，讓我看!
 say	Chew?	啾？
-say	Maybe I'll keep it as my pet.	也許我把它當寵物養。
+say	Maybe I'll keep it as my pet.	也許我把牠當寵物養。
 say	No. It's mine.	不。那是我的。
-say	Well, then let's see who gets him.	那麼就看誰得到他。
-say	Okay?	好嗎
+say	Well, then let's see who gets him.	那麼就看誰得到牠。
+say	Okay?	好嗎?
 say	That's just what I wanted!	正合我意!
 say	Scissors, rock and---	剪刀、石頭、還有---
 say	Wow, so cute!	哇，好可愛!
@@ -946,5 +946,5 @@ say	Paper!!	布!!
 say	Hey, It's not fair to summon a Tentaq this close!	嘿，這麼近召喚天塔奇不公平!
 say	You summoned a Regna, too!	你也召喚了雷格克羅!
 say	While Granas and Esthana were quarreling,	格拉納和艾絲塔爭吵時，
-say	%M has found a new master.	%M找到了新的精靈主。
+say	%M has found a new master.	%M找到了新主人。
 say	Please make me happy?	請讓我幸福？
