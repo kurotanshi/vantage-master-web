@@ -9,7 +9,8 @@ BW_TAG="26R1.0"
 BW_ZIP="Boxedwine26R1Web.zip"
 BW_URL="https://github.com/danoon2/Boxedwine/releases/download/${BW_TAG}/${BW_ZIP}"
 SF2_URL="https://raw.githubusercontent.com/mrbumpy409/GeneralUser-GS/684543d5e5efaef08d02be50dcda8d552478fa60/GeneralUser-GS.sf2"
-FONT_URL="https://raw.githubusercontent.com/notofonts/noto-cjk/f8d157532fbfaeda587e826d4cd5b21a49186f7c/Sans/SubsetOTF/TC/NotoSansTC-Regular.otf"
+FONT_RELEASE="https://github.com/yzdnn/ZhengGeDianHei-16/releases/download/v1.1.0"
+FONT_LICENSE_URL="https://raw.githubusercontent.com/yzdnn/ZhengGeDianHei-16/v1.1.0/OFL.txt"
 
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 SRC="${1:-$ROOT/VMOnline.exe}"
@@ -25,7 +26,8 @@ python3 -c 'import fontTools' 2>/dev/null || { echo "缺少 fontTools (pip3 inst
 mkdir -p "$CACHE"
 [[ -f "$CACHE/$BW_ZIP" ]] || curl -fL -o "$CACHE/$BW_ZIP" "$BW_URL"
 [[ -f "$CACHE/GeneralUser-GS.sf2" ]] || curl -fL -o "$CACHE/GeneralUser-GS.sf2" "$SF2_URL"
-[[ -f "$CACHE/NotoSansTC-Regular.otf" ]] || curl -fL -o "$CACHE/NotoSansTC-Regular.otf" "$FONT_URL"
+[[ -f "$CACHE/ZhengGeDianHei-16.ttf" ]] || curl -fL -o "$CACHE/ZhengGeDianHei-16.ttf" "$FONT_RELEASE/ZhengGeDianHei-16.ttf"
+[[ -f "$CACHE/ZhengGeDianHei-16-OFL.txt" ]] || curl -fL -o "$CACHE/ZhengGeDianHei-16-OFL.txt" "$FONT_LICENSE_URL"
 
 rm -rf "$DIST" "$CACHE/bw" "$CACHE/game"
 7zz x -y -o"$CACHE/bw" "$CACHE/$BW_ZIP" 'SingleThreaded/*' >/dev/null
@@ -60,7 +62,8 @@ python3 "$ROOT/scripts/patch-scripts.py" \
   "$ROOT/i18n/scripts_zh_TW.tsv"
 (cd "$CACHE/game" && zip -qr -X "$DIST/vmv2zh.zip" vmv2zh)
 mkdir -p "$DIST/fonts"
-python3 "$ROOT/scripts/make-font.py" "$CACHE/NotoSansTC-Regular.otf" "$DIST/fonts/MINGLIU.TTC"
+python3 "$ROOT/scripts/make-font.py" "$CACHE/ZhengGeDianHei-16.ttf" "$DIST/fonts/zh-pixel-16-big5.ttf"
+cp "$CACHE/ZhengGeDianHei-16-OFL.txt" "$DIST/fonts/"
 
 # BGM: Boxedwine's web MIDI device is silent, so pre-render the MIDI tracks; vm.js plays them.
 mkdir -p "$CACHE/bgm" "$DIST/bgm"

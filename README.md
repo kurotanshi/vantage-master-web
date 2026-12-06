@@ -25,7 +25,7 @@ python3 -m http.server -d dist 8000
 
 - Boxedwine 26R1.0
 - GeneralUser GS 音色庫
-- Noto Sans TC 字型
+- 正格點黑 16 點陣字型
 
 ## 網址參數
 
@@ -51,7 +51,7 @@ python3 -m http.server -d dist 8000
 - `i18n/scripts_zh_TW.tsv`：腳本翻譯表。`name` 是地圖或對戰對手的名稱，`help` 是地圖說明，`say` 是劇情對白。
 - `scripts/patch-text.py`：建置時依翻譯表修改執行檔。
 - `scripts/patch-scripts.py`：解開 `DATA10`、`DATA09` 裡的腳本，換上中文後再壓回去。
-- `scripts/make-font.py`：把 Noto Sans TC 改名為 PMingLiU，讓 Wine 的 zh_TW 預設設定直接套用。
+- `scripts/make-font.py`：將正格點黑 16 的字框對齊遊戲的 16 像素格線，並改名為 PMingLiU，讓 Wine 的 zh_TW 預設設定直接套用。[字型來源與授權](https://github.com/yzdnn/ZhengGeDianHei-16)
 
 `patch-text.py` 支援三種類型：
 
