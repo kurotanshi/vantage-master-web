@@ -35,9 +35,10 @@
   // in the persisted root directly; first run starts from the stock copy (dist/system.reg).
   const WINE = "/root/home/username/.wine";
   const REG_PATH = `${WINE}/system.reg`;
-  // Noto Sans TC renamed by scripts/make-font.py: under code page 950 Wine already maps dialogs
+  // Pixel font renamed by scripts/make-font.py: under code page 950 Wine already maps dialogs
   // to PMingLiU and links Tahoma etc. to "MINGLIU.TTC,PMingLiu".
   const ZH_FONT = "MINGLIU.TTC";
+  const ZH_FONT_ASSET = "zh-pixel-16-big5.ttf";
   const ZH_FACE = "PMingLiU";
 
   const regKey = (path) => `[${path.replaceAll("\\", "\\\\")}]`;
@@ -77,10 +78,13 @@
     FS.writeFile(REG_PATH, regEdits().reduce((r, [path, name, data]) => setRegValue(r, path, name, data), reg));
 
     const fontPath = `${WINE}/drive_c/windows/Fonts/${ZH_FONT}`;
-    if (zh && !FS.analyzePath(fontPath).exists) {
-      const font = new Uint8Array(await (await fetchOk(`fonts/${ZH_FONT}`)).arrayBuffer());
+    const fontVersion = `${WINE}/vm-font-version`;
+    if (zh && (!FS.analyzePath(fontPath).exists || !FS.analyzePath(fontVersion).exists ||
+        FS.readFile(fontVersion, { encoding: "utf8" }) !== ZH_FONT_ASSET)) {
+      const font = new Uint8Array(await (await fetchOk(`fonts/${ZH_FONT_ASSET}`)).arrayBuffer());
       FS.mkdirTree(fontPath.slice(0, fontPath.lastIndexOf("/")));
       FS.writeFile(fontPath, font);
+      FS.writeFile(fontVersion, ZH_FONT_ASSET);
     }
   };
 

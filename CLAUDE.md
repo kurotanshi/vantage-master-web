@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this is
 
-A build pipeline that runs Falcom's Win95/98 game Vantage Master V2 (`vmv2.exe`, from the official `VMOnline.exe` installer) in the browser on Boxedwine 26R1.0 (WebAssembly Wine), plus a Traditional Chinese patch. The repo holds no game files and no emulator code: `scripts/build.sh` downloads Boxedwine, the GeneralUser GS soundfont and Noto Sans TC (all pinned) into `.cache/` and assembles `dist/`. `dist/` contains the whole game and is for personal use only; never commit it or suggest hosting it publicly.
+A build pipeline that runs Falcom's Win95/98 game Vantage Master V2 (`vmv2.exe`, from the official `VMOnline.exe` installer) in the browser on Boxedwine 26R1.0 (WebAssembly Wine), plus a Traditional Chinese patch. The repo holds no game files and no emulator code: `scripts/build.sh` downloads Boxedwine, the GeneralUser GS soundfont and the Chinese pixel font (all pinned) into `.cache/` and assembles `dist/`. `dist/` contains the whole game and is for personal use only; never commit it or suggest hosting it publicly.
 
 ## Commands
 
@@ -28,7 +28,7 @@ Build needs `curl zip 7zz fluidsynth ffmpeg` and python3 with fontTools. Useful 
 
 Boxedwine constraints that shaped this: the MultiThreaded build crashes on audio init (`SDL2.audioContext` undefined in a pthread), so only `SingleThreaded/` is used; an app zip's top folder must equal the zip name (`vmv2.zip` → `vmv2/`, `vmv2zh.zip` → `vmv2zh/`); resolutions larger than the page get squeezed.
 
-**Chinese patch.** `build.sh` copies the game to `vmv2zh/`, runs `scripts/patch-text.py` over `vmv2.exe` with `i18n/zh_TW.tsv`, and runs `scripts/make-font.py` to rename Noto Sans TC to PMingLiU as `fonts/MINGLIU.TTC`, the file and family Wine's zh_TW defaults already map dialogs and system-link fallbacks to. `vm.js` additionally substitutes Arial → PMingLiU, because the game creates its text font as "Arial".
+**Chinese patch.** `build.sh` copies the game to `vmv2zh/`, runs `scripts/patch-text.py` over `vmv2.exe` with `i18n/zh_TW.tsv`, and runs `scripts/make-font.py` to fit ZhengGeDianHei 16 to the game's cell height. Wine expects the PMingLiU family and the installed filename `MINGLIU.TTC` for zh_TW dialogs and font linking. When updating the font, bump its asset filename in the build and in `vm.js` so existing IndexedDB profiles install it on reload. `vm.js` additionally substitutes Arial → PMingLiU, because the game creates its text font as "Arial".
 - `zh_TW.tsv` rows are `kind<TAB>english<TAB>chinese` (`\n`/`\r` escaped, `#` comments, empty chinese = skip). Kinds: `ansi` (exe string → cp950, whole-string match, may use trailing NUL padding; multi-line text must not exceed the original's widest line in bytes or its line count, since the game draws 8 px per byte), `utf16` (dialog/menu resources, char count ≤ original, space-padded), `hex` (equal-length code patch that must match exactly once). Any row that fails or matches nothing fails the build.
 - `i18n/glossary.tsv` is the authority for proper nouns. Translations of exe strings must use these names. Master names are limited to 3 CJK chars by their 7-byte slots.
 - The three `hex` rows are required for in-game CJK text. The game renders double-byte chars via `TextOutA` into a 1bpp DIB (around 0x4241ae). One patch makes the text colour white instead of `PALETTEINDEX(1)`, which Wine resolves to the background bit, so glyphs came out blank. Two patches set the `CreateFontA` width to 0 instead of a forced 8/12 px half-width.
